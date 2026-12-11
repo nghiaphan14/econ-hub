@@ -1,0 +1,666 @@
+date,indicator,value,source_url,note
+2019-01,vn_core_cpi,1.83,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-2019/,NSO báo cáo KT-XH tháng
+2019-01,vn_cpi,2.56,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-2019/,NSO báo cáo KT-XH tháng; khớp IMF
+2019-01,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-01,vn_iip,7.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-2019/,NSO báo cáo KT-XH T1/2019 (so cùng kỳ năm 2018)
+2019-01,vn_pmi,51.9,https://vietnamnews.vn/economy/506435/viet-nam-pmi-declined-to-51-2-in-february.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T2/2019
+2019-01,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-01,vn_retail,12.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-02,vn_core_cpi,1.82,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-2-va-2-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng
+2019-02,vn_cpi,2.64,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-2-va-2-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng; khớp IMF
+2019-02,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-02,vn_iip,10.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-2-va-2-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng
+2019-02,vn_pmi,51.2,https://vietnamnews.vn/economy/506435/viet-nam-pmi-declined-to-51-2-in-february.html,S&P Global/IHS Markit qua báo
+2019-02,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-02,vn_retail,11.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-2-va-2-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-03,vn_core_cpi,1.84,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2019/,NSO báo cáo KT-XH tháng
+2019-03,vn_cpi,2.7,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,CPI/VNM.CPI._T.YOY_PCH_PA_PT.M",IMF CPI (số GSO); trang NSO tháng này không trích được câu so cùng kỳ
+2019-03,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-03,vn_iip,9.1,https://moit.gov.vn/upload/2005517/20210701/1554438029939-BAO%20CAO%20QUI%20I%20NAM%202019.doc,Bộ Công Thương báo cáo quý I/2019 (trích số GSO)
+2019-03,vn_pmi,51.9,https://vietnamnews.vn/economy/519430/viet-nams-pmi-at-four-month-high-as-employment-rises.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T4/2019
+2019-03,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-03,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2019-04,vn_core_cpi,1.88,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng
+2019-04,vn_cpi,2.93,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng; khớp IMF
+2019-04,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-04,vn_iip,9.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng
+2019-04,vn_pmi,52.5,https://vietnamnews.vn/economy/519430/viet-nams-pmi-at-four-month-high-as-employment-rises.html,S&P Global/IHS Markit qua báo
+2019-04,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-04,vn_retail,12.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-05,vn_core_cpi,1.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa%cc%83-ho%cc%a3i-thang-5-va-5-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-05,vn_cpi,2.88,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa%cc%83-ho%cc%a3i-thang-5-va-5-thang-nam-2019/,NSO báo cáo KT-XH tháng; khớp IMF
+2019-05,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-05,vn_iip,10.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa%cc%83-ho%cc%a3i-thang-5-va-5-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-05,vn_pmi,52.0,https://vietnamnews.vn/economy/522045/vietnamese-manufacturers-complete-solid-second-quarter.html,"S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T6/2019; 1 nguồn khác ghi 51,6"
+2019-05,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-05,vn_retail,11.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa%cc%83-ho%cc%a3i-thang-5-va-5-thang-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-06,vn_core_cpi,1.96,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-ii-va-6-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng
+2019-06,vn_cpi,2.16,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-ii-va-6-thang-dau-nam-2019/,NSO báo cáo KT-XH tháng; khớp IMF
+2019-06,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-06,vn_iip,,,báo cáo quý chỉ có số quý; không tìm được số tháng có nguồn
+2019-06,vn_pmi,52.5,https://vietnamnews.vn/economy/522045/vietnamese-manufacturers-complete-solid-second-quarter.html,S&P Global/IHS Markit qua báo
+2019-06,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-06,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2019-07,vn_core_cpi,2.04,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-07,vn_cpi,2.44,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2019/,NSO báo cáo KT-XH tháng; khớp IMF
+2019-07,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-07,vn_iip,9.7,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-07,vn_pmi,52.6,https://vietnamnews.vn/economy/534906/viet-nams-pmi-falls-to-514-in-august.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T8/2019
+2019-07,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-07,vn_retail,12.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-08,vn_core_cpi,1.95,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-08,vn_cpi,2.26,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2019/,NSO báo cáo KT-XH tháng; khớp IMF
+2019-08,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-08,vn_iip,10.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-08,vn_pmi,51.4,https://vietnamnews.vn/economy/534906/viet-nams-pmi-falls-to-514-in-august.html,S&P Global/IHS Markit qua báo
+2019-08,vn_refi,6.25,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,"mức hiệu lực cuối tháng; 6,25% trước QĐ 1870/QĐ-NHNN (hiệu lực 16/9/2019)"
+2019-08,vn_retail,12.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-09,vn_core_cpi,1.96,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-09,vn_cpi,1.98,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,CPI/VNM.CPI._T.YOY_PCH_PA_PT.M",IMF CPI (số GSO); trang NSO tháng này không trích được câu so cùng kỳ
+2019-09,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-09,vn_iip,,,báo cáo quý chỉ có số quý; không tìm được số tháng có nguồn
+2019-09,vn_pmi,50.5,https://vietnamnews.vn/economy/536219/viet-nam-s-pmi-falls-to-50-5-in-september.html,S&P Global/IHS Markit qua báo
+2019-09,vn_refi,6.0,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,mức hiệu lực cuối tháng; QĐ 1870/QĐ-NHNN hiệu lực 16/9/2019
+2019-09,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2019-10,vn_core_cpi,1.99,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2019/,NSO trang CPI tháng
+2019-10,vn_cpi,2.24,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2019/,NSO trang CPI tháng; khớp IMF
+2019-10,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2019-10,vn_iip,9.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-10,vn_pmi,50.0,https://en.qdnd.vn/economy/news/vietnam-s-november-pmi-up-from-last-month-512314,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T11/2019
+2019-10,vn_refi,6.0,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,mức hiệu lực cuối tháng; QĐ 1870/QĐ-NHNN hiệu lực 16/9/2019
+2019-10,vn_retail,13.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-11,vn_core_cpi,2.18,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2019/,NSO trang CPI tháng
+2019-11,vn_cpi,3.52,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2019/,NSO trang CPI tháng; khớp IMF
+2019-11,vn_export,3.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2019/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2019-11,vn_iip,5.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2019/,NSO báo cáo KT-XH tháng
+2019-11,vn_pmi,51.0,https://en.qdnd.vn/economy/news/vietnam-s-november-pmi-up-from-last-month-512314,S&P Global/IHS Markit qua báo
+2019-11,vn_refi,6.0,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,mức hiệu lực cuối tháng; QĐ 1870/QĐ-NHNN hiệu lực 16/9/2019
+2019-11,vn_retail,12.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2019-12,vn_core_cpi,2.78,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2019/,NSO trang CPI tháng
+2019-12,vn_cpi,5.23,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,CPI/VNM.CPI._T.YOY_PCH_PA_PT.M",IMF CPI (số GSO); trang NSO tháng này không trích được câu so cùng kỳ
+2019-12,vn_export,10.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2019/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2019-12,vn_iip,6.2,https://www.nso.gov.vn/wp-content/uploads/2019/12/Chi-so-san-xuat-cong-nghiep-thang-12-2019.xls,"NSO file IIP tháng 12/2019, cột tháng 12 so cùng kỳ"
+2019-12,vn_pmi,50.8,https://vietnamnews.vn/economy/570612/viet-nam-manufacturing-sector-improves-in-december.html,S&P Global/IHS Markit qua báo
+2019-12,vn_refi,6.0,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,mức hiệu lực cuối tháng; QĐ 1870/QĐ-NHNN hiệu lực 16/9/2019
+2019-12,vn_retail,12.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2019/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2019/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-01,vn_core_cpi,3.25,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-01-nam-2020/,NSO trang CPI tháng
+2020-01,vn_cpi,6.43,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,CPI/VNM.CPI._T.YOY_PCH_PA_PT.M",IMF CPI (số GSO); trang NSO tháng này không trích được câu so cùng kỳ
+2020-01,vn_export,-14.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2020/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2020-01,vn_iip,-5.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2020/,NSO báo cáo KT-XH tháng
+2020-01,vn_pmi,50.6,https://www.focus-economics.com/countries/vietnam/news/pmi/manufacturing-pmi-drops-sharply-in-february-on-coronavirus-impact,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T2/2020
+2020-01,vn_refi,6.0,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,mức hiệu lực cuối tháng; QĐ 1870/QĐ-NHNN hiệu lực 16/9/2019
+2020-01,vn_retail,10.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-02,vn_core_cpi,2.94,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2020/,NSO trang CPI tháng
+2020-02,vn_cpi,5.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-02,vn_export,34.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2020/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2020-02,vn_iip,23.7,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2020/,NSO báo cáo KT-XH tháng
+2020-02,vn_pmi,49.0,https://www.focus-economics.com/countries/vietnam/news/pmi/manufacturing-pmi-drops-sharply-in-february-on-coronavirus-impact,S&P Global/IHS Markit qua báo
+2020-02,vn_refi,6.0,https://doanhnhan.baophapluat.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-lai-suat-dieu-hanh-tu-1692019-22695.html,mức hiệu lực cuối tháng; QĐ 1870/QĐ-NHNN hiệu lực 16/9/2019
+2020-02,vn_retail,6.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-03,vn_core_cpi,2.95,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-03-nam-2020/,NSO trang CPI tháng
+2020-03,vn_cpi,4.87,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-03-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-03,vn_export,-12.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2020/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2020-03,vn_iip,,,báo cáo quý chỉ có số quý; không tìm được số tháng có nguồn
+2020-03,vn_pmi,41.9,https://vietnamnews.vn/economy/674530/viet-nams-manufacturing-drops-to-record-low-in-march-due-to-pandemic.html,S&P Global/IHS Markit qua báo
+2020-03,vn_refi,5.0,https://hoatieu.vn/phap-luat/quyet-dinh-418-qd-nhnn-2020-ve-lai-suat-tai-cap-von-lai-suat-chiet-khau-196032,"mức hiệu lực cuối tháng; QĐ 418/QĐ-NHNN hiệu lực 17/3/2020; mức 5,0% suy từ QĐ 918 (giảm từ 5,0% xuống 4,5%)"
+2020-03,vn_retail,-0.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-04,vn_core_cpi,2.71,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-4-nam-2020/,NSO trang CPI tháng
+2020-04,vn_cpi,2.93,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-4-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-04,vn_export,-3.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-4-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng
+2020-04,vn_iip,-10.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-4-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng
+2020-04,vn_pmi,32.7,https://en.vietstock.vn/2020/05/vietnam-pmi-index-plunges-to-record-low-level-in-april-974-395228.htm,S&P Global/IHS Markit qua báo; thấp kỷ lục
+2020-04,vn_refi,5.0,https://hoatieu.vn/phap-luat/quyet-dinh-418-qd-nhnn-2020-ve-lai-suat-tai-cap-von-lai-suat-chiet-khau-196032,"mức hiệu lực cuối tháng; QĐ 418/QĐ-NHNN hiệu lực 17/3/2020; mức 5,0% suy từ QĐ 918 (giảm từ 5,0% xuống 4,5%)"
+2020-04,vn_retail,-26.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-4-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-05,vn_core_cpi,2.54,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-5-nam-2020/,NSO trang CPI tháng
+2020-05,vn_cpi,2.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-5-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-05,vn_export,-15.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-5-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2020-05,vn_iip,-3.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-5-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng
+2020-05,vn_pmi,42.7,https://vietnamnews.vn/economy/749001/manufacturing-output-returns-to-growth-in-june.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T6/2020
+2020-05,vn_refi,4.5,https://thitruongtaichinhtiente.vn/ngan-hang-nha-nuoc-viet-nam-cat-giam-mot-loat-lai-suat-dieu-hanh-27593.html,mức hiệu lực cuối tháng; QĐ 918/QĐ-NHNN hiệu lực 13/5/2020
+2020-05,vn_retail,-4.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-5-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-06,vn_core_cpi,2.45,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2020/,NSO trang CPI tháng
+2020-06,vn_cpi,3.17,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-06,vn_export,-2.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/06/bao-cao-tinh-hinh-kinh-te-xa-hoi-6-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2020-06,vn_iip,,,báo cáo quý chỉ có số quý; không tìm được số tháng có nguồn
+2020-06,vn_pmi,51.1,https://vietnamnews.vn/economy/749001/manufacturing-output-returns-to-growth-in-june.html,S&P Global/IHS Markit qua báo
+2020-06,vn_refi,4.5,https://thitruongtaichinhtiente.vn/ngan-hang-nha-nuoc-viet-nam-cat-giam-mot-loat-lai-suat-dieu-hanh-27593.html,mức hiệu lực cuối tháng; QĐ 918/QĐ-NHNN hiệu lực 13/5/2020
+2020-06,vn_retail,5.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/06/bao-cao-tinh-hinh-kinh-te-xa-hoi-6-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-07,vn_core_cpi,2.31,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/07/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-7-nam-2020/,NSO trang CPI tháng
+2020-07,vn_cpi,3.39,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-7-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng; khớp IMF
+2020-07,vn_export,0.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-7-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2020-07,vn_iip,1.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-7-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng
+2020-07,vn_pmi,47.6,https://vietnamnews.vn/economy/771948/viet-nams-production-decreases-for-second-month-running-in-august.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T8/2020
+2020-07,vn_refi,4.5,https://thitruongtaichinhtiente.vn/ngan-hang-nha-nuoc-viet-nam-cat-giam-mot-loat-lai-suat-dieu-hanh-27593.html,mức hiệu lực cuối tháng; QĐ 918/QĐ-NHNN hiệu lực 13/5/2020
+2020-07,vn_retail,4.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-7-thang-dau-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-08,vn_core_cpi,2.16,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2020/,NSO trang CPI tháng
+2020-08,vn_cpi,3.18,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-08,vn_export,2.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-8-thang-nam-2020/,NSO báo cáo KT-XH tháng (câu 'So với cùng kỳ năm trước...')
+2020-08,vn_iip,-0.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-8-thang-nam-2020/,NSO báo cáo KT-XH tháng
+2020-08,vn_pmi,45.7,https://vietnamnews.vn/economy/771948/viet-nams-production-decreases-for-second-month-running-in-august.html,S&P Global/IHS Markit qua báo
+2020-08,vn_refi,4.5,https://thitruongtaichinhtiente.vn/ngan-hang-nha-nuoc-viet-nam-cat-giam-mot-loat-lai-suat-dieu-hanh-27593.html,mức hiệu lực cuối tháng; QĐ 918/QĐ-NHNN hiệu lực 13/5/2020
+2020-08,vn_retail,1.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-8-thang-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-09,vn_core_cpi,1.97,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2020/,NSO trang CPI tháng
+2020-09,vn_cpi,2.98,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-09,vn_export,18.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/09/tinh-hinh-kinh-te-xa-hoi-thang-9-va-9-thang-nam-2020/,NSO báo cáo KT-XH tháng
+2020-09,vn_iip,3.8,https://tapchicongthuong.vn/san-xuat-cong-nghiep-khoi-sac--mo-ra-hy-vong-phuc-hoi-tang-truong-nhung-thang-cuoi-nam-75502.htm,Tạp chí Công Thương trích MOIT; nguồn thứ cấp
+2020-09,vn_pmi,52.2,https://vietnamnews.vn/economy/804155/vietnamese-manufacturing-continues-recovery-in-october.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T10/2020
+2020-09,vn_refi,4.5,https://thitruongtaichinhtiente.vn/ngan-hang-nha-nuoc-viet-nam-cat-giam-mot-loat-lai-suat-dieu-hanh-27593.html,mức hiệu lực cuối tháng; QĐ 918/QĐ-NHNN hiệu lực 13/5/2020
+2020-09,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2020-10,vn_core_cpi,1.88,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2020/,NSO trang CPI tháng
+2020-10,vn_cpi,2.47,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-10,vn_export,9.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2020/,NSO báo cáo KT-XH tháng
+2020-10,vn_iip,5.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2020/,NSO báo cáo KT-XH tháng
+2020-10,vn_pmi,51.8,https://vietnamnews.vn/economy/804155/vietnamese-manufacturing-continues-recovery-in-october.html,S&P Global/IHS Markit qua báo
+2020-10,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2020-10,vn_retail,6.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-11,vn_core_cpi,1.61,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2020/,NSO trang CPI tháng
+2020-11,vn_cpi,1.48,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-11,vn_export,8.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2020/,NSO báo cáo KT-XH tháng
+2020-11,vn_iip,9.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2020/,NSO báo cáo KT-XH tháng
+2020-11,vn_pmi,49.9,https://vietnamnet.vn/en/business/vietnam-s-manufacturing-output-returns-to-growth-in-final-month-of-2020-703601.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T12/2020
+2020-11,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2020-11,vn_retail,8.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2020/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2020-12,vn_core_cpi,0.99,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2020/,NSO trang CPI tháng
+2020-12,vn_cpi,0.19,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2020/,NSO trang CPI tháng; khớp IMF
+2020-12,vn_export,17.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2020/12/baocao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2020/,NSO báo cáo KT-XH tháng
+2020-12,vn_iip,9.52,https://www.nso.gov.vn/wp-content/uploads/2020/12/IIP-VIE.xls,NSO file IIP tháng 12/2020
+2020-12,vn_pmi,51.7,https://vietnamnet.vn/en/business/vietnam-s-manufacturing-output-returns-to-growth-in-final-month-of-2020-703601.html,S&P Global/IHS Markit qua báo
+2020-12,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2020-12,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2021-01,vn_core_cpi,0.49,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-01-nam-2021/,NSO trang CPI tháng
+2021-01,vn_cpi,-0.97,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-01-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-01,vn_export,50.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2021/,NSO báo cáo KT-XH tháng
+2021-01,vn_iip,22.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2021/,NSO báo cáo KT-XH tháng
+2021-01,vn_pmi,51.3,https://vietnamnews.vn/economy/868273/viet-nam-s-pmi-dips-to-51-3-in-january.html,S&P Global/IHS Markit qua báo
+2021-01,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-01,vn_retail,6.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-02,vn_core_cpi,0.79,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2021/,NSO trang CPI tháng
+2021-02,vn_cpi,0.7,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-02,vn_export,-4.7,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2021/,NSO báo cáo KT-XH tháng
+2021-02,vn_iip,-7.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2021/,NSO báo cáo KT-XH tháng
+2021-02,vn_pmi,51.6,https://en.vietstock.vn/2021/03/vietnam-manufacturing-returns-to-growth-in-february-974-437279.htm,S&P Global/IHS Markit qua báo
+2021-02,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-02,vn_retail,8.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-03,vn_core_cpi,0.73,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-03-nam-2021/,NSO trang CPI tháng
+2021-03,vn_cpi,1.16,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-03-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-03,vn_export,19.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2021/,NSO báo cáo KT-XH tháng
+2021-03,vn_iip,3.86,https://www.nso.gov.vn/wp-content/uploads/2021/03/IIP-VIE-1.xlsx,NSO file IIP tháng 3/2021
+2021-03,vn_pmi,53.6,https://www.vir.com.vn/manufacturing-reaches-strongest-improvement-since-2018-84049.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T4/2021
+2021-03,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-03,vn_retail,9.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-04,vn_core_cpi,0.95,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-04-nam-2021/,NSO trang CPI tháng
+2021-04,vn_cpi,2.7,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-04-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-04,vn_export,44.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2021/,NSO báo cáo KT-XH tháng
+2021-04,vn_iip,24.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2021/,NSO báo cáo KT-XH tháng
+2021-04,vn_pmi,54.7,https://www.vir.com.vn/manufacturing-reaches-strongest-improvement-since-2018-84049.html,S&P Global/IHS Markit qua báo
+2021-04,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-04,vn_retail,30.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-05,vn_core_cpi,1.13,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-05-nam-2021/,NSO trang CPI tháng
+2021-05,vn_cpi,2.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-05-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-05,vn_export,35.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2021/,NSO báo cáo KT-XH tháng
+2021-05,vn_iip,11.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2021/,NSO báo cáo KT-XH tháng
+2021-05,vn_pmi,53.1,https://m.hanoitimes.vn/covid-19-outbreak-leads-to-sharp-fall-in-vietnam-manufacturing-output-317910.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T6/2021
+2021-05,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-05,vn_retail,-1.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-06,vn_core_cpi,1.14,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2021/,NSO trang CPI tháng
+2021-06,vn_cpi,2.41,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-06,vn_export,,,báo cáo chỉ có so tháng trước/lũy kế; không tự tính
+2021-06,vn_iip,6.75,https://www.nso.gov.vn/wp-content/uploads/2021/06/IIP-_Vie.xlsx,NSO file IIP tháng 6/2021
+2021-06,vn_pmi,44.1,https://m.hanoitimes.vn/covid-19-outbreak-leads-to-sharp-fall-in-vietnam-manufacturing-output-317910.html,S&P Global/IHS Markit qua báo
+2021-06,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-06,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2021-07,vn_core_cpi,0.99,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/07/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-7-nam-2021/,NSO trang CPI tháng
+2021-07,vn_cpi,2.64,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/07/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-7-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-07,vn_export,8.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-07,vn_iip,2.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-07,vn_pmi,45.1,https://vietnamnet.vn/en/pmi-tag3233234307056915226.html,"S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T8/2021 (trang tag, chưa mở bài gốc)"
+2021-07,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-07,vn_retail,-19.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-08,vn_core_cpi,0.98,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2021/,NSO trang CPI tháng
+2021-08,vn_cpi,2.82,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-08,vn_export,-5.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-08,vn_iip,-7.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-08,vn_pmi,40.2,https://vietnamnet.vn/en/pmi-tag3233234307056915226.html,"S&P Global/IHS Markit qua báo; trang tag, chưa mở bài gốc"
+2021-08,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-08,vn_retail,-33.7,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-09,vn_core_cpi,0.74,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2021/,NSO trang CPI tháng
+2021-09,vn_cpi,2.06,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-09,vn_export,-0.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/09/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-09,vn_iip,-5.53,https://www.nso.gov.vn/wp-content/uploads/2021/09/IIP-VIE.xlsx,NSO file IIP tháng 9/2021
+2021-09,vn_pmi,40.2,https://vietnamnews.vn/economy/1052153/vietnamese-manufacturing-hit-by-pandemic.html,S&P Global/IHS Markit qua báo
+2021-09,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-09,vn_retail,-28.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/09/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-10,vn_core_cpi,0.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2021/,NSO trang CPI tháng
+2021-10,vn_cpi,1.77,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-10,vn_export,0.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-10,vn_iip,-1.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-10,vn_pmi,52.1,https://vietnamnews.vn/economy/1091216/viet-nam-s-manufacturing-continues-improvement-in-november.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T11/2021
+2021-10,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-10,vn_retail,-19.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-11,vn_core_cpi,0.58,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2021/,NSO trang CPI tháng
+2021-11,vn_cpi,2.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-11,vn_export,18.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-11,vn_iip,5.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2021/,NSO báo cáo KT-XH tháng
+2021-11,vn_pmi,52.2,https://vietnamnews.vn/economy/1091216/viet-nam-s-manufacturing-continues-improvement-in-november.html,S&P Global/IHS Markit qua báo
+2021-11,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-11,vn_retail,-12.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2021/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2021-12,vn_core_cpi,0.67,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2021/,NSO trang CPI tháng
+2021-12,vn_cpi,1.81,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2021/,NSO trang CPI tháng; khớp IMF
+2021-12,vn_export,24.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2021/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2021/,NSO báo cáo KT-XH tháng
+2021-12,vn_iip,8.67,https://www.nso.gov.vn/wp-content/uploads/2021/12/IIP-Viet.xlsx,NSO file IIP tháng 12/2021
+2021-12,vn_pmi,52.5,https://vietnamnet.vn/en/vietnams-manufacturing-output-growth-quickens-to-nine-month-high-812738.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T1/2022
+2021-12,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2021-12,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2022-01,vn_core_cpi,0.66,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-01-nam-2022/,NSO
+2022-01,vn_cpi,1.94,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-01-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-01,vn_export,1.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2022/,NSO báo cáo KT-XH tháng
+2022-01,vn_iip,2.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2022/,NSO báo cáo KT-XH tháng
+2022-01,vn_pmi,53.7,https://vietnamnet.vn/en/vietnams-manufacturing-output-growth-quickens-to-nine-month-high-812738.html,S&P Global/IHS Markit qua báo
+2022-01,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-01,vn_retail,1.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-02,vn_core_cpi,0.68,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2022/,NSO trang CPI tháng
+2022-02,vn_cpi,1.42,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-02,vn_export,13.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2022/,NSO báo cáo KT-XH tháng
+2022-02,vn_iip,8.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2022/,NSO báo cáo KT-XH tháng
+2022-02,vn_pmi,54.3,https://e.vnexpress.net/news/economy/manufacturing-recovery-continues-in-february-report-4433658.html,S&P Global/IHS Markit qua báo
+2022-02,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-02,vn_retail,3.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-03,vn_core_cpi,1.09,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-3-nam-2022/,NSO trang CPI tháng
+2022-03,vn_cpi,2.41,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-3-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-03,vn_export,14.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2022/,NSO báo cáo KT-XH tháng
+2022-03,vn_iip,8.54,https://www.nso.gov.vn/wp-content/uploads/2022/03/IIP-VIE.xlsx,NSO file IIP tháng 3/2022
+2022-03,vn_pmi,51.7,https://en.vneconomy.vn/pmi-eases-in-march.htm,S&P Global/IHS Markit qua báo
+2022-03,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-03,vn_retail,9.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-04,vn_core_cpi,1.47,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-04-nam-2022/,NSO trang CPI tháng
+2022-04,vn_cpi,2.64,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-04-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-04,vn_export,25.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2022/,NSO báo cáo KT-XH tháng
+2022-04,vn_iip,9.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2022/,NSO báo cáo KT-XH tháng
+2022-04,vn_pmi,51.7,https://en.baochinhphu.vn/pmi-jumps-to-13-month-high-in-may-111220601165518555.htm,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T5/2022
+2022-04,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-04,vn_retail,12.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-05,vn_core_cpi,1.61,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-5-nam-2022/,NSO trang CPI tháng
+2022-05,vn_cpi,2.86,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-5-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-05,vn_export,16.4,https://thitruongtaichinhtiente.vn/kim-ngach-xuat-khau-hang-hoa-thang-5-2022-uoc-dat-30-48-ty-usd-40861.html,báo trích số ước tính GSO
+2022-05,vn_iip,10.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2022/,NSO báo cáo KT-XH tháng
+2022-05,vn_pmi,54.7,https://en.baochinhphu.vn/pmi-jumps-to-13-month-high-in-may-111220601165518555.htm,S&P Global/IHS Markit qua báo
+2022-05,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-05,vn_retail,22.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-06,vn_core_cpi,1.98,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2022/,NSO trang CPI tháng
+2022-06,vn_cpi,3.37,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-06,vn_export,20.0,https://lsvn.vn/viet-nam-xuat-sieu-710-trieu-usd-trong-6-thang-dau-nam-20221656488342-a120588.html,báo trích số ước tính GSO
+2022-06,vn_iip,11.5,https://www.nso.gov.vn/wp-content/uploads/2022/06/IIP-Vie.pdf,NSO file IIP tháng 6/2022
+2022-06,vn_pmi,54.0,https://en.vneconomy.vn/pmi-down-slightly-in-june.htm,S&P Global/IHS Markit qua báo
+2022-06,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-06,vn_retail,27.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/06/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-ii-va-6-thang-dau-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-07,vn_core_cpi,2.63,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/07/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-7-nam-2022/,NSO trang CPI tháng
+2022-07,vn_cpi,3.14,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/07/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-7-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-07,vn_export,8.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-07,vn_iip,11.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-07,vn_pmi,51.2,https://www.pmi.spglobal.com/Public/Home/PressRelease/de2060b896364a0fb2cab848f10772c4,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin S&P T8/2022
+2022-07,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-07,vn_retail,42.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-08,vn_core_cpi,3.06,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2022/,NSO trang CPI tháng
+2022-08,vn_cpi,2.89,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-08,vn_export,22.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-08,vn_iip,15.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-08,vn_pmi,52.7,https://www.pmi.spglobal.com/Public/Home/PressRelease/de2060b896364a0fb2cab848f10772c4,S&P Global/IHS Markit qua báo
+2022-08,vn_refi,4.0,https://baodauthau.vn/ngan-hang-nha-nuoc-giam-lai-suat-dieu-hanh-tu-1102020-post96478.html,mức hiệu lực cuối tháng; QĐ 1728/QĐ-NHNN hiệu lực 1/10/2020
+2022-08,vn_retail,50.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-09,vn_core_cpi,3.82,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2022/,NSO trang CPI tháng
+2022-09,vn_cpi,3.94,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-09,vn_export,10.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/09/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-09,vn_iip,13.01,https://www.nso.gov.vn/wp-content/uploads/2022/09/IIP-VIE.xlsx,NSO file IIP tháng 9/2022
+2022-09,vn_pmi,52.5,https://en.vneconomy.vn/september-pmi-at-52-5-points.htm,S&P Global/IHS Markit qua báo
+2022-09,vn_refi,5.0,https://lsvn.vn/ngan-hang-nha-nuoc-dieu-chinh-mot-so-muc-lai-suat-tu-ngay-2391663860546-a124276.html,mức hiệu lực cuối tháng; QĐ 1606/QĐ-NHNN hiệu lực 23/9/2022
+2022-09,vn_retail,36.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/09/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-10,vn_core_cpi,4.47,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2022/,NSO trang CPI tháng
+2022-10,vn_cpi,4.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-10,vn_export,4.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-10,vn_iip,6.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-10,vn_pmi,50.6,https://en.vneconomy.vn/october-pmi-down-slighly.htm,S&P Global/IHS Markit qua báo
+2022-10,vn_refi,6.0,https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172.html,mức hiệu lực cuối tháng; hiệu lực 25/10/2022
+2022-10,vn_retail,17.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-11,vn_core_cpi,4.81,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2022/,NSO trang CPI tháng
+2022-11,vn_cpi,4.37,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-11,vn_export,-8.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-11,vn_iip,5.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2022/,NSO báo cáo KT-XH tháng
+2022-11,vn_pmi,47.4,https://en.vneconomy.vn/november-pmi-falls-to-below-50.htm,S&P Global/IHS Markit qua báo
+2022-11,vn_refi,6.0,https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172.html,mức hiệu lực cuối tháng; hiệu lực 25/10/2022
+2022-11,vn_retail,17.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2022/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2022-12,vn_core_cpi,4.99,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2022/,NSO trang CPI tháng
+2022-12,vn_cpi,4.55,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2022/,NSO trang CPI tháng; khớp IMF
+2022-12,vn_export,-14.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2022/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2022/,NSO báo cáo KT-XH tháng
+2022-12,vn_iip,0.19,https://www.nso.gov.vn/wp-content/uploads/2022/12/IIP-vie.xlsx,NSO file IIP tháng 12/2022
+2022-12,vn_pmi,46.4,https://en.baochinhphu.vn/viet-nams-pmi-edges-up-to-474-points-in-january-111230201162342917.htm,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T1/2023
+2022-12,vn_refi,6.0,https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172.html,mức hiệu lực cuối tháng; hiệu lực 25/10/2022
+2022-12,vn_retail,,,báo cáo quý chỉ có số quý; không tìm được số tháng
+2023-01,vn_core_cpi,5.21,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-01-nam-2023/,NSO
+2023-01,vn_cpi,4.89,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-01-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-01,vn_export,-21.3,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2023/,NSO báo cáo KT-XH tháng
+2023-01,vn_iip,-8.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2023/,NSO báo cáo KT-XH tháng
+2023-01,vn_pmi,47.4,https://en.baochinhphu.vn/viet-nams-pmi-edges-up-to-474-points-in-january-111230201162342917.htm,S&P Global/IHS Markit qua báo
+2023-01,vn_refi,6.0,https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172.html,mức hiệu lực cuối tháng; hiệu lực 25/10/2022
+2023-01,vn_retail,20.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/01/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-01-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-02,vn_core_cpi,4.96,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2023/,NSO trang CPI tháng
+2023-02,vn_cpi,4.31,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-02-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-02,vn_export,11.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2023/,NSO báo cáo KT-XH tháng
+2023-02,vn_iip,3.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2023/,NSO báo cáo KT-XH tháng
+2023-02,vn_pmi,51.2,https://en.vneconomy.vn/manufacturing-pauses-as-pmi-march-slips-below-50-0-mark.htm,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T3/2023
+2023-02,vn_refi,6.0,https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172.html,mức hiệu lực cuối tháng; hiệu lực 25/10/2022
+2023-02,vn_retail,13.2,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/02/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-02-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-03,vn_core_cpi,4.88,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/03/thong-cao-bao-chi-ve-tinh-hinh-gia-thang-3-va-quy-i-nam-2023/,NSO
+2023-03,vn_cpi,3.35,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-3-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-03,vn_export,-14.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2023/,NSO báo cáo KT-XH tháng
+2023-03,vn_iip,-1.6,https://www.nso.gov.vn/wp-content/uploads/2023/03/IIP-VIE-1.xlsx,NSO file IIP tháng 3/2023
+2023-03,vn_pmi,47.7,https://en.vneconomy.vn/manufacturing-pauses-as-pmi-march-slips-below-50-0-mark.htm,S&P Global/IHS Markit qua báo
+2023-03,vn_refi,6.0,https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-tang-lai-suat-dieu-hanh-them-1-tu-ngay-25101666668172.html,mức hiệu lực cuối tháng; hiệu lực 25/10/2022
+2023-03,vn_retail,13.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/03/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-i-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-04,vn_core_cpi,4.56,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-4-nam-2023/,NSO trang CPI tháng
+2023-04,vn_cpi,2.81,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-4-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-04,vn_export,-17.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng
+2023-04,vn_iip,0.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng
+2023-04,vn_pmi,46.7,https://www.pmi.spglobal.com/Public/Home/PressRelease/1abc42d09ef5440c81d425f21bd38393,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin S&P T5/2023
+2023-04,vn_refi,5.5,https://lsvn.vn/ngan-hang-nha-nuoc-dieu-chinh-giam-cac-muc-lai-suat-dieu-hanh-tu-ngay-03-4-2023-1680495115-a129105.html,mức hiệu lực cuối tháng; QĐ 574/QĐ-NHNN hiệu lực 3/4/2023
+2023-04,vn_retail,11.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/04/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-4-va-4-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-05,vn_core_cpi,4.54,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-5-nam-2023/,NSO trang CPI tháng
+2023-05,vn_cpi,2.43,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-5-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-05,vn_export,-5.9,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng
+2023-05,vn_iip,0.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng
+2023-05,vn_pmi,45.3,https://www.pmi.spglobal.com/Public/Home/PressRelease/1abc42d09ef5440c81d425f21bd38393,S&P Global/IHS Markit qua báo
+2023-05,vn_refi,5.0,https://lsvn.vn/ngan-hang-nha-nuoc-tiep-tuc-ha-lai-suat-dieu-hanh-lan-thu-3-ap-dung-tu-25-5-1684862086-a130743.html,mức hiệu lực cuối tháng; QĐ 950/QĐ-NHNN hiệu lực 25/5/2023
+2023-05,vn_retail,11.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/05/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-5-va-5-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-06,vn_core_cpi,4.33,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2023/,NSO trang CPI tháng
+2023-06,vn_cpi,2.0,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-6-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-06,vn_export,-11.4,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/06/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-ii-va-6-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng
+2023-06,vn_iip,2.77,https://www.nso.gov.vn/wp-content/uploads/2023/06/IIP-Vie.xlsx,NSO file IIP tháng 6/2023
+2023-06,vn_pmi,46.2,https://vietnamnews.vn/economy/1550654/pmi-recovers-slightly-but-still-below-threshold-of-50-points.html,S&P Global/IHS Markit qua báo
+2023-06,vn_refi,4.5,https://lsvn.vn/ha-ng-loa-t-lai-suat-ngan-hang-tiep-tuc-giam-tu-hom-nay-1687145962-a131795.html,mức hiệu lực cuối tháng; QĐ 1123/QĐ-NHNN hiệu lực 19/6/2023
+2023-06,vn_retail,6.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/06/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-ii-va-6-thang-dau-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-07,vn_core_cpi,4.11,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/07/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-7-nam-2023/,NSO trang CPI tháng
+2023-07,vn_cpi,2.06,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/07/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-7-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-07,vn_export,-3.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-07,vn_iip,3.7,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-07,vn_pmi,48.7,https://vietnamnews.vn/economy/1593373/pmi-back-above-50-mark-for-first-time-in-six-months.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T8/2023
+2023-07,vn_refi,4.5,https://lsvn.vn/ha-ng-loa-t-lai-suat-ngan-hang-tiep-tuc-giam-tu-hom-nay-1687145962-a131795.html,mức hiệu lực cuối tháng; QĐ 1123/QĐ-NHNN hiệu lực 19/6/2023
+2023-07,vn_retail,7.1,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/07/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-7-va-7-thang-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-08,vn_core_cpi,4.02,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2023/,NSO trang CPI tháng
+2023-08,vn_cpi,2.96,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-8-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-08,vn_export,-7.6,https://www.nso.gov.vn/bai-top/2023/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-08,vn_iip,2.6,https://www.nso.gov.vn/bai-top/2023/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-08,vn_pmi,50.5,https://vietnamnews.vn/economy/1593373/pmi-back-above-50-mark-for-first-time-in-six-months.html,S&P Global/IHS Markit qua báo
+2023-08,vn_refi,4.5,https://lsvn.vn/ha-ng-loa-t-lai-suat-ngan-hang-tiep-tuc-giam-tu-hom-nay-1687145962-a131795.html,mức hiệu lực cuối tháng; QĐ 1123/QĐ-NHNN hiệu lực 19/6/2023
+2023-08,vn_retail,7.6,https://www.nso.gov.vn/bai-top/2023/08/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-8-va-8-thang-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-09,vn_core_cpi,3.8,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2023/,NSO trang CPI tháng
+2023-09,vn_cpi,3.66,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-09,vn_export,4.6,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/09/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-09,vn_iip,5.1,https://www.nso.gov.vn/wp-content/uploads/2023/09/IIP-VIE.xlsx,NSO file IIP tháng 9/2023
+2023-09,vn_pmi,49.7,https://vietnamnews.vn/economy/1636050/s-p-global-viet-nam-s-pmi-declines-slightly-amid-pick-up-in-demand.html,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T10/2023
+2023-09,vn_refi,4.5,https://lsvn.vn/ha-ng-loa-t-lai-suat-ngan-hang-tiep-tuc-giam-tu-hom-nay-1687145962-a131795.html,mức hiệu lực cuối tháng; QĐ 1123/QĐ-NHNN hiệu lực 19/6/2023
+2023-09,vn_retail,7.5,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/09/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iii-va-9-thang-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-10,vn_core_cpi,3.43,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2023/,NSO trang CPI tháng
+2023-10,vn_cpi,3.59,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-10-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-10,vn_export,5.9,https://www.nso.gov.vn/bai-top/2023/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-10,vn_iip,4.1,https://www.nso.gov.vn/bai-top/2023/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-10,vn_pmi,49.6,https://vietnamnews.vn/economy/1636050/s-p-global-viet-nam-s-pmi-declines-slightly-amid-pick-up-in-demand.html,S&P Global/IHS Markit qua báo
+2023-10,vn_refi,4.5,https://lsvn.vn/ha-ng-loa-t-lai-suat-ngan-hang-tiep-tuc-giam-tu-hom-nay-1687145962-a131795.html,mức hiệu lực cuối tháng; QĐ 1123/QĐ-NHNN hiệu lực 19/6/2023
+2023-10,vn_retail,7.0,https://www.nso.gov.vn/bai-top/2023/10/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-10-va-10-thang-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-11,vn_core_cpi,3.15,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2023/,NSO trang CPI tháng
+2023-11,vn_cpi,3.45,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-11-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-11,vn_export,6.7,https://www.nso.gov.vn/bai-top/2023/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-11,vn_iip,5.8,https://www.nso.gov.vn/bai-top/2023/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2023/,NSO báo cáo KT-XH tháng
+2023-11,vn_pmi,47.3,https://en.vneconomy.vn/manufacturing-sector-ends-2023-with-contraction.htm,S&P Global/IHS Markit qua báo; số tháng trước nêu trong bản tin T12/2023
+2023-11,vn_refi,4.5,https://lsvn.vn/ha-ng-loa-t-lai-suat-ngan-hang-tiep-tuc-giam-tu-hom-nay-1687145962-a131795.html,mức hiệu lực cuối tháng; QĐ 1123/QĐ-NHNN hiệu lực 19/6/2023
+2023-11,vn_retail,10.1,https://www.nso.gov.vn/bai-top/2023/11/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-11-va-11-thang-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2023-12,vn_core_cpi,2.98,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2023/,NSO trang CPI tháng
+2023-12,vn_cpi,3.58,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-12-nam-2023/,NSO trang CPI tháng; khớp IMF
+2023-12,vn_export,13.1,https://www.nso.gov.vn/bai-top/2023/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2023/,NSO báo cáo KT-XH tháng
+2023-12,vn_iip,5.76,https://www.nso.gov.vn/wp-content/uploads/2023/12/IIP-vie.xlsx,NSO file IIP tháng 12/2023
+2023-12,vn_pmi,48.9,https://en.vneconomy.vn/manufacturing-sector-ends-2023-with-contraction.htm,S&P Global/IHS Markit qua báo
+2023-12,vn_refi,4.5,https://lsvn.vn/ha-ng-loa-t-lai-suat-ngan-hang-tiep-tuc-giam-tu-hom-nay-1687145962-a131795.html,mức hiệu lực cuối tháng; QĐ 1123/QĐ-NHNN hiệu lực 19/6/2023
+2023-12,vn_retail,9.3,https://www.nso.gov.vn/bai-top/2023/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2023/,NSO báo cáo KT-XH tháng (danh nghĩa)
+2024-01,vn_core_cpi,2.72,https://www.nso.gov.vn/en/data-and-statistics/2024/01/consumer-price-index-gold-and-usd-price-indexes-in-january-of-2024/,Lam phat co ban thang so cung ky; GSO/NSO
+2024-01,vn_cpi,3.37,https://www.nso.gov.vn/en/data-and-statistics/2024/01/consumer-price-index-gold-and-usd-price-indexes-in-january-of-2024/,CPI thang so cung ky; GSO/NSO
+2024-01,vn_export,42.0,https://www.nso.gov.vn/en/highlight/2024/02/socio-economic-situation-in-january-of-2024/,NSO bao cao thang 1/2024; 33.57 ty USD; Tet 2024 roi vao thang 2
+2024-01,vn_iip,18.3,https://www.nso.gov.vn/en/highlight/2024/02/socio-economic-situation-in-january-of-2024/,NSO bao cao KT-XH thang 1/2024 (EN); so uoc tinh lan dau; Tet 2024 roi vao thang 2
+2024-01,vn_pmi,50.3,https://en.baochinhphu.vn/viet-nams-pmi-increases-to-504-points-in-february-111240301110340837.htm,Feb-2024 article (01/03/2024) cites Jan 50.3
+2024-01,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-01,vn_retail,8.1,https://www.nso.gov.vn/en/highlight/2024/02/socio-economic-situation-in-january-of-2024/,NSO bao cao thang 1/2024; 524.1 nghin ty VND
+2024-02,vn_core_cpi,2.96,https://www.nso.gov.vn/?p=48612,Lam phat co ban thang so cung ky; GSO/NSO
+2024-02,vn_cpi,3.98,https://www.nso.gov.vn/?p=48612,CPI thang so cung ky; GSO/NSO
+2024-02,vn_export,-5.0,https://www.nso.gov.vn/en/data-and-statistics/2024/03/socio-economic-situation-in-february-of-2024/,NSO bao cao thang 2/2024; 24.82 ty USD
+2024-02,vn_iip,-6.8,https://www.nso.gov.vn/en/data-and-statistics/2024/03/socio-economic-situation-in-february-of-2024/,NSO bao cao thang 2/2024; Tet roi vao thang 2
+2024-02,vn_pmi,50.4,https://en.baochinhphu.vn/viet-nams-pmi-increases-to-504-points-in-february-111240301110340837.htm,Feb-2024 release
+2024-02,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-02,vn_retail,8.5,https://www.nso.gov.vn/en/data-and-statistics/2024/03/socio-economic-situation-in-february-of-2024/,NSO bao cao thang 2/2024; 509.7 nghin ty VND
+2024-03,vn_core_cpi,2.76,https://www.nso.gov.vn/?p=49497,Lam phat co ban thang so cung ky; GSO/NSO
+2024-03,vn_cpi,3.97,https://www.nso.gov.vn/?p=49497,CPI thang so cung ky; GSO/NSO
+2024-03,vn_export,14.2,https://www.nso.gov.vn/en/data-and-statistics/2024/04/socio-economic-situation-report-in-the-first-quarter-of-2024/,NSO bao cao quy I/2024; so rieng thang 3: 34.01 ty USD
+2024-03,vn_iip,4.13,https://acbs.com.vn/Files/Domains/ACBS/WFL-1585/240405055448-1015-1015000013.pdf,KEM CHAC: nguon thu cap ACBS (CTCK) trich IIP T3/2024 tang 4.13% n/n; bao cao/trang IIP cua NSO chi co so quy I
+2024-03,vn_pmi,49.9,https://vietnamnews.vn/economy/1653138/production-dips-for-first-time-in-three-months-pmi.html,Mar-2024 article (02/04/2024); CONFLICT: Apr-2024 article vietnamnews 1654935 says 'from 48.8 in March'
+2024-03,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-03,vn_retail,9.2,https://www.nso.gov.vn/en/data-and-statistics/2024/04/socio-economic-situation-report-in-the-first-quarter-of-2024/,NSO bao cao quy I/2024; so rieng thang 3: 509.3 nghin ty VND
+2024-04,vn_core_cpi,2.79,https://www.nso.gov.vn/?p=51085,Lam phat co ban thang so cung ky; GSO/NSO
+2024-04,vn_cpi,4.40,https://www.nso.gov.vn/?p=51085,CPI thang so cung ky; GSO/NSO
+2024-04,vn_export,10.6,https://www.nso.gov.vn/en/data-and-statistics/2024/05/socio-economic-situation-in-april-and-four-months-of-2023-2/,NSO bao cao thang 4/2024; 30.94 ty USD
+2024-04,vn_iip,6.3,https://www.nso.gov.vn/en/data-and-statistics/2024/05/socio-economic-situation-in-april-and-four-months-of-2023-2/,NSO bao cao thang 4/2024 (slug URL ghi 2023-2 nhung noi dung la 2024)
+2024-04,vn_pmi,50.3,https://vietnamnews.vn/economy/1654935/production-returns-to-growth-on-higher-new-orders-pmi.html,Apr-2024 article (03/05/2024)
+2024-04,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-04,vn_retail,9.0,https://www.nso.gov.vn/en/data-and-statistics/2024/05/socio-economic-situation-in-april-and-four-months-of-2023-2/,NSO bao cao thang 4/2024; 522.1 nghin ty VND
+2024-05,vn_core_cpi,2.68,https://www.nso.gov.vn/?p=52012,Lam phat co ban thang so cung ky; GSO/NSO
+2024-05,vn_cpi,4.44,https://www.nso.gov.vn/?p=52012,CPI thang so cung ky; GSO/NSO
+2024-05,vn_export,15.8,https://www.nso.gov.vn/en/data-and-statistics/2024/06/socio-economic-situation-in-may-and-five-months-of-2024/,NSO bao cao thang 5/2024; 32.81 ty USD
+2024-05,vn_iip,8.9,https://www.nso.gov.vn/en/data-and-statistics/2024/06/socio-economic-situation-in-may-and-five-months-of-2024/,NSO bao cao thang 5/2024
+2024-05,vn_pmi,50.3,https://vietnamnews.vn/economy/1658469/new-order-growth-surges-to-near-record-high-pmi.html,Jun-2024 article cites May 50.3; also May article 1656975 'unchanged at 50.3'
+2024-05,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-05,vn_retail,9.5,https://www.nso.gov.vn/en/data-and-statistics/2024/06/socio-economic-situation-in-may-and-five-months-of-2024/,NSO bao cao thang 5/2024; 519.8 nghin ty VND
+2024-06,vn_core_cpi,2.61,https://www.nso.gov.vn/?p=52344,Lam phat co ban thang so cung ky; GSO/NSO
+2024-06,vn_cpi,4.34,https://www.nso.gov.vn/?p=52344,CPI thang so cung ky; GSO/NSO
+2024-06,vn_export,10.5,https://www.nso.gov.vn/en/data-and-statistics/2024/07/socio-economic-situation-report-in-the-second-quarter-and-six-months-of-2024/,NSO bao cao quy II/2024; so rieng thang 6: 33.09 ty USD
+2024-06,vn_iip,10.9,https://www.nso.gov.vn/en/data-and-statistics/2024/06/index-of-industrial-production-in-june-of-2024/,NSO trang IIP thang 6/2024; so uoc tinh
+2024-06,vn_pmi,54.7,https://vietnamnews.vn/economy/1658469/new-order-growth-surges-to-near-record-high-pmi.html,Jun-2024 article (01/07/2024)
+2024-06,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-06,vn_retail,9.1,https://www.nso.gov.vn/en/data-and-statistics/2024/07/socio-economic-situation-report-in-the-second-quarter-and-six-months-of-2024/,NSO bao cao quy II/2024; cau goc: thang 6 tang 1.1% mom va 9.1% yoy; khong neu gia tri thang
+2024-07,vn_core_cpi,2.61,https://www.nso.gov.vn/?p=52783,Lam phat co ban thang so cung ky; GSO/NSO
+2024-07,vn_cpi,4.36,https://www.nso.gov.vn/?p=52783,CPI thang so cung ky; GSO/NSO
+2024-07,vn_export,19.1,https://www.nso.gov.vn/en/data-and-statistics/2024/08/socio-economic-situation-report-in-july-and-7-months-of-2024/,NSO bao cao thang 7/2024; 35.92 ty USD
+2024-07,vn_iip,11.2,https://www.nso.gov.vn/en/data-and-statistics/2024/08/socio-economic-situation-report-in-july-and-7-months-of-2024/,NSO bao cao thang 7/2024
+2024-07,vn_pmi,54.7,https://vietnamnews.vn/economy/1662454/production-new-orders-expanded-in-august-pmi.html,Aug-2024 article (06/09/2024) cites Jul 54.7
+2024-07,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-07,vn_retail,9.4,https://www.nso.gov.vn/en/data-and-statistics/2024/08/socio-economic-situation-report-in-july-and-7-months-of-2024/,NSO bao cao thang 7/2024; 528.3 nghin ty VND
+2024-08,vn_core_cpi,2.53,https://www.nso.gov.vn/?p=53151,Lam phat co ban thang so cung ky; GSO/NSO
+2024-08,vn_cpi,3.45,https://www.nso.gov.vn/?p=53151,CPI thang so cung ky; GSO/NSO
+2024-08,vn_export,14.5,https://www.nso.gov.vn/en/data-and-statistics/2024/10/socio-economic-situation-report-in-august-and-8-months-of-2024/,NSO bao cao thang 8/2024; 37.59 ty USD
+2024-08,vn_iip,9.5,https://www.nso.gov.vn/en/data-and-statistics/2024/10/socio-economic-situation-report-in-august-and-8-months-of-2024/,NSO bao cao thang 8/2024
+2024-08,vn_pmi,52.4,https://vietnamnews.vn/economy/1662454/production-new-orders-expanded-in-august-pmi.html,Aug-2024 article
+2024-08,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-08,vn_retail,7.9,https://www.nso.gov.vn/en/data-and-statistics/2024/10/socio-economic-situation-report-in-august-and-8-months-of-2024/,NSO bao cao thang 8/2024; 526.6 nghin ty VND
+2024-09,vn_core_cpi,2.54,https://www.nso.gov.vn/?p=53351,Lam phat co ban thang so cung ky; GSO/NSO
+2024-09,vn_cpi,2.63,https://www.nso.gov.vn/?p=53351,CPI thang so cung ky; GSO/NSO
+2024-09,vn_export,10.7,https://www.nso.gov.vn/en/data-and-statistics/2024/11/socio-economic-situation-in-the-third-quarter-and-nine-months-of-2024/,NSO bao cao quy III/2024; so rieng thang 9: 34.05 ty USD
+2024-09,vn_iip,10.8,https://www.nso.gov.vn/en/data-and-statistics/2024/10/industrial-production-index-for-september-2024/,NSO trang IIP thang 9/2024; so uoc tinh
+2024-09,vn_pmi,47.3,https://en.baochinhphu.vn/viet-nams-pmi-drops-to-473-in-september-due-to-typhoon-yagi-impact-111241002102414178.htm,"Sep-2024 article (02/10/2024), Typhoon Yagi"
+2024-09,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-09,vn_retail,7.6,https://www.nso.gov.vn/en/data-and-statistics/2024/11/socio-economic-situation-in-the-third-quarter-and-nine-months-of-2024/,NSO bao cao quy III/2024; so rieng thang 9: 535.8 nghin ty VND
+2024-10,vn_core_cpi,2.68,https://thitruongtaichinhtiente.vn/print/63899.html,Lam phat co ban thang so cung ky; Bao dang 06/11/2024 dan TCTK
+2024-10,vn_cpi,2.89,https://thitruongtaichinhtiente.vn/print/63899.html,CPI thang so cung ky; Bao dang 06/11/2024 dan Tong cuc Thong ke; CPI 2.89% cung khop ban EN nso.gov.vn
+2024-10,vn_export,10.1,https://www.nso.gov.vn/en/data-and-statistics/2024/12/socio-economic-situation-report-in-october-and-10-months-of-2024/,NSO bao cao thang 10/2024; 35.59 ty USD
+2024-10,vn_iip,7.0,https://www.nso.gov.vn/en/data-and-statistics/2024/12/socio-economic-situation-report-in-october-and-10-months-of-2024/,NSO bao cao thang 10/2024
+2024-10,vn_pmi,51.2,https://vnanet.vn/en/graphic/economy-423/vietnam-manufacturing-returns-to-expansion-7697653.html,VNA graphic (11/11/2024); year inferred from publish date
+2024-10,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-10,vn_retail,7.1,https://www.nso.gov.vn/en/data-and-statistics/2024/12/socio-economic-situation-report-in-october-and-10-months-of-2024/,NSO bao cao thang 10/2024; 545.7 nghin ty VND
+2024-11,vn_core_cpi,2.77,https://baodauthau.vn/cpi-thang-112024-tang-013-so-voi-thang-truoc-post170545.html,Lam phat co ban thang so cung ky; Trung voi CPI 2.77% - da xac nhan 2 cau rieng trong bai
+2024-11,vn_cpi,2.77,https://baodauthau.vn/cpi-thang-112024-tang-013-so-voi-thang-truoc-post170545.html,CPI thang so cung ky; Bao Dau thau 06/12/2024 dan TCTK; CPI va LPCB cung 2.77% (da kiem 2 cau rieng)
+2024-11,vn_export,8.2,https://www.nso.gov.vn/en/data-and-statistics/2024/12/socio-economic-situation-in-november-and-11-months-of-2024/,NSO bao cao thang 11/2024; 33.73 ty USD
+2024-11,vn_iip,8.9,https://www.nso.gov.vn/en/data-and-statistics/2024/12/socio-economic-situation-in-november-and-11-months-of-2024/,NSO bao cao thang 11/2024
+2024-11,vn_pmi,50.8,https://vietnamnews.vn/economy/1690038/vietnam-pmi-stands-at-49-8-in-december.html,Dec-2024 article (03/01/2025) cites Nov 50.8
+2024-11,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-11,vn_retail,8.8,https://www.nso.gov.vn/en/data-and-statistics/2024/12/socio-economic-situation-in-november-and-11-months-of-2024/,NSO bao cao thang 11/2024; 562.0 nghin ty VND
+2024-12,vn_core_cpi,2.85,https://www.nso.gov.vn/?p=54469,Lam phat co ban thang so cung ky; GSO/NSO
+2024-12,vn_cpi,2.94,https://www.nso.gov.vn/?p=54469,CPI thang so cung ky; GSO/NSO
+2024-12,vn_export,12.8,https://www.nso.gov.vn/en/highlight/2025/02/socio-economic-situation-in-the-fourth-quarter-and-2024/,NSO bao cao quy IV/2024; so rieng thang 12: 35.53 ty USD
+2024-12,vn_iip,8.8,https://www.nso.gov.vn/en/data-and-statistics/2025/01/industrial-production-index-in-december-2024/,NSO trang IIP thang 12/2024; so uoc tinh
+2024-12,vn_pmi,49.8,https://vietnamnews.vn/economy/1690038/vietnam-pmi-stands-at-49-8-in-december.html,Dec-2024 article
+2024-12,vn_refi,4.50,https://luatvietnam.vn/tai-chinh/quyet-dinh-1123-qd-nhnn-2023-lai-suat-cho-vay-qua-dem-va-cho-vay-bu-dap-thieu-hut-von-255980-d1.html,QD 1123/QD-NHNN: tai cap von 4.5%/nam hieu luc 19/6/2023; SBV 08/01/2025 (sbv.gov.vn/en/w/sbv622027) xac nhan giu nguyen LS dieu hanh nam 2024 - suy ra khong doi
+2024-12,vn_retail,9.3,https://www.nso.gov.vn/en/highlight/2025/02/socio-economic-situation-in-the-fourth-quarter-and-2024/,NSO bao cao quy IV/2024; so rieng thang 12: 570.7 nghin ty VND
+2025-01,vn_core_cpi,3.07,https://www.nso.gov.vn/en/data-and-statistics/2025/02/consumer-price-index-gold-price-index-and-us-dollar-price-index-january-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-01,vn_cpi,3.63,https://www.nso.gov.vn/en/data-and-statistics/2025/02/consumer-price-index-gold-price-index-and-us-dollar-price-index-january-2025/,CPI thang so cung ky; GSO/NSO
+2025-01,vn_export,-0.9,https://www.nso.gov.vn/en/data-and-statistics/2025/02/socio-economic-situation-in-january-of-2025/,NSO bao cao thang 1/2025; 35.09 ty USD; Tet thang 1
+2025-01,vn_iip,0.6,https://www.nso.gov.vn/en/data-and-statistics/2025/02/socio-economic-situation-in-january-of-2025/,NSO bao cao thang 1/2025; Tet 2025 roi vao thang 1 (it ngay lam viec hon)
+2025-01,vn_pmi,48.9,https://vietnamnews.vn/economy/1691543/viet-nam-s-manufacturing-pmi-slips-into-contraction-in-january.html,Jan-2025 article (release 03/02/2025)
+2025-01,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-01,vn_retail,9.5,https://www.nso.gov.vn/en/data-and-statistics/2025/02/socio-economic-situation-in-january-of-2025/,NSO bao cao thang 1/2025; 573.3 nghin ty VND
+2025-02,vn_core_cpi,2.87,https://www.nso.gov.vn/?p=55186,Lam phat co ban thang so cung ky; GSO/NSO
+2025-02,vn_cpi,2.91,https://www.nso.gov.vn/?p=55186,CPI thang so cung ky; GSO/NSO
+2025-02,vn_export,25.7,https://www.nso.gov.vn/en/data-and-statistics/2025/03/socio-economic-situation-in-february-and-2-months-of-2025/,NSO bao cao thang 2/2025; 31.11 ty USD
+2025-02,vn_iip,17.2,https://www.nso.gov.vn/en/data-and-statistics/2025/03/socio-economic-situation-in-february-and-2-months-of-2025/,NSO bao cao thang 2/2025
+2025-02,vn_pmi,49.2,https://vietnamnews.vn/economy/1693247/viet-nam-s-manufacturers-see-optimistic-outlook-despite-low-february-pmi.html,Feb-2025 article (04/03/2025)
+2025-02,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-02,vn_retail,9.4,https://www.nso.gov.vn/en/data-and-statistics/2025/03/socio-economic-situation-in-february-and-2-months-of-2025/,NSO bao cao thang 2/2025; 561.7 nghin ty VND; cau goc bi thieu ten thang - suy theo ngu canh la thang 2
+2025-03,vn_core_cpi,3.10,https://www.nso.gov.vn/?p=55802,"Lam phat co ban thang so cung ky; GSO cong bo lam tron 1 chu so thap phan (3,1%)"
+2025-03,vn_cpi,3.13,https://www.nso.gov.vn/?p=55802,CPI thang so cung ky; GSO/NSO
+2025-03,vn_export,14.5,https://www.nso.gov.vn/en/data-and-statistics/2025/04/report-on-socio-economic-situation-in-quarter-i-in-2025/,NSO bao cao quy I/2025; so rieng thang 3: 38.51 ty USD
+2025-03,vn_iip,8.6,https://www.eastspring.com/docs/librariesprovider21/news/about-us/ban-tin-eastspring-thang-03-2025-data-as-of-31-03-25.pdf,KEM CHAC: nguon thu cap (ban tin quy Eastspring) ghi IIP thang 3/2025 tang 8.6% yoy; World Bank macro update cung neu 8.6%; NSO chi co so quy I
+2025-03,vn_pmi,50.5,https://en.vneconomy.vn/vietnamese-manufacturing-sector-returns-to-growth-sp-global.htm,Mar-2025 article (02/04/2025)
+2025-03,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-03,vn_retail,10.8,https://www.nso.gov.vn/en/data-and-statistics/2025/04/report-on-socio-economic-situation-in-quarter-i-in-2025/,NSO bao cao quy I/2025; so rieng thang 3: 570.9 nghin ty VND
+2025-04,vn_core_cpi,3.14,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-tu-va-4-thang-dau-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-04,vn_cpi,3.12,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-tu-va-4-thang-dau-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-04,vn_export,19.8,https://www.nso.gov.vn/en/data-and-statistics/2025/05/report-on-socio-economic-situation-in-april-and-four-months-of-2025/,NSO bao cao thang 4/2025; 37.45 ty USD
+2025-04,vn_iip,8.9,https://www.nso.gov.vn/en/data-and-statistics/2025/05/report-on-socio-economic-situation-in-april-and-four-months-of-2025/,NSO bao cao thang 4/2025
+2025-04,vn_pmi,45.6,https://vietnamnews.vn/economy/1717033/viet-nam-s-manufacturing-pmi-declines-amid-tariff-announcements.html,Apr-2025 article (05/05/2025)
+2025-04,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-04,vn_retail,11.1,https://www.nso.gov.vn/en/data-and-statistics/2025/05/report-on-socio-economic-situation-in-april-and-four-months-of-2025/,NSO bao cao thang 4/2025; 582.1 nghin ty VND
+2025-05,vn_core_cpi,3.33,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-nam-va-5-thang-dau-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-05,vn_cpi,3.24,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-nam-va-5-thang-dau-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-05,vn_export,17.0,https://www.nso.gov.vn/en/data-and-statistics/2025/06/report-on-socio-economic-situation-in-may-and-five-months-of-2025/,NSO bao cao thang 5/2025; 39.6 ty USD
+2025-05,vn_iip,9.4,https://www.nso.gov.vn/en/data-and-statistics/2025/06/report-on-socio-economic-situation-in-may-and-five-months-of-2025/,NSO bao cao thang 5/2025
+2025-05,vn_pmi,49.8,https://en.vneconomy.vn/vietnams-pmi-drops-to-48-9-in-june.htm,Jun-2025 article (01/07/2025) cites May 49.8
+2025-05,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-05,vn_retail,10.2,https://www.nso.gov.vn/en/data-and-statistics/2025/06/report-on-socio-economic-situation-in-may-and-five-months-of-2025/,NSO bao cao thang 5/2025; 574.9 nghin ty VND
+2025-06,vn_core_cpi,3.46,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/07/tong-quan-thi-truong-gia-ca-thang-sau-quy-ii-va-6-thang-dau-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-06,vn_cpi,3.57,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2025/07/tong-quan-thi-truong-gia-ca-thang-sau-quy-ii-va-6-thang-dau-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-06,vn_export,16.3,https://www.nso.gov.vn/en/data-and-statistics/2025/07/report-on-socio-economic-situation-in-second-quarter-and-six-months-of-2025/,NSO bao cao quy II/2025; so rieng thang 6: 39.49 ty USD
+2025-06,vn_iip,10.8,https://kirins.vn/upload_images/files/2025/07/11/bao-cao-tinh-hinh-ktvm-t6_2025.pdf,KEM CHAC (nguon thu cap): bao cao vi mo VNCSI/Kirins thang 6/2025 trich GSO - IIP thang 6 tang 4.1% mom va 10.8% yoy; URL goc vncsi.com.vn redirect sang kirins.vn; NSO chi co so 6 thang
+2025-06,vn_pmi,48.9,https://en.vneconomy.vn/vietnams-pmi-drops-to-48-9-in-june.htm,Jun-2025 article
+2025-06,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-06,vn_retail,8.3,https://www.nso.gov.vn/en/data-and-statistics/2025/07/report-on-socio-economic-situation-in-second-quarter-and-six-months-of-2025/,NSO bao cao quy II/2025; so rieng thang 6: 570.2 nghin ty VND
+2025-07,vn_core_cpi,3.30,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-bay-va-7-thang-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-07,vn_cpi,3.19,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/08/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-bay-va-7-thang-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-07,vn_export,16.0,https://www.nso.gov.vn/en/data-and-statistics/2025/08/report-on-socio-economic-situation-in-july-and-7-months-of-2025/,NSO bao cao thang 7/2025; 42.27 ty USD
+2025-07,vn_iip,8.5,https://www.nso.gov.vn/en/data-and-statistics/2025/08/report-on-socio-economic-situation-in-july-and-7-months-of-2025/,NSO bao cao thang 7/2025
+2025-07,vn_pmi,52.4,https://en.vneconomy.vn/vietnams-manufacturing-sector-maintains-growth-in-august-sp-report.htm,Aug-2025 article (03/09/2025) cites Jul 52.4
+2025-07,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-07,vn_retail,9.2,https://www.nso.gov.vn/en/data-and-statistics/2025/08/report-on-socio-economic-situation-in-july-and-7-months-of-2025/,NSO bao cao thang 7/2025; 576.4 nghin ty VND
+2025-08,vn_core_cpi,3.25,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-tam-va-8-thang-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-08,vn_cpi,3.24,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/09/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-tam-va-8-thang-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-08,vn_export,14.5,https://www.nso.gov.vn/en/data-and-statistics/2025/09/report-on-socio-economic-situation-in-august-and-8-months-of-2025/,NSO bao cao thang 8/2025; 43.39 ty USD
+2025-08,vn_iip,8.9,https://www.nso.gov.vn/en/data-and-statistics/2025/09/report-on-socio-economic-situation-in-august-and-8-months-of-2025/,NSO bao cao thang 8/2025
+2025-08,vn_pmi,50.4,https://en.vneconomy.vn/vietnams-manufacturing-sector-maintains-growth-in-august-sp-report.htm,Aug-2025 article
+2025-08,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-08,vn_retail,10.6,https://www.nso.gov.vn/en/data-and-statistics/2025/09/report-on-socio-economic-situation-in-august-and-8-months-of-2025/,NSO bao cao thang 8/2025; 588.2 nghin ty VND
+2025-09,vn_core_cpi,3.18,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-quy-iii-va-9-thang-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-09,vn_cpi,3.38,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/10/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-9-quy-iii-va-9-thang-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-09,vn_export,24.7,https://www.nso.gov.vn/en/data-and-statistics/2025/12/socio-economic-situation-in-the-third-quarter-and-9-months-of-2025/,NSO bao cao quy III/2025; so rieng thang 9: 42.67 ty USD
+2025-09,vn_iip,13.6,https://shinhansec.com.vn/uploads/report/Vietnam_Econ_Update_-_251022_-_EngVer.pdf,Nguon thu cap: Shinhan Securities trich GSO - IIP tang 13.6% YoY in September 2025 (DSC cung neu 13.6%); trang IIP cua NSO chi co so 9 thang
+2025-09,vn_pmi,50.4,https://ven.congthuong.vn/manufacturing-pmi-in-vietnam-surges-to-54-5-points-in-early-q4-58214.html,Oct-2025 article (04/11/2025) cites Sep 50.4
+2025-09,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-09,vn_retail,11.3,https://www.nso.gov.vn/en/data-and-statistics/2025/12/socio-economic-situation-in-the-third-quarter-and-9-months-of-2025/,NSO bao cao quy III/2025; so rieng thang 9: 598.7 nghin ty VND
+2025-10,vn_core_cpi,3.30,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-muoi-va-10-thang-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-10,vn_cpi,3.25,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/11/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-muoi-va-10-thang-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-10,vn_export,17.5,https://www.nso.gov.vn/en/data-and-statistics/2025/11/report-on-socio-economic-situation-in-october-and-10-months-of-2025/,NSO bao cao thang 10/2025; 42.05 ty USD
+2025-10,vn_iip,10.8,https://www.nso.gov.vn/en/data-and-statistics/2025/11/report-on-socio-economic-situation-in-october-and-10-months-of-2025/,NSO bao cao thang 10/2025
+2025-10,vn_pmi,54.5,https://ven.congthuong.vn/manufacturing-pmi-in-vietnam-surges-to-54-5-points-in-early-q4-58214.html,Oct-2025 article
+2025-10,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-10,vn_retail,7.2,https://www.nso.gov.vn/en/data-and-statistics/2025/11/report-on-socio-economic-situation-in-october-and-10-months-of-2025/,NSO bao cao thang 10/2025; 598.4 nghin ty VND; luu y 598.4/545.7 (T10/2024 uoc ban dau) = +9.7% nen co dieu chinh so goc
+2025-11,vn_core_cpi,3.28,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-muoi-mot-va-11-thang-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-11,vn_cpi,3.58,https://www.nso.gov.vn/tin-tuc-thong-ke/2025/12/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-muoi-mot-va-11-thang-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-11,vn_export,15.1,https://www.nso.gov.vn/en/data-and-statistics/2025/12/report-on-socio-economic-situation-in-november-and-11-months-of-2025/,NSO bao cao thang 11/2025; 39.07 ty USD
+2025-11,vn_iip,10.8,https://www.nso.gov.vn/en/data-and-statistics/2025/12/report-on-socio-economic-situation-in-november-and-11-months-of-2025/,NSO bao cao thang 11/2025
+2025-11,vn_pmi,53.8,https://vietnamnews.vn/economy/1733087/vn-manufacturing-sector-remains-firmly-inside-growth-territory-in-final-month-of-2025.html,Dec-2025 article (02/01/2026) cites Nov 53.8
+2025-11,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-11,vn_retail,7.1,https://www.nso.gov.vn/en/data-and-statistics/2025/12/report-on-socio-economic-situation-in-november-and-11-months-of-2025/,NSO bao cao thang 11/2025; 601.2 nghin ty VND
+2025-12,vn_core_cpi,3.27,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-muoi-hai-quy-iv-va-nam-2025/,Lam phat co ban thang so cung ky; GSO/NSO
+2025-12,vn_cpi,3.48,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/01/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-muoi-hai-quy-iv-va-nam-2025/,CPI thang so cung ky; GSO/NSO
+2025-12,vn_export,23.8,https://www.nso.gov.vn/en/data-and-statistics/2026/01/socio-economic-situation-in-the-fourth-quarter-and-2025/,NSO bao cao quy IV/2025; so rieng thang 12: 44.03 ty USD
+2025-12,vn_iip,10.1,https://www.nso.gov.vn/en/data-and-statistics/2026/01/industrial-production-index-in-december-2025/,NSO trang IIP thang 12/2025; so uoc tinh
+2025-12,vn_pmi,53.0,https://vietnamnews.vn/economy/1733087/vn-manufacturing-sector-remains-firmly-inside-growth-territory-in-final-month-of-2025.html,Dec-2025 article
+2025-12,vn_refi,4.50,https://diendandoanhnghiep.vn/con-du-dia-giam-lai-vay-10156795.html,"Bai 29/06/2025 ghi tai cap von 'duy tri o muc 4,5%' (dan UOB); goc QD 1123 hieu luc 19/6/2023; khong tim thay QD thay the - suy ra khong doi"
+2025-12,vn_retail,9.8,https://www.nso.gov.vn/en/data-and-statistics/2026/01/socio-economic-situation-in-the-fourth-quarter-and-2025/,NSO bao cao quy IV/2025; so rieng thang 12: 627.8 nghin ty VND
+2026-01,vn_core_cpi,3.19,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-mot-nam-2026/,Lam phat co ban thang so cung ky; GSO/NSO
+2026-01,vn_cpi,2.53,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/02/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-mot-nam-2026/,CPI thang so cung ky; GSO/NSO
+2026-01,vn_export,29.7,https://www.nso.gov.vn/en/highlight/2026/03/report-socio-economic-performance-in-january-2026/,NSO bao cao thang 1/2026; 43.19 ty USD
+2026-01,vn_iip,21.5,https://www.nso.gov.vn/en/highlight/2026/03/report-socio-economic-performance-in-january-2026/,NSO bao cao thang 1/2026; nen so sanh thap do Tet 2025 roi vao thang 1
+2026-01,vn_pmi,52.5,https://vietnamnews.vn/economy/1766568/pmi-hits-four-month-high-in-february.html,Feb-2026 article (03/03/2026) cites Jan 52.5
+2026-01,vn_refi,4.50,https://theinvestor.vn/when-money-is-no-longer-cheap-d18294.html,Bai 04/02/2026 (UOB) noi giu nguyen tai cap von 4.5%; khong tim thay QD thay the
+2026-01,vn_retail,9.3,https://www.nso.gov.vn/en/highlight/2026/03/report-socio-economic-performance-in-january-2026/,NSO bao cao thang 1/2026; 632.4 nghin ty VND
+2026-02,vn_core_cpi,3.74,https://www.nso.gov.vn/tin-tuc-thong-ke/2026/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-hai-va-02-thang-dau-nam-2026/,Lam phat co ban thang so cung ky; GSO/NSO
+2026-02,vn_cpi,3.35,https://www.nso.gov.vn/tin-tuc-thong-ke/2026/03/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-hai-va-02-thang-dau-nam-2026/,CPI thang so cung ky; GSO/NSO
+2026-02,vn_export,5.7,https://www.nso.gov.vn/en/data-and-statistics/2026/03/report-socio-economic-performance-in-february-2026/,NSO bao cao thang 2/2026; 33.06 ty USD
+2026-02,vn_iip,1.0,https://www.nso.gov.vn/en/data-and-statistics/2026/03/report-socio-economic-performance-in-february-2026/,NSO bao cao thang 2/2026
+2026-02,vn_pmi,54.3,https://vietnamnews.vn/economy/1766568/pmi-hits-four-month-high-in-february.html,Feb-2026 article
+2026-02,vn_refi,4.50,https://theinvestor.vn/when-money-is-no-longer-cheap-d18294.html,Bai 04/02/2026 (UOB) noi giu nguyen tai cap von 4.5%; khong tim thay QD thay the
+2026-02,vn_retail,8.5,https://www.nso.gov.vn/en/data-and-statistics/2026/03/report-socio-economic-performance-in-february-2026/,NSO bao cao thang 2/2026; 613.7 nghin ty VND
+2026-03,vn_core_cpi,3.96,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-ba-va-quy-i-nam-2026/,Lam phat co ban thang so cung ky; GSO/NSO
+2026-03,vn_cpi,4.65,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/04/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-ba-va-quy-i-nam-2026/,CPI thang so cung ky; GSO/NSO
+2026-03,vn_export,20.1,https://www.nso.gov.vn/en/data-and-statistics/2026/04/report-on-socio-economic-situation-in-quarter-i-in-2026/,NSO bao cao quy I/2026; so rieng thang 3: 46.44 ty USD
+2026-03,vn_iip,6.9,https://www.nso.gov.vn/en/data-and-statistics/2026/04/index-of-industrial-production-in-march-of-2026/,NSO trang IIP thang 3/2026 (giam 18.8% mom; tang 6.9% yoy); Shinhan/Vietstock cung neu 6.9%
+2026-03,vn_pmi,51.2,https://vietnamnews.vn/economy/1780814/new-manufacturing-orders-decrease-as-costs-rise.html,Apr-2026 article (07/05/2026) cites Mar 51.2
+2026-03,vn_refi,4.50,https://theinvestor.vn/when-money-is-no-longer-cheap-d18294.html,Bai 04/02/2026 (UOB) noi giu nguyen tai cap von 4.5%; khong tim thay QD thay the
+2026-03,vn_retail,12.1,https://www.nso.gov.vn/en/data-and-statistics/2026/04/report-on-socio-economic-situation-in-quarter-i-in-2026/,NSO bao cao quy I/2026; so rieng thang 3: 638.6 nghin ty VND
+2026-04,vn_core_cpi,4.66,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-tu-va-4-thang-dau-nam-2026/,Lam phat co ban thang so cung ky; GSO/NSO
+2026-04,vn_cpi,5.46,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/05/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-tu-va-4-thang-dau-nam-2026/,CPI thang so cung ky; GSO/NSO
+2026-04,vn_export,21.0,https://www.nso.gov.vn/en/data-and-statistics/2026/07/report-on-socio-economic-situation-in-april-and-four-months-of-2026/,NSO bao cao thang 4/2026; 45.52 ty USD
+2026-04,vn_iip,9.9,https://www.nso.gov.vn/en/data-and-statistics/2026/07/report-on-socio-economic-situation-in-april-and-four-months-of-2026/,NSO bao cao thang 4/2026
+2026-04,vn_pmi,50.5,https://vietnamnews.vn/economy/1780814/new-manufacturing-orders-decrease-as-costs-rise.html,Apr-2026 article
+2026-04,vn_refi,4.50,https://theinvestor.vn/when-money-is-no-longer-cheap-d18294.html,Bai 04/02/2026 (UOB) noi giu nguyen tai cap von 4.5%; khong tim thay QD thay the
+2026-04,vn_retail,12.1,https://www.nso.gov.vn/en/data-and-statistics/2026/07/report-on-socio-economic-situation-in-april-and-four-months-of-2026/,NSO bao cao thang 4/2026; 646.3 nghin ty VND
+2026-05,vn_core_cpi,4.67,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-nam-va-5-thang-dau-nam-2026/,Lam phat co ban thang so cung ky; GSO/NSO
+2026-05,vn_cpi,5.60,https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2026/06/chi-so-gia-tieu-dung-chi-so-gia-vang-va-chi-so-gia-do-la-my-thang-nam-va-5-thang-dau-nam-2026/,CPI thang so cung ky; GSO/NSO
+2026-05,vn_export,18.0,https://www.nso.gov.vn/en/data-and-statistics/2026/06/report-on-socio-economic-situation-in-may-and-five-months-of-2026/,NSO bao cao thang 5/2026; 46.93 ty USD
+2026-05,vn_iip,8.8,https://www.nso.gov.vn/en/data-and-statistics/2026/06/report-on-socio-economic-situation-in-may-and-five-months-of-2026/,NSO bao cao thang 5/2026
+2026-05,vn_pmi,52.8,https://en.vneconomy.vn/manufacturing-sector-records-improvements-in-new-orders-and-output-sp-global.htm,May-2026 article (01/06/2026)
+2026-05,vn_refi,4.50,https://theinvestor.vn/when-money-is-no-longer-cheap-d18294.html,Bai 04/02/2026 (UOB) noi giu nguyen tai cap von 4.5%; khong tim thay QD thay the
+2026-05,vn_retail,11.8,https://www.nso.gov.vn/en/data-and-statistics/2026/06/report-on-socio-economic-situation-in-may-and-five-months-of-2026/,NSO bao cao thang 5/2026; 647.1 nghin ty VND
+2026-06,vn_core_cpi,4.50,https://www.nso.gov.vn/?p=61656,Lam phat co ban thang so cung ky; GSO/NSO
+2026-06,vn_cpi,4.69,https://www.nso.gov.vn/?p=61656,CPI thang so cung ky; GSO/NSO
+2026-06,vn_export,28.1,https://www.nso.gov.vn/en/data-and-statistics/2026/08/report-socio-economic-performance-in-second-quarter-and-the-first-half-of-2026/,NSO bao cao quy II/2026; so rieng thang 6: 50.79 ty USD
+2026-06,vn_iip,12.7,https://www.nso.gov.vn/en/data-and-statistics/2026/07/index-of-industrial-production-in-june-of-2026/,NSO trang IIP thang 6/2026; so uoc tinh
+2026-06,vn_pmi,51.8,https://vietnamnews.vn/economy/1784554/manufacturing-sector-ends-first-half-of-2026-with-firm-growth-as-pmi-holds-above-no-change-mark.html,Jun-2026 article (02/07/2026)
+2026-06,vn_refi,4.50,https://theinvestor.vn/when-money-is-no-longer-cheap-d18294.html,Bai 04/02/2026 (UOB) noi giu nguyen tai cap von 4.5%; khong tim thay QD thay the
+2026-06,vn_retail,14.8,https://www.nso.gov.vn/en/data-and-statistics/2026/08/report-socio-economic-performance-in-second-quarter-and-the-first-half-of-2026/,NSO bao cao quy II/2026; so rieng thang 6: 665.6 nghin ty VND
+2026-07,vn_core_cpi,4.63,https://vneconomy.vn/cpi-thang-7-giam-nhe-nho-gia-nhien-lieu-va-thuc-pham-ha-nhiet.htm,Lam phat co ban thang so cung ky; VnEconomy dan Cuc Thong ke; CPI 4.45% khop trang NSO thang 7/2026
+2026-07,vn_cpi,4.45,https://vneconomy.vn/cpi-thang-7-giam-nhe-nho-gia-nhien-lieu-va-thuc-pham-ha-nhiet.htm,CPI thang so cung ky; VnEconomy dan Cuc Thong ke; CPI 4.45% khop trang NSO thang 7/2026
+2026-07,vn_export,25.0,https://www.nso.gov.vn/en/data-and-statistics/2026/08/report-socio-economic-performance-in-july-and-7-months-of-2026/,NSO bao cao thang 7/2026; 53.08 ty USD
+2026-07,vn_iip,14.5,https://www.nso.gov.vn/en/data-and-statistics/2026/08/report-socio-economic-performance-in-july-and-7-months-of-2026/,NSO bao cao thang 7/2026
+2026-07,vn_pmi,52.9,https://vietnamnews.vn/economy/1796802/manufacturing-growth-accelerates-in-july-as-demand-strengthens-inflation-eases.html,Jul-2026 article (04/08/2026)
+2026-07,vn_refi,4.50,https://24hmoney.vn/news/lai-suat-4-5-co-the-neo-den-het-2027-c4a2844272.html,Bai 14/10/2026 (UOB) noi giu nguyen tai cap von 4.5%/nam; khong tim thay QD thay the
+2026-07,vn_retail,14.5,https://www.nso.gov.vn/en/data-and-statistics/2026/08/report-socio-economic-performance-in-july-and-7-months-of-2026/,NSO bao cao thang 7/2026; 669.1 nghin ty VND
+2026-08,vn_core_cpi,4.55,https://vneconomy.vn/gia-xang-dau-day-cpi-thang-8-tang-047.htm,Lam phat co ban thang so cung ky; VnEconomy dan Cuc Thong ke; CPI 4.89% khop trang NSO thang 8/2026
+2026-08,vn_cpi,4.89,https://vneconomy.vn/gia-xang-dau-day-cpi-thang-8-tang-047.htm,CPI thang so cung ky; VnEconomy dan Cuc Thong ke; CPI 4.89% khop trang NSO thang 8/2026
+2026-08,vn_export,26.0,https://www.nso.gov.vn/en/data-and-statistics/2026/09/report-socio-economic-performance-in-august-and-8-months-of-2026/,NSO bao cao thang 8/2026; 54.79 ty USD
+2026-08,vn_iip,14.4,https://www.nso.gov.vn/en/data-and-statistics/2026/09/report-socio-economic-performance-in-august-and-8-months-of-2026/,NSO bao cao thang 8/2026
+2026-08,vn_pmi,53.3,https://vietnamnews.vn/economy/1801031/manufacturing-growth-slows-slightly-in-september.html,Sep-2026 article (01/10/2026) cites Aug 53.3
+2026-08,vn_refi,4.50,https://24hmoney.vn/news/lai-suat-4-5-co-the-neo-den-het-2027-c4a2844272.html,Bai 14/10/2026 (UOB) noi giu nguyen tai cap von 4.5%/nam; khong tim thay QD thay the
+2026-08,vn_retail,14.9,https://www.nso.gov.vn/en/data-and-statistics/2026/09/report-socio-economic-performance-in-august-and-8-months-of-2026/,NSO bao cao thang 8/2026; 679.8 nghin ty VND
+2026-09,vn_core_cpi,4.45,https://www.nso.gov.vn/?p=62508,Lam phat co ban thang so cung ky; GSO/NSO
+2026-09,vn_cpi,5.08,https://www.nso.gov.vn/?p=62508,CPI thang so cung ky; GSO/NSO
+2026-09,vn_export,39.1,https://thuehaiquan.tapchikinhtetaichinh.vn/xuat-khau-vuot-moc-434-ty-usd-168586.html,Cuc Thong ke cong bo 3/10/2026 qua Tap chi KTTC; 59.48 ty USD; khop voi 59.48/42.67 (T9/2025) ~ +39.4%
+2026-09,vn_iip,16.7,https://www.nso.gov.vn/en/data-and-statistics/2026/10/index-of-industrial-production-in-september-of-2026/,NSO trang IIP thang 9/2026; than bai ghi nham chu June nhung tieu de va ky tham chieu la 9/2026; bao chi (Bo Cong Thuong) neu 16.65%
+2026-09,vn_pmi,51.9,https://vietnamnews.vn/economy/1801031/manufacturing-growth-slows-slightly-in-september.html,Sep-2026 article; latest published
+2026-09,vn_refi,4.50,https://24hmoney.vn/news/lai-suat-4-5-co-the-neo-den-het-2027-c4a2844272.html,Bai 14/10/2026 (UOB) noi giu nguyen tai cap von 4.5%/nam; khong tim thay QD thay the
+2026-09,vn_retail,14.1,https://www.vietnamplus.vn/thi-truong-noi-dia-tang-toc-dong-luc-quan-trong-cua-tang-truong-kinh-te-post1140148.vnp,Cuc Thong ke qua VietnamPlus; 690.6 nghin ty VND; tang 14.1% so voi thang 9 nam truoc
+2026-10,vn_core_cpi,4.04,https://vietstock.vn/2026/11/cpi-muoi-thang-dau-nam-2026-tang-457-lam-phat-co-ban-tang-424-so-voi-cung-ky-nam-truoc-761-1510770.htm,Lam phat co ban thang 10 so cung ky (Cuc Thong ke 3/11/2026 qua Vietstock); 4.24% la binh quan 10 thang - The Edge ghi nham la thang 10
+2026-10,vn_cpi,5.09,https://www.nso.gov.vn/en/data-and-statistics/2026/11/consumer-price-index-cpi-gold-price-index-and-us-dollar-price-index-in-october-and-ten-months-of-2026/,CPI thang 10 so cung ky; NSO 3/11/2026
+2026-10,vn_export,51.4,https://theedgemalaysia.com/node/824304,The Edge trich Cuc Thong ke 3/11/2026; 64.67 ty USD (khop mekongasean/Tap chi KTTC); Hai quan ghi +53.8% - verify ban NSO goc
+2026-10,vn_iip,15.0,https://www.nso.gov.vn/en/data-and-statistics/2026/11/index-of-industrial-production-in-october-of-2026/,NSO trang IIP thang 10/2026; +2.3% so thang 9
+2026-10,vn_pmi,52.3,https://www.rttnews.com/3706914/vietnam-manufacturing-sector-picks-up-steam-in-october-s-p-global.aspx,S&P Global cong bo 2/11/2026; RTTNews 1/11 ET; thang 9 = 51.9 khop; ban tin goc pmi.spglobal.com tra 403
+2026-10,vn_refi,4.50,https://24hmoney.vn/news/lai-suat-4-5-co-the-neo-den-het-2027-c4a2844272.html,Den 10/11/2026 khong tim thay QD SBV thay doi lai suat tai cap von
+2026-10,vn_retail,14.7,https://theedgemalaysia.com/node/824304,"The Edge trich Cuc Thong ke 3/11/2026; chi 1 nguon, chua doi chieu ban NSO tieng Viet - verify"
+2026-11,vn_core_cpi,3.68,https://vietstock.vn/2026/12/cpi-thang-112026-giam-141-lam-phat-co-ban-giam-011-so-voi-thang-truoc-761-1520198.htm,Lam phat co ban thang 11 so cung ky; -0.11% m/m; Cuc Thong ke 3/12/2026
+2026-11,vn_cpi,3.14,https://vietstock.vn/2026/12/cpi-thang-112026-giam-141-lam-phat-co-ban-giam-011-so-voi-thang-truoc-761-1520198.htm,CPI thang 11 so cung ky; Cuc Thong ke 3/12/2026; -1.41% m/m do xang dau; Thanh Nien cung so
+2026-11,vn_export,66.1,https://en.vietnamplus.vn/vietnam-posts-third-consecutive-monthly-trade-surplus-post356481.vnp,"Cuc Thong ke 3/12/2026; 65.32 ty USD, +1% so thang 10; VietnamNet cung so"
+2026-11,vn_iip,18.6,https://en.vietnamplus.vn/industrial-production-up-13-in-11-months-post356643.vnp,Cuc Thong ke cong bo 3/12/2026 qua Vietnam+ 6/12; VOV cung so 18.6 (post1356125); +3.6% so thang 10; 1 nguon khac ghi 18.5 - chua thay ban NSO goc
+2026-11,vn_pmi,52.1,https://www.newsquawk.com/headlines/vietnamese-sp-global-manufacturing-pmi-nov-521-prev-523,S&P Global cong bo 1/12/2026; chi 1 nguon Newsquawk (prev 52.3 khop) - verify ban tin goc pmi.spglobal.com
+2026-11,vn_refi,4.50,https://24hmoney.vn/news/lai-suat-4-5-co-the-neo-den-het-2027-c4a2844272.html,Den 1/12/2026 khong tim thay QD SBV thay doi lai suat tai cap von
+2026-11,vn_retail,16.7,https://vietstock.vn/2026/12/tong-doanh-thu-ban-le-hang-hoa-dich-vu-tang-167-trong-thang-11-lam-phat-ha-nhiet-768-1520278.htm,"Cuc Thong ke 3/12/2026 qua Vietstock; uoc 718 nghin ty VND, +2.3% so thang 10"

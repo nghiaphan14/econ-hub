@@ -1,0 +1,118 @@
+{
+ "week": "2026-12-10",
+ "data_to": "Mỹ: 2026-10 (việc làm, thất nghiệp tới 2026-11; lãi suất Fed cập nhật 9/12); Trung Quốc: 2026-10 cho IIP/bán lẻ, PPI tới 2026-11 (xuất khẩu TQ trên dashboard vẫn tới 2026-09 — số tháng 11 có trong mục sự kiện); Việt Nam: 2026-11 đủ 7 chỉ số. Dầu, tỷ giá, chứng khoán, yield curve đến 9–10/12. Kỳ này chạy cách kỳ trước 2 ngày.",
+ "headline": "Không nước nào đổi pha so với kỳ 8/12: Mỹ Quá nóng (chưa xác nhận), Trung Quốc ranh giới Phục hồi / Quá nóng với hướng sắp tới Đình lạm, Việt Nam Phục hồi (chưa xác nhận). Tin lớn nhất: Fed tăng 25 bps lên 4,00–4,25% như dự kiến, nhưng dot plot báo thêm 2 lần tăng trong 2027 (trung vị cuối 2027 khoảng 4,6%, tháng 9 là 4,1%) — Fed chọn chống lạm phát dù việc làm tháng 11 âm. Trung Quốc: xuất khẩu tháng 11 +30,2% sát dự báo, PPI hạ về 5,3%. Brent về quanh 90 USD và tỷ giá USD/VND hạ nhiệt — hai điều kiện có lợi cho nhãn Phục hồi của Việt Nam.",
+ "countries": {
+  "US": {
+   "summary": "Fed 9/12 tăng 25 bps lên 4,00–4,25% (12–0), lần tăng thứ hai trong năm; dot plot: trung vị cuối 2027 khoảng 4,6% (tháng 9: 4,1%), tức thêm 2 lần tăng — 9 thành viên dự báo 2 lần, 8 người 3 lần. Việc làm tháng 11 −6 nghìn (dự báo +86 nghìn), thất nghiệp 4,0% (BLS). ISM sản xuất 55,4. Pha: hiện tại Quá nóng tháng 10 (tăng trưởng +0,63, lạm phát +0,26), chưa xác nhận; sắp tới ranh giới Quá nóng / Đình lạm (tăng trưởng +0,14, lạm phát +1,00). CPI tháng 11 công bố tối 10/12 giờ Việt Nam — chưa có trong kỳ này. Nhãn \"xác nhận: Suy giảm\" vẫn là lỗi kỹ thuật đã nêu.",
+   "meaning": "Fed nói rõ: lạm phát quan trọng hơn một tháng việc làm yếu. Lãi suất Mỹ sẽ cao lâu hơn dự tính hồi tháng 9 — vay mua nhà, mua đồ bền đắt hơn, USD được đỡ giá. Nếu việc làm tiếp tục yếu trong khi Fed vẫn tăng, rủi ro Mỹ trượt sang Đình lạm vào nửa đầu 2027 tăng lên."
+  },
+  "CN": {
+   "summary": "Xuất khẩu tháng 11 +30,2% (429,73 tỷ USD; dự báo +30,5%; tháng 10 +35,2%), nhập khẩu +41,8%, thặng dư 117,54 tỷ USD; xuất sang Mỹ +40,2%, vi mạch +122,1% (nguồn tổng hợp, cần kiểm bản GACC). CPI 0,6% đúng dự báo, lõi 0,8%; PPI 5,3% (dự báo 5,2%, tháng 10: 5,7%). Bộ Chính trị 7/12: tài khóa chủ động hơn, tiền tệ nới lỏng phù hợp, ưu tiên cầu nội địa 2027. IIP và bán lẻ tháng 11 ra khoảng 15/12. Pha: hiện tại ranh giới Phục hồi / Quá nóng (xác nhận Quá nóng), sắp tới Đình lạm (tăng trưởng −1,41, lạm phát +0,93), cảnh báo chuyển pha vẫn bật — không đổi.",
+   "meaning": "Xuất khẩu TQ vẫn rất mạnh nhờ phần cứng AI và hàng sang Mỹ tăng trước hạn đình chiến 10/1/2027; trong nước giá tiêu dùng gần như đứng yên. Bắc Kinh hứa hỗ trợ nhưng chưa có gói cụ thể. Giá đầu vào (PPI) đã qua đỉnh, nên áp lực tăng giá hàng TQ có thể dịu dần."
+  },
+  "VN": {
+   "summary": "Chưa có số tháng mới (số tháng 12 ra khoảng 6/1/2027). Số tháng 11 giữ nguyên: xuất khẩu +66,1%, IIP +18,6% (VOV cùng số), bán lẻ +16,7%, CPI 3,14%, lạm phát cơ bản 3,68%, PMI 52,1, tái cấp vốn 4,5%. Tỷ giá trung tâm 25.694 (9/12) và 25.692 (10/12), dưới kỷ lục 25.700 ngày 2/12; giá USD ngân hàng và tự do cùng giảm quanh quyết định Fed. Pha: hiện tại Phục hồi (tăng trưởng +1,24, lạm phát −0,69), chưa xác nhận; sắp tới Chưa rõ hướng — không đổi so với 8/12.",
+   "meaning": "Hai rủi ro chính cho nhãn Phục hồi — dầu và tỷ giá — tuần này cùng dịu: Brent về quanh 90 USD, VND bớt yếu. Nếu giữ được tới cuối tháng, CPI tháng 12 có cơ hội ở dưới 4% và nhãn được xác nhận. Nhưng dot plot Fed diều hâu nghĩa là USD có thể mạnh lại bất cứ lúc nào."
+  }
+ },
+ "watch": [
+  {
+   "date": "Tối 10/12 (giờ VN)",
+   "what": "CPI Mỹ tháng 11",
+   "check": "Lạm phát lõi giữ hoặc tăng → Mỹ được xác nhận Quá nóng, hợp với dot plot diều hâu; hạ rõ cùng việc làm yếu → kịch bản chính \"nguội dần\" mạnh lên."
+  },
+  {
+   "date": "~11–12/12",
+   "what": "Hội nghị Công tác Kinh tế Trung ương Trung Quốc",
+   "check": "Có con số kích thích tài khóa / tiêu dùng cụ thể không, hay chỉ lặp lại định hướng của Bộ Chính trị."
+  },
+  {
+   "date": "14–15/12",
+   "what": "G20 Miami — khả năng gặp Trump–Tập",
+   "check": "Có gia hạn đình chiến thuế quá 10/1/2027 không (hiện mới là dự báo)."
+  },
+  {
+   "date": "~15/12",
+   "what": "IIP, bán lẻ Trung Quốc tháng 11",
+   "check": "Bán lẻ âm là dấu hiệu kịch bản xấu; IIP dưới 4,8% là tăng trưởng tiếp tục chậm."
+  },
+  {
+   "date": "~23/12",
+   "what": "PCE Mỹ tháng 11",
+   "check": "PCE lõi trên 3,5% là ngưỡng kịch bản xấu."
+  },
+  {
+   "date": "1/1 – ~6/1/2027",
+   "what": "Thuế Section 232 tủ bếp/vanity lên 50%; PMI và số liệu Việt Nam tháng 12",
+   "check": "Việt Nam tháng 12 có giữ Phục hồi không: CPI còn dưới 4% và VND không mất giá thêm mạnh."
+  },
+  {
+   "date": "~9/1/2027",
+   "what": "Việc làm Mỹ tháng 12",
+   "check": "Âm tháng thứ 2 liên tiếp trong khi Fed vẫn báo tăng → nghiêng về kịch bản xấu (Đình lạm)."
+  }
+ ],
+ "scenarios": {
+  "horizon": "6–12 tháng tới (đến khoảng giữa đến cuối 2027)",
+  "note": "Giữ nguyên ba kịch bản. Thay đổi trong tuần: Fed tăng 9/12 đúng kịch bản chính, nhưng dot plot báo thêm 2 lần tăng trong 2027 — khác với giả định \"tăng rồi dừng\" của kịch bản chính, và gần hơn với một phần kịch bản xấu (Fed tăng nhiều lần). Chưa đổi kịch bản vì đây mới là dự báo của Fed, sẽ phụ thuộc CPI/PCE. Dầu dịu về quanh 90 USD, nằm trong vùng kịch bản chính. Việt Nam: tỷ giá hạ nhiệt, hỗ trợ CPI thấp.",
+  "items": [
+   {
+    "name": "Kịch bản chính: dầu hạ chậm, kinh tế nguội dần",
+    "tag": "base",
+    "story": "Dầu dao động 85–95 USD. Fed đã tăng lên 4,00–4,25% ngày 9/12; dot plot báo thêm 2 lần tăng trong 2027, kịch bản chính giả định Fed tăng ít hơn mức đó nếu lạm phát hạ. Lạm phát Mỹ hạ dần trong 2027. Trung Quốc tiếp tục chậm (IMF dự báo 4,0% năm 2027). Việt Nam giảm tốc từ khoảng 10% về 7,6–8,8% (ADB, UOB), CPI quanh 3–4% (tháng 11/2026 đã 3,14% nhờ xăng dầu; lạm phát cơ bản 3,68%); VND có thể yếu lại nhẹ (UOB dự báo 26.300/USD).",
+    "phases": "Mỹ: Quá nóng rồi nguội dần. Trung Quốc: chuyển rõ hơn sang Đình lạm. Việt Nam: dao động giữa Quá nóng và Phục hồi tùy giá dầu và tỷ giá.",
+    "signs": "Brent 85–95 USD; PCE lõi Mỹ không vượt 3,5%; việc làm Mỹ chậm nhưng không âm liên tục; bán lẻ Trung Quốc dưới 1% nhưng không âm; PMI Việt Nam vẫn trên 51."
+   },
+   {
+    "name": "Kịch bản tốt: có thỏa thuận ở Hormuz, dầu hạ nhanh",
+    "tag": "up",
+    "story": "Dầu về dưới 85 USD. Lạm phát hạ nhanh ở cả ba nước. Fed tăng tháng 12 rồi dừng hẳn. Người Mỹ giữ sức mua (Black Friday cho thấy sức chi vẫn còn). Việt Nam giữ tăng trưởng cao với lạm phát thấp hơn.",
+    "phases": "Mỹ và Việt Nam nghiêng về Phục hồi. Trung Quốc vẫn có thể Đình lạm nếu cầu nội địa không hồi.",
+    "signs": "Brent dưới 85 USD liên tục; CPI tổng Mỹ và Việt Nam giảm 2 tháng liền."
+   },
+   {
+    "name": "Kịch bản xấu: Fed phải tăng mạnh + dầu bật lại + TQ hard landing",
+    "tag": "down",
+    "story": "Lạm phát lõi Mỹ tiếp tục tăng buộc Fed tăng thêm nhiều lần trong 2027; đàm phán Iran đổ vỡ, dầu trên 120 USD. Chứng khoán Mỹ giảm sâu hơn, tiêu dùng gãy. USD mạnh, VND yếu, NHNN phải tăng lãi suất. Đơn hàng nội thất/gia dụng sang Mỹ giảm mạnh; thuế Section 232 tủ bếp lên 50% và hết hạn đình chiến Mỹ–Trung là rủi ro kép.",
+    "phases": "Mỹ, Trung Quốc: Đình lạm. Việt Nam: chuyển từ Quá nóng sang Đình lạm.",
+    "signs": "PCE lõi Mỹ trên 3,5% đi cùng việc làm âm thêm 1–2 tháng; Fed thực hiện đủ hoặc vượt 2 lần tăng trong dot plot 2027; Brent trên 120 USD; bán lẻ TQ âm; PMI Việt Nam dưới 50."
+   }
+  ]
+ },
+ "business": [
+  {
+   "title": "Cầu Mỹ: mùa lễ còn, nửa đầu 2027 thận trọng",
+   "text": "ISM và Black Friday cho thấy cầu vẫn có, nhưng việc làm tháng 11 âm là tín hiệu sớm thu nhập hộ gia đình chậm lại. Đối chiếu doanh số thực tế tuần lễ hội trước khi chốt kế hoạch đặt hàng quý 1–2/2027; ưu tiên mã bán đều."
+  },
+  {
+   "title": "Lãi suất Mỹ cao lâu hơn",
+   "text": "Fed đã tăng lên 4,00–4,25% và dự báo thêm 2 lần trong 2027. Thị trường nhà Mỹ yếu (NAHB tháng 11 thấp nhất từ 2012) — nhóm đồ bếp, nội thất mua theo nhà mới khó tăng mạnh trong nửa đầu 2027."
+  },
+  {
+   "title": "Tỷ giá: VND tạm dịu",
+   "text": "Tỷ giá trung tâm quanh 25.690 (9–10/12), giá USD ngân hàng giảm sau đợt tăng đầu tháng. Dot plot Fed diều hâu có thể làm USD mạnh lại — nếu cần mua USD trả nhà cung cấp quý 1, cân nhắc chia nhỏ thời điểm thay vì dồn một lần."
+  },
+  {
+   "title": "Thuế quan: hai mốc đầu năm 2027",
+   "text": "Thuế Section 232 tủ bếp/vanity lên 50% từ 1/1/2027 theo lộ trình (đồ gỗ nói chung không thuộc diện) — hỏi customs broker xác nhận HTS các mã có rủi ro. Đình chiến Mỹ–Trung hết hạn 10/1/2027: nếu không gia hạn, hàng Trung Quốc đắt lên, có thể là lợi thế cạnh tranh tương đối cho hàng Việt Nam."
+  },
+  {
+   "title": "Nguyên tắc chung",
+   "text": "Giữ tiền mặt, giảm tồn kho thừa, tập trung biên lợi nhuận. Hiện tại vẫn là phòng thủ."
+  }
+ ],
+ "sources": [
+  "analysis/2026-12-08_tong_hop.md",
+  "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+  "https://piqmarkets.com/story/china-november-exports-rise-30-2-on-year-trade-surplus-hits-1-16-trillion",
+  "https://global.chinadaily.com.cn/a/202612/09/WS6b18e198e4b03ebf851a12d5.html",
+  "https://news.cgtn.com/news/2026-12-07/Xi-chairs-CPC-leadership-meeting-on-2027-economic-work-Party-conduct-1SG9tvvxTUc/p.html",
+  "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+  "https://thoibaonganhang.vn/sang-1012-ty-gia-usd-tai-cac-ngan-hang-thuong-mai-tiep-tuc-ha-nhiet-191929.html",
+  "https://english.vov.vn/en/economy/industrial-production-up-13-in-11-months-post1356125.vov",
+  "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "https://mohawkglobal.com/word-from-the-white-house/furniture-and-cabinet-imports-section-232-tariff-increase-delayed-to-2027/"
+ ]
+}

@@ -1,0 +1,707 @@
+{
+ "updated": "2026-12-10",
+ "events": [
+  {
+   "date": "2026-10-19",
+   "type": "Số liệu",
+   "title": "GDP Trung Quốc quý III tăng 4,5%, nhỉnh hơn dự báo",
+   "summary": "GDP quý III tăng 4,5% y/y (quý II 4,3%), 9 tháng tăng 4,6%. Tháng 9 bán lẻ chỉ tăng 1,1%, sản xuất công nghiệp tăng 5,5%; đầu tư tài sản cố định 9 tháng giảm 7,2%.",
+   "surprise": "Cao hơn nhẹ: nguồn ghi vượt dự báo của đa số nhà phân tích (khảo sát Reuters được trích là 4,4%, chưa mở được bài gốc).",
+   "context": "Tăng trưởng dựa vào xuất khẩu, cầu nội địa vẫn yếu.",
+   "sources": [
+    "https://www.aljazeera.com/amp/economy/2026/10/19/chinas-economy-grows-4-5-percent-in-q3-beating-forecasts"
+   ],
+   "nodes": [
+    {
+     "node": "cn_growth",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "type": "Chính sách tiền tệ",
+   "title": "Fed giữ lãi suất 3,75–4,00%, hai phiếu đòi tăng",
+   "summary": "FOMC giữ khoảng lãi suất 3,75–4,00% với biểu quyết 10–2; Lisa D. Cook và Beth M. Hammack muốn tăng thêm 25 bps ngay kỳ này. Theo Admirals, thị trường định giá khả năng tăng lãi suất tại kỳ họp tháng 12.",
+   "surprise": "Đúng kỳ vọng: CME FedWatch định giá khoảng 90,6% khả năng giữ nguyên trước cuộc họp.",
+   "context": "Fed tạm dừng nhưng vẫn nghiêng về thắt chặt thêm cuối năm.",
+   "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "https://admiralmarkets.com/analytics/traders-blog/fomc-october-2026-fed-holds-rates"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Chính sách tiền tệ",
+   "title": "ECB giữ nguyên lãi suất trong tháng 10",
+   "summary": "ECB giữ nguyên ba lãi suất chính (tiền gửi 2,50%, MRO 2,65%, cho vay biên 2,90%); có thảo luận tăng nhưng quyết định giữ vì lạm phát nền ổn định, cảnh báo rủi ro giá năng lượng. Cùng ngày Lagarde thông báo sẽ rời nhiệm sở sớm, ngày 7/2/2027.",
+   "surprise": "Đúng kỳ vọng: thị trường dự kiến giữ; vẫn đặt cược khả năng tăng vào tháng 12.",
+   "context": "ECB tạm dừng sau đợt tăng tháng 9, giữ thiên hướng thắt chặt vì giá năng lượng.",
+   "sources": [
+    "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261029~5c5ffe99e5.en.html",
+    "https://www.rte.ie/news/business/2026/1029/1597176-european-central-bank-rates-meeting/"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Địa chính trị",
+   "title": "Tàu dầu trúng mìn và bị gắn thuốc nổ ở Hormuz; Brent chạm 117 USD",
+   "summary": "UKMTO xác nhận một tàu dầu bị gắn hai thiết bị nổ khi rời eo Hormuz, cháy buồng máy; IRGC tuyên bố bốn tàu trúng mìn và bác tuyên bố của CENTCOM rằng tuyến chính đã rà mìn xong. Houthi tuyên bố tấn công cơ sở dầu Saudi. Brent chạm 117 USD/thùng trong phiên châu Á 30/10. Ngày 2/11 Brent giảm khoảng 2% xuống quanh 111 USD khi Iran nêu kế hoạch hai ngày mở lại eo biển qua trung gian Qatar (Mỹ chưa chấp nhận).",
+   "surprise": "Cao hơn kỳ vọng: leo thang mới khi thị trường đang chờ bầu cử giữa kỳ Mỹ 3/11; một phần mức tăng đã bị xóa ngày 2/11 nhờ tin ngoại giao.",
+   "context": "Giá dầu hướng tới tháng tăng thứ tư liên tiếp; giữ áp lực chi phí đẩy lên lạm phát Mỹ và Việt Nam.",
+   "sources": [
+    "https://www.cnbc.com/2026/10/30/iran-trump-hormuz-oil-middle-east-.html",
+    "https://oilprice.com/Latest-Energy-News/World-News/Brent-Hits-117-as-Tanker-Catches-Fire-in-Strait-of-Hormuz.html",
+    "https://www.mitrade.com/insights/commodity-analysis/oil-news/brent-111-hormuz-two-day-plan-premium-20261102J1102"
+   ],
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": 1
+    },
+    {
+     "node": "gl_freight",
+     "direction": 1
+    }
+   ],
+   "verify": "Số tàu trúng mìn là tuyên bố của Iran, chưa xác minh độc lập; mức Brent 111 USD ngày 2/11 từ Mitrade (trang phân tích)"
+  },
+  {
+   "date": "2026-10-31",
+   "type": "Số liệu",
+   "title": "PMI sản xuất chính thức Trung Quốc tháng 10 về 49,3, thấp hơn dự báo",
+   "summary": "PMI sản xuất của Cục Thống kê Trung Quốc giảm còn 49,3 từ 50,1 tháng 9, trở lại vùng co hẹp; đơn hàng mới 49,4, sản lượng 49,8. PMI phi sản xuất 49,7 từ 50,2. NBS nêu cầu bị kéo lên trước kỳ nghỉ Quốc khánh và đơn hàng nước ngoài giảm.",
+   "surprise": "Thấp hơn: 49,3 so với dự báo trung vị 49,9.",
+   "context": "Mâu thuẫn với xuất khẩu tháng 9 tăng mạnh và GDP quý III vượt dự báo; cần xem tháng 11 để biết là yếu tố mùa vụ hay cầu yếu thật.",
+   "sources": [
+    "https://news.cgtn.com/news/2026-10-31/China-s-manufacturing-PMI-at-49-3-non-manufacturing-PMI-at-49-7-1RGwN3PBXpu/share_amp.html",
+    "http://global.chinadaily.com.cn/a/202610/31/WS6ae561fbe4b06d4aa05663b0.html",
+    "https://investinglive.com/news/china-s-factory-and-services-pmi-gauges-both-drop-below-50-as-fourth-quarter-starts-on-a-weak-note/"
+   ],
+   "nodes": [
+    {
+     "node": "cn_growth",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "type": "Số liệu",
+   "title": "PMI sản xuất Việt Nam tháng 10 lên 52,3",
+   "summary": "PMI S&P Global Việt Nam tháng 10 đạt 52,3 từ 51,9 tháng 9. Đơn hàng mới tăng tháng thứ sáu liên tiếp nhưng chậm nhất sáu tháng, đơn xuất khẩu mới tiếp tục giảm; khó mua nguyên liệu hạn chế sản lượng. Chi phí đầu vào tăng nhanh nhất từ tháng 6, giá bán tăng nhanh hơn.",
+   "surprise": "Không có dự báo đồng thuận; so với tháng trước là cao hơn.",
+   "context": "PMI là chỉ báo sớm của trục tăng trưởng VN; đơn xuất khẩu giảm và chi phí đầu vào tăng là hai điểm cần theo dõi.",
+   "sources": [
+    "https://www.rttnews.com/3706914/vietnam-manufacturing-sector-picks-up-steam-in-october-s-p-global.aspx",
+    "https://www.fx.co/en/forex-news/3264621"
+   ],
+   "nodes": [
+    {
+     "node": "vn_pmi",
+     "direction": 1
+    }
+   ],
+   "verify": "Không có dự báo đồng thuận, chiều chấm theo so với tháng trước; chưa đọc được bản tin gốc S&P Global (403)"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "Hàng hóa",
+   "title": "Giá dầu giảm hơn 7% nhờ tín hiệu đàm phán Mỹ–Iran",
+   "summary": "Brent đóng cửa 104,77 USD/thùng (−7,6%), WTI 96,46 USD (−7,4%), mức giảm một ngày lớn nhất của WTI kể từ 27/7. Ông Trump nói Iran muốn đạt thỏa thuận; phía Iran nói sẵn sàng đối thoại nếu Mỹ dỡ trừng phạt và phong tỏa.",
+   "surprise": "Ngược kỳ vọng thị trường trước đó (đã định giá rủi ro leo thang sau bầu cử giữa kỳ Mỹ). Mới là tín hiệu ngoại giao, chưa có thỏa thuận; tấn công tàu chở dầu vẫn tiếp diễn.",
+   "context": "Dầu là cú sốc chung đẩy lạm phát cả ba nước (CPI Việt Nam 5,08% tháng 9). Nếu giá giữ dưới khoảng 105 USD, áp lực lạm phát tháng 11–12 sẽ dịu bớt; nếu đàm phán đổ vỡ, giá có thể bật lại nhanh.",
+   "sources": [
+    "https://www.cnbc.com/2026/11/02/oil-prices-fall-as-iran-us-pursue-diplomacy.html",
+    "https://tradingeconomics.com/commodity/brent-crude-oil"
+   ],
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "type": "Số liệu",
+   "title": "ISM sản xuất Mỹ tháng 10 lên 55,5, cao hơn dự báo",
+   "summary": "PMI ISM sản xuất tháng 10 đạt 55,5 (tháng 9: 54,5), tháng mở rộng thứ 10 liên tiếp; 12 ngành tăng trưởng, 3 ngành co lại.",
+   "surprise": "Cao hơn dự báo khoảng 54,6–54,7 (lịch Trading Economics, verify con số dự báo).",
+   "context": "Củng cố nhận định Mỹ đang ở ranh giới Phục hồi / Quá nóng: tăng trưởng sản xuất vẫn mạnh trong khi lạm phát bị dầu đẩy lên, giữ khả năng Fed tăng lãi suất tháng 12.",
+   "sources": [
+    "https://bankingjournal.aba.com/2026/11/ism-manufacturing-expanded-in-october/",
+    "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/"
+   ],
+   "nodes": [
+    {
+     "node": "us_fedfunds",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "type": "Số liệu",
+   "title": "Việt Nam tháng 10: xuất khẩu +51,4%, xuất siêu kỷ lục 7,31 tỷ USD; CPI 5,09%",
+   "summary": "Cục Thống kê công bố xuất khẩu tháng 10 đạt 64,67 tỷ USD, tăng 51,4% so cùng kỳ; nhập khẩu 57,36 tỷ USD (+43,1%), xuất siêu 7,31 tỷ USD. IIP tháng 10 +15,0%, bán lẻ +14,7%. CPI +5,09% so cùng kỳ, lạm phát cơ bản hạ còn 4,04% (tháng 9: 4,45%).",
+   "surprise": "Không có dự báo đồng thuận. So với kỳ vọng của phân tích kỳ trước (xuất khẩu chậm lại theo đơn hàng mới PMI): xuất khẩu tăng tốc thay vì chậm lại; CPI đúng như dự đoán (trên 4,8%).",
+   "context": "Củng cố pha Quá nóng của Việt Nam ở trục tăng trưởng. Lạm phát cơ bản giảm trong khi CPI chung đi ngang ở mức cao cho thấy lạm phát chủ yếu do giá nhiên liệu (chi phí đẩy), không phải cầu.",
+   "sources": [
+    "https://theedgemalaysia.com/node/824304",
+    "https://www.nso.gov.vn/en/data-and-statistics/2026/11/index-of-industrial-production-in-october-of-2026/",
+    "https://www.nso.gov.vn/en/data-and-statistics/2026/11/consumer-price-index-cpi-gold-price-index-and-us-dollar-price-index-in-october-and-ten-months-of-2026/",
+    "https://mekongasean.vn/viet-nam-xuat-sieu-hon-7-ty-usd-trong-thang-102026-61407.html"
+   ],
+   "nodes": [
+    {
+     "node": "vn_export",
+     "direction": 1
+    }
+   ],
+   "verify": "Mức +51,4% (Cục Thống kê qua The Edge) khác số Hải quan +53,8%; bán lẻ 14,7% chỉ có 1 nguồn"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Số liệu",
+   "title": "Việc làm Mỹ tháng 10 tăng 165 nghìn, gấp gần 3 lần dự báo",
+   "summary": "BLS: nonfarm payrolls tháng 10 tăng 165 nghìn, thất nghiệp 4,1% (tháng 9: 4,2%); tháng 8 và 9 được điều chỉnh tăng tổng cộng 84 nghìn. Lương giờ khu vực tư nhân +0,4% so tháng trước.",
+   "surprise": "Cao hơn nhiều dự báo khoảng 59 nghìn (Dow Jones, theo CNBC).",
+   "context": "Xóa bớt lo ngại thị trường lao động Mỹ yếu sau số tháng 9 chỉ +29 nghìn; cùng với ISM 55,5 và CPI cao, làm tăng khả năng Fed tăng lãi suất tháng 12 — áp lực lên tỷ giá VND (Tầng 4, Cửa 2).",
+   "sources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "https://www.cnbc.com/2026/11/06/long-term-unemployment-october-jobs-report.html",
+    "https://www.aninews.in/news/business/us-nonfarm-payrolls-rise-by-165000-in-october-over-three-times-12-month-average20261106192219/"
+   ],
+   "nodes": [
+    {
+     "node": "us_labor",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Số liệu",
+   "title": "PPI Trung Quốc tháng 10 lên 5,7%, cao nhất từ 2022; CPI chỉ 0,7%",
+   "summary": "NBS: giá xuất xưởng tháng 10 tăng 5,7% so cùng kỳ (tháng 9: 5,0%), chủ yếu do dầu, khí, than. CPI tăng 0,7% (tháng 9: 0,9%), đi ngang so tháng trước; CPI lõi hạ còn 0,8%.",
+   "surprise": "PPI cao hơn dự báo 5,3%; CPI thấp hơn dự báo 0,8%; CPI lõi thấp hơn dự báo 0,9%.",
+   "context": "Đúng kịch bản 'chi phí đẩy, cầu yếu' của phân tích kỳ trước: khoảng cách PPI–CPI khoảng 5 điểm %, củng cố pha Đình lạm của Trung Quốc. Giá đầu vào/hàng xuất Trung Quốc tăng kéo theo chi phí nguyên phụ liệu nhập cho Việt Nam.",
+   "sources": [
+    "https://investinglive.com/news/china-october-2026-cpi-0-7-y-y-expected-0-8-prior-0-9/",
+    "http://en.people.cn/n3/2026/1109/c90000-20517097.html",
+    "https://news.metal.com/newscontent/MF6RB3J44K6L6A5RFCQWGMLUTCWJKB6D3SBP7MI-nbs-october-cpi-up-07-yoy-ppi-up-57-yoy-with-growth-widening-from-the-previous-month"
+   ],
+   "nodes": [
+    {
+     "node": "cn_export_price",
+     "direction": 1
+    }
+   ],
+   "verify": "Số PPI 5,7% chưa thấy trên trang English của NBS lúc kiểm (10/11); CPI 0,7% khớp Xinhua"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Hàng hóa",
+   "title": "Brent rơi về dưới 100 USD trước tin Iran nới yêu cầu ở Hormuz",
+   "summary": "Brent mất khoảng 16% trong tuần kết thúc 6/11 và giảm thêm hơn 7 USD/thùng phiên 9/11 về mức thấp nhất từ cuối tháng 8, sau tin (chưa xác nhận) Iran bỏ yêu cầu thu phí qua eo Hormuz và Qatar chuyển đề xuất cho Nhà Trắng. Qatar bác thông tin, đàm phán vẫn tiếp diễn; lưu lượng tàu thương mại qua Hormuz vẫn rất thấp.",
+   "surprise": "Ngược kỳ vọng giá dầu neo trên 100 USD của tháng 10.",
+   "context": "Đây là biến số quyết định kịch bản: nếu dầu giữ dưới 90–100 USD, áp lực Đình lạm ở cả ba nước giảm (Lực gốc 4, Tầng 3); nếu đàm phán đổ vỡ, giá có thể bật lại nhanh.",
+   "sources": [
+    "https://www.nationthailand.com/news/world/40073309",
+    "https://invezz.com/news/2026/11/09/oil-price-today-brent-sinks-qatar-iran-hormuz-plan-trump/",
+    "https://www.capitalbrief.com/briefing/oil-prices-fall-on-disputed-report-iran-eased-hormuz-demands-1e1fa85e-20d0-4fc7-a395-b1101609b5d4/",
+    "https://financefeeds.com/brent-crude-oil-price-98-32-saturday-week-ahead-us-iran-deal-bets-cpi-10-november-bull-105-bear-93"
+   ],
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": -1
+    }
+   ],
+   "verify": "Tin Iran nới yêu cầu bị Qatar bác; mức giảm 16%/tuần và giá 98,32 USD từ trang tổng hợp, chưa đối chiếu ICE"
+  },
+  {
+   "date": "2026-11-10",
+   "type": "Số liệu",
+   "title": "CPI Mỹ tháng 10: +0,4% m/m, chậm lại từ 0,6%; YoY không công bố do BLS thiếu data T10/2025",
+   "summary": "BLS công bố CPI tháng 10/2026 tăng 0,4% so tháng trước (SA), giảm từ 0,6% tháng 9. CPI lõi +0,3% m/m. Năng lượng +0,7% (giảm mạnh từ +5,2% tháng 9). YoY không được tính vì BLS không thu thập dữ liệu tháng 10/2025 do chính phủ liên bang tạm ngừng hoạt động.",
+   "surprise": "M/m đúng kỳ vọng; bất thường lớn nhất là không có số YoY — lần đầu kể từ thập niên 1990s.",
+   "context": "Dù tốc độ tháng chậm lại, lạm phát tích lũy vẫn cao. Fed gần chắc chắn tăng 25 bps tháng 12 (xác suất 90–99% CME FedWatch). Thiếu số YoY gây khó cho dashboard tính điểm lạm phát tự động.",
+   "sources": [
+    "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+   ],
+   "nodes": [
+    {
+     "node": "us_cpi",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-14",
+   "type": "Hàng hóa",
+   "title": "Brent tiếp tục giảm, giao dịch quanh 93 USD/thùng",
+   "summary": "Brent tiếp đà rơi từ tuần trước, giao dịch quanh 93–94 USD/thùng (Trading Economics 9/11: 93,38). Yếu tố giảm giá: kỳ vọng đàm phán Iran–Mỹ qua trung gian Qatar, cầu TQ yếu (data T10), sản lượng Mỹ tăng. OPEC chưa phản ứng cắt sản lượng.",
+   "surprise": "Giảm nhanh hơn kỳ vọng — từ khoảng 117 USD cuối T10 xuống 93 USD trong hai tuần.",
+   "context": "Nếu giữ dưới 95 USD qua tháng 11, phiếu lạm phát sắp tới sẽ hạ, giúp Mỹ và VN thoát ranh giới Đình lạm. Ngược lại, nếu đàm phán Iran đổ vỡ, giá có thể bật lại trên 110.",
+   "sources": [
+    "https://tradingeconomics.com/commodity/brent-crude-oil"
+   ],
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": -1
+    }
+   ],
+   "verify": "Giá 93,38 USD từ snippet Trading Economics 9/11; chưa có số chính xác tuần 10–14/11"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Số liệu",
+   "title": "Data Trung Quốc tháng 10 miss toàn bộ: IIP 4,8%, retail 0,4%, FAI −8,1%",
+   "summary": "NBS công bố 16/11: sản lượng công nghiệp (IIP) tăng 4,8% YoY (dự báo 5,3%, tháng 9: 5,5%), thấp nhất 14 tháng. Doanh số bán lẻ chỉ tăng 0,4% (dự báo 0,8%, tháng 9: 1,1%). Đầu tư tài sản cố định (FAI) giảm 8,1% YoY (dự báo −7%). Tỷ lệ thất nghiệp 5,1%.",
+   "surprise": "Triple miss — cả ba chỉ báo chính đều dưới dự báo, nặng nhất là retail (miss 50%).",
+   "context": "Củng cố pha Đình lạm Trung Quốc: PPI vẫn tăng mạnh (5,7% T10) nhưng cầu nội địa yếu rõ. Nếu cầu TQ yếu kéo giá hàng hóa xuống, có thể giảm áp lực chi phí cho VN; nhưng nếu xuất khẩu VN sang TQ chậm lại thì tăng trưởng VN bị ảnh hưởng.",
+   "sources": [
+    "https://www.cnbc.com/amp/2026/11/16/china-retail-sales-october-industrial-output-investment.html"
+   ],
+   "nodes": [
+    {
+     "node": "cn_growth",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "type": "Số liệu",
+   "title": "Niềm tin nhà thầu xây nhà Mỹ (NAHB) tháng 11 rơi về 25, thấp nhất từ 4/2012",
+   "summary": "Chỉ số NAHB/Wells Fargo HMI giảm 4 điểm xuống 25; lượng khách tiềm năng 16. Khoảng 46% nhà thầu đã hạ giá bán, 68% phải tung ưu đãi. NAHB nêu lãi vay thế chấp cao, chi phí vật liệu do thuế quan.",
+   "surprise": "Thấp hơn dự báo (Reuters poll: giữ nguyên 29).",
+   "context": "Nhà mới ít đi thì cầu đồ gia dụng, nội thất, nhà bếp đi kèm cũng yếu — nối thẳng với nhận định 'cầu Mỹ yếu với hàng không thiết yếu' trên dashboard.",
+   "sources": [
+    "https://www.nahb.org/news-and-economics/press-releases/2026/11/builder-sentiment-continues-to-fall-on-affordability-concerns",
+    "https://www.ibtimes.com/us-homebuilder-confidence-14-year-low-mortgage-rates-3809881"
+   ],
+   "nodes": [
+    {
+     "node": "us_consumer",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Chính sách tiền tệ",
+   "title": "Biên bản Fed tháng 10: gần như toàn bộ thành viên muốn tăng tiếp, vài người mở cửa cho mức 50 bps",
+   "summary": "Biên bản FOMC 27–28/10 cho thấy gần như tất cả thành viên thấy cần tăng lãi suất để kéo lạm phát về 2%; hai phiếu (Cook, Hammack) đã muốn tăng ngay tháng 10. Một số thành viên, gồm Waller, cân nhắc tăng 50 bps vào tháng 12 nếu lạm phát xấu hơn. Họp tiếp theo 8–9/12.",
+   "surprise": "Diều hâu hơn kỳ vọng: thị trường đã định giá đủ +25 bps tháng 12, nhưng khả năng +50 bps trước đó gần như không được tính.",
+   "context": "Củng cố hướng 'sắp tới' của Mỹ trên dashboard (ranh giới Quá nóng / Đình lạm): lãi suất cao hơn lâu hơn, đè lên cầu tiêu dùng hàng lâu bền.",
+   "sources": [
+    "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
+    "https://www.bloomberg.com/news/articles/2026-11-18/fed-minutes-show-almost-all-officials-expect-more-rate-hikes"
+   ],
+   "nodes": [
+    {
+     "node": "us_fedfunds",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Số liệu",
+   "title": "Xuất khẩu Việt Nam nửa đầu tháng 11 đạt 29,9 tỷ USD, tăng 54,4%",
+   "summary": "Theo Cục Hải quan, xuất khẩu 1–15/11 đạt 29,9 tỷ USD, tăng 54,4% so cùng kỳ; tổng xuất nhập khẩu lũy kế đến 15/11 khoảng 1.070 tỷ USD.",
+   "surprise": "Không có dự báo đồng thuận; mức tăng giữ nguyên tốc độ tháng 10 (+51,4%), chưa thấy dấu hiệu cầu yếu đi.",
+   "context": "Đà xuất khẩu Việt Nam chưa hạ nhiệt dù cầu Mỹ/Trung yếu — giữ pha Quá nóng của Việt Nam; số tháng 11 đầy đủ có ~6/12.",
+   "verify": "Chỉ 1 nguồn báo (mekongasean) trích Hải quan; chưa đọc bản tin gốc customs.gov.vn",
+   "sources": [
+    "https://mekongasean.vn/xuat-nhap-khau-den-ngay-1511-dat-1070-ty-usd-tang-manh-ca-hai-chieu-61970.html"
+   ],
+   "nodes": [
+    {
+     "node": "vn_export",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "type": "Thương mại/thuế quan",
+   "title": "Gặp Trump–Tập tại APEC Thâm Quyến: không có thỏa thuận mới về thuế",
+   "summary": "Trump và Tập Cận Bình gặp song phương ngày 19/11 bên lề APEC, kèm cuộc gặp ba bên với Putin. Không thay đổi thuế quan; tranh chấp đất hiếm, công nghệ, Đài Loan vẫn treo. Đình chiến thương mại (Trung Quốc gia hạn ngày 9/11) vẫn hết hạn 10/1/2027.",
+   "surprise": "Đúng kỳ vọng thấp của thị trường — không có cú sốc.",
+   "context": "Rủi ro thuế Mỹ–Trung chưa được gỡ; mốc 10/1/2027 vẫn là điểm cần theo dõi cho vị thế hàng Việt Nam so với hàng Trung Quốc tại Mỹ.",
+   "sources": [
+    "https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
+    "https://www.china-briefing.com/news/apec-2026-in-shenzhen-what-the-leaders-meeting-and-trump-xi-talks-mean-for-business/"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-11-20",
+   "type": "Số liệu",
+   "title": "S&P 500 và Dow vào vùng điều chỉnh, Nasdaq xóa sạch mức tăng 2026 vì bán tháo cổ phiếu AI",
+   "summary": "Làn sóng bán cổ phiếu AI (Nvidia giảm mạnh nhiều phiên liên tiếp) kéo S&P 500 và Dow giảm hơn 10% từ đỉnh, Nasdaq âm so với đầu năm. Lợi suất 10 năm Mỹ từng vượt 5% giữa tháng rồi lùi về dưới 5% khi tiền chạy vào trái phiếu.",
+   "surprise": "Mức giảm theo ngày/tuần khác nhau giữa các nguồn; điểm chắc chắn là S&P 500 và Dow đóng cửa trong vùng correction.",
+   "context": "Chứng khoán giảm làm hiệu ứng tài sản của người Mỹ yếu đi (nhóm thu nhập cao chi tiêu ít hơn), cộng thêm Fed diều hâu — thêm áp lực cho cầu hàng gia dụng.",
+   "sources": [
+    "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
+    "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
+    "https://asia.nikkei.com/business/markets/equities/us-stocks-end-sharply-lower-on-ai-selloff-s-p-500-dow-in-correction"
+   ],
+   "nodes": [
+    {
+     "node": "gl_sp500",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "type": "Chính sách tiền tệ",
+   "title": "PBoC giữ LPR tháng thứ 18: 1 năm 3,0%, 5 năm 3,5%",
+   "summary": "Trung Quốc giữ nguyên lãi suất cho vay cơ bản dù data tháng 10 yếu. PBoC đang chuyển trọng tâm sang lãi suất repo ngắn hạn làm công cụ chính.",
+   "surprise": "Đúng kỳ vọng đa số (khoảng 18% người được Reuters khảo sát dự báo cắt).",
+   "context": "Bắc Kinh chưa nới mạnh dù cầu nội yếu (bán lẻ T10 0,4%) — hướng 'sắp tới' Đình lạm của Trung Quốc trên dashboard chưa có lực đỡ chính sách mới.",
+   "sources": [
+    "http://en.people.cn/n3/2026/1120/c90000-20521362.html",
+    "https://www.fxstreet.com/news/confirmed-pboc-leaves-loan-prime-rates-unchanged-in-november-202611200103"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Hàng hóa",
+   "title": "Brent quanh 92 USD sau 3 tuần giảm, bỏ qua các vụ tấn công ở Hormuz và Biển Đỏ",
+   "summary": "Brent kỳ hạn tháng 1 chốt 92,57 USD ngày 20/11 và quanh 92 USD ngày 23/11, dù có thêm tấn công tàu ở Hormuz và tin Houthi đánh nhà máy lọc dầu Saudi (chưa xác nhận). Bán tháo cổ phiếu công nghệ lấn át rủi ro cung. OPEC+ họp 29/11.",
+   "surprise": "Không có số dự báo; giá giữ dưới 95 USD đúng điều kiện kịch bản tốt mà kỳ trước nêu.",
+   "context": "Brent đã giữ dưới 95 USD khoảng 2 tuần — phiếu lạm phát 'sắp tới' có thể tiếp tục hạ, có lợi cho cước tàu.",
+   "verify": "Giá 92,57/92,29 USD từ trang tổng hợp (discoveryalert, invezz), chưa đối chiếu ICE; tin Houthi chưa xác nhận",
+   "sources": [
+    "https://discoveryalert.com/news/oil-price-outlook-brent-gulf-attacks-november-2026/",
+    "https://invezz.com/news/2026/11/19/oil-price-today-hormuz-tanker-mines-goldman-brent-forecast/",
+    "https://www.benzinga.com/markets/commodities/26/11/63516226/crude-oil-choppy-as-strait-of-hormuz-flows-fall-and-traders-price-in-renewed-us-iran-strikes"
+   ],
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "type": "Số liệu",
+   "title": "PCE Mỹ tháng 10: tổng 3,8%, lõi 3,3% cao hơn dự báo; GDP quý III điều chỉnh lên 4,3%",
+   "summary": "Lạm phát PCE tháng 10 tăng 3,8% so cùng kỳ, PCE lõi 3,3% — cao nhất từ 11/2023 (tháng 9: 3,1%). GDP quý III được điều chỉnh lên 4,3% (ước tính đầu 3,4%); đơn trợ cấp thất nghiệp lần đầu 189 nghìn.",
+   "surprise": "PCE lõi cao hơn đồng thuận 0,1 điểm % (3,3% so với 3,2%); trợ cấp thất nghiệp thấp hơn kỳ vọng khoảng 200 nghìn.",
+   "context": "Củng cố khả năng Fed tăng 25 bps họp 8–9/12 (CME FedWatch khoảng 97–99%). Tăng trưởng mạnh + lạm phát lõi tăng lại kéo Mỹ về phía Quá nóng.",
+   "verify": "PCE lõi 3,26% khớp FRED (PCEPILFE); PCE tổng, GDP 4,3% và claims 189 nghìn từ báo thứ cấp, chưa đối chiếu BEA/DOL gốc",
+   "sources": [
+    "https://en.sedaily.com/economy/2026/11/26/us-growth-hits-43-percent-as-jobs-hold-firm-raising",
+    "https://www.abfjournal.com/middle-market-debt-weekly-october-pce-at-3-8-locks-in-a-december-9-hike/"
+   ],
+   "nodes": [
+    {
+     "node": "us_cpi",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Số liệu",
+   "title": "Black Friday: chi tiêu online Mỹ kỷ lục 13,1 tỷ USD, +11,1%",
+   "summary": "Adobe Analytics ghi nhận người Mỹ chi 13,1 tỷ USD online ngày Black Friday, tăng 11,1% so năm trước. Adobe dự báo Cyber Monday khoảng 15,1 tỷ USD (+6,2%). Lưu lượng từ công cụ AI tới trang bán lẻ tăng khoảng gấp đôi.",
+   "surprise": "Cao hơn dự báo của chính Adobe (12,9 tỷ USD).",
+   "context": "Tiêu dùng mùa lễ vẫn chịu chi dù chứng khoán vào vùng điều chỉnh và NAHB thấp nhất 14 năm — cầu chưa gãy, nhưng là số theo giá trị danh nghĩa, chưa trừ lạm phát và giảm giá.",
+   "sources": [
+    "https://www.digitalcommerce360.com/article/black-friday-ecommerce-sales/",
+    "https://money.usnews.com/investing/news/articles/2026-11-27/us-black-friday-online-sales-to-cross-13-billion-adobe-says"
+   ],
+   "nodes": [
+    {
+     "node": "us_consumer",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Địa chính trị",
+   "title": "Thêm tàu dầu bị tấn công ở Hormuz; Iran nói đàm phán với Mỹ chưa có tiến triển",
+   "summary": "Tối 28/11, siêu tàu dầu Saudi VLCC Dorra và một tàu kéo bị trúng vật thể bay ở eo Hormuz; CENTCOM nói đã đánh tàu Iran đang rải thủy lôi. Ngoại trưởng Araghchi nói đề xuất 'hai ngày' mở lại eo biển vẫn còn hiệu lực nếu Mỹ đáp ứng điều kiện, nhưng đàm phán không có diễn biến mới.",
+   "surprise": "",
+   "context": "Rủi ro cung dầu chưa hết — điều kiện 'Brent dưới 95 USD' của kịch bản tốt bắt đầu lung lay (Brent đóng tuần 95,4 USD).",
+   "verify": "Chi tiết vụ tấn công từ trang tổng hợp/live blog (House of Saud, GMA), cần đối chiếu Reuters/AP",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+    "https://houseofsaud.com/dorra-tug-struck-hormuz/",
+    "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648"
+   ],
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "type": "Hàng hóa",
+   "title": "OPEC+ hoãn quyết định sản lượng 2027 tới 6/6/2027; Brent tăng tuần đầu tiên từ cuối tháng 10",
+   "summary": "Họp bộ trưởng OPEC+ 29/11 không đưa ra mục tiêu sản lượng mới do còn tham vấn đánh giá công suất (đến hết 3/2027); quyết định dời sang họp 6/6/2027. Brent đóng cửa 95,44 USD thứ Sáu 28/11 — tuần tăng đầu tiên từ cuối tháng 10, vẫn thấp hơn khoảng 19% so với 117,64 USD cuối tháng 10.",
+   "surprise": "Không có thay đổi sản lượng — phù hợp kỳ vọng 'không đổi trước 2027'.",
+   "context": "Dầu hết đà giảm, quay lại quanh ngưỡng 95 USD. Commerzbank cho rằng nguồn cung phục hồi 2027 sẽ hạn chế đà tăng.",
+   "verify": "Giá Brent từ trang phân tích (FXEmpire, Tradingpedia), một nguồn ghi 91,68 USD sáng 30/11 không khớp — cần đối chiếu ICE",
+   "sources": [
+    "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-opec-delays-2027-call-to-june-can-brent-clear-92-88-1648373",
+    "https://www.ibtimes.com/oil-prices-rise-opec-plus-production-goal-3810288",
+    "https://www.tradingpedia.com/2026/11/30/brent-sees-2027-supply-rebound-as-price-headwind/"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Số liệu",
+   "title": "PMI sản xuất chính thức Trung Quốc tháng 11 lên 49,4, vẫn co lại tháng thứ 2",
+   "summary": "PMI sản xuất NBS tháng 11 đạt 49,4 (tháng 10: 49,3); chỉ số sản lượng lên 50,5, trở lại mở rộng. PMI phi sản xuất đứng ở 49,7. PMI công nghệ cao trên 50 tháng thứ 22.",
+   "surprise": "Thấp hơn đồng thuận 49,5 khoảng 0,1 điểm — gần đúng kỳ vọng.",
+   "context": "Không xác nhận 'hard landing' (vẫn trên 49 — ngưỡng kỳ trước nêu) nhưng cũng không có lực hồi; cầu nội địa vẫn yếu, đúng hướng 'sắp tới' Đình lạm.",
+   "sources": [
+    "http://en.people.cn/n3/2026/1130/c90000-20524387.html",
+    "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html",
+    "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-494-in-november-non-manufacturing-pmi-steadies-at-497-202611300132"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Số liệu",
+   "title": "PMI sản xuất Việt Nam tháng 11 ở 52,1, giảm nhẹ từ 52,3",
+   "summary": "S&P Global PMI sản xuất Việt Nam tháng 11 đạt 52,1, giảm nhẹ so với 52,3 tháng 10, vẫn trên ngưỡng 50 (mở rộng).",
+   "surprise": "Không có số dự báo đồng thuận.",
+   "context": "Giữ trên 51 — chưa có dấu hiệu cầu bên ngoài kéo sản xuất Việt Nam xuống, Việt Nam vẫn Quá nóng.",
+   "verify": "Chỉ 1 nguồn (Newsquawk), chưa có bản tin S&P Global gốc/chi tiết đơn hàng xuất khẩu",
+   "sources": [
+    "https://www.newsquawk.com/headlines/vietnamese-sp-global-manufacturing-pmi-nov-521-prev-523"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Số liệu",
+   "title": "ISM sản xuất Mỹ tháng 11 ở 55,4, nhỉnh hơn dự báo",
+   "summary": "ISM sản xuất tháng 11 đạt 55,4 (tháng 10: 55,5), tháng mở rộng thứ 11 liên tiếp. Đơn hàng mới, sản lượng, việc làm đều tăng; chỉ số giá đầu vào hạ.",
+   "surprise": "Cao hơn nhẹ dự báo 55,0.",
+   "context": "Trục tăng trưởng Mỹ vẫn dương rõ, phù hợp ô Quá nóng; giá đầu vào hạ là tín hiệu đầu tiên lạm phát hàng hóa có thể dịu.",
+   "sources": [
+    "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/",
+    "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/november/"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Địa chính trị",
+   "title": "Thêm vụ mìn, cháy tàu dầu ở Hormuz; Brent dao động 91–96 USD",
+   "summary": "Iran báo có tàu trúng mìn và cháy tàu dầu gần eo Hormuz ngày 1–2/12, Brent (hợp đồng tháng 2) có lúc lên khoảng 96 USD. Ngày 3/12 giảm 2,5% về khoảng 92,9 USD do lo dư cung.",
+   "surprise": "Không có dự báo; rủi ro nguồn cung lại đè lên lo ngại dư cung.",
+   "context": "Điều kiện 'Brent dưới 95 USD' của kịch bản tốt vẫn chập chờn; phiếu dầu tiếp tục đẩy trục lạm phát lên ở cả 3 nước.",
+   "sources": [
+    "https://www.nationthailand.com/news/world/40074201",
+    "https://political.org/2026/12/03/oil-edges-higher-after-sharp-drop-as-hormuz-tanker-attacks-collide-with-supply-glut-fears/",
+    "https://wisevoter.com/world/2026/12/02/brent-crude-hormuz-tanker-mine-strikes"
+   ],
+   "verify": "Giá Brent mỗi nguồn một mức, các trang tin nhỏ; hợp đồng tháng 1 đáo hạn 1/12 nên không so trực tiếp được",
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Chính sách tiền tệ",
+   "title": "Tỷ giá trung tâm lên kỷ lục 25.700 VND/USD; NHNN hoán đổi ngoại tệ bơm thanh khoản",
+   "summary": "Tỷ giá trung tâm tăng 15 đồng lên 25.700 VND/USD, mức cao kỷ lục. NHNN nói tỷ giá vẫn thấp hơn cuối 2025 khoảng 1% và tiếp tục hoán đổi USD/VND để đảm bảo thanh khoản cuối năm.",
+   "surprise": "",
+   "context": "VND yếu lại sau nửa đầu tháng 11 mạnh lên — đúng rủi ro kỳ trước nêu: phiếu tỷ giá có thể đảo chiều, kéo 'sắp tới' của Việt Nam về phía Đình lạm.",
+   "sources": [
+    "https://vnbusiness.vn/ty-gia-len-25700-dongusd-nhnn-phat-tin-hieu-dieu-hanh.html",
+    "https://thitruongtaichinhtiente.vn/chu-dong-dieu-hanh-ty-gia-bao-dam-thanh-khoan-he-thong-ngan-hang-dip-cuoi-nam-2026-87459.html"
+   ],
+   "verify": "Bài VnBusiness không ghi rõ ngày đăng; đối chiếu tỷ giá trung tâm trên sbv.gov.vn",
+   "nodes": [
+    {
+     "node": "vn_usdvnd",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Số liệu",
+   "title": "Việt Nam tháng 11: xuất khẩu +66,1%, IIP +18,6%, CPI hạ về 3,14%",
+   "summary": "Xuất khẩu tháng 11 đạt 65,32 tỷ USD (+66,1% so cùng kỳ), xuất siêu 4,24 tỷ USD; IIP +18,6%; bán lẻ +16,7%. CPI giảm 1,41% so tháng trước nhờ xăng dầu, so cùng kỳ còn 3,14% (tháng 10: 5,09%); lạm phát cơ bản 3,68%.",
+   "surprise": "Xuất khẩu vượt kỳ vọng, CPI thấp hơn dự báo (theo Futu, chưa có con số đồng thuận cụ thể).",
+   "context": "Trục tăng trưởng Việt Nam càng mạnh; trục lạm phát hạ rõ — pha hiện tại có thể nghiêng từ Quá nóng về phía Phục hồi nếu giá giữ thấp.",
+   "sources": [
+    "https://en.vietnamplus.vn/vietnam-posts-third-consecutive-monthly-trade-surplus-post356481.vnp",
+    "https://en.vietnamplus.vn/industrial-production-up-13-in-11-months-post356643.vnp",
+    "https://vietstock.vn/2026/12/cpi-thang-112026-giam-141-lam-phat-co-ban-giam-011-so-voi-thang-truoc-761-1520198.htm"
+   ],
+   "nodes": [
+    {
+     "node": "vn_cpi",
+     "direction": -1
+    },
+    {
+     "node": "vn_export",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Số liệu",
+   "title": "Việc làm Mỹ tháng 11 giảm 6 nghìn, trái dự báo tăng khoảng 86 nghìn",
+   "summary": "BLS: bảng lương phi nông nghiệp −6 nghìn; tháng 9–10 bị điều chỉnh giảm tổng cộng khoảng 78 nghìn (tháng 10 còn 144 nghìn). Thất nghiệp 4,0% (từ 4,1%), lương giờ +3,0% so cùng kỳ.",
+   "surprise": "Thấp hơn nhiều dự báo (+82 đến +92 nghìn tùy nguồn).",
+   "context": "Lần đầu thị trường lao động Mỹ hụt mạnh trong lúc lạm phát lõi tăng — dấu hiệu sớm của nhánh Quá nóng → Đình lạm. Chưa đổi được kỳ vọng Fed tăng 9/12 nhưng giảm cược tăng tiếp năm 2027.",
+   "sources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts",
+    "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html"
+   ],
+   "nodes": [
+    {
+     "node": "us_labor",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Chính sách tiền tệ",
+   "title": "Thị trường định giá ~95% Fed tăng 25 bps ngày 9/12",
+   "summary": "CME FedWatch (theo CNBC) cho xác suất khoảng 95–96% Fed tăng 25 bps lên 4,00–4,25% tại cuộc họp 8–9/12, dù số việc làm yếu.",
+   "surprise": "Nếu Fed tăng đúng 25 bps thì không có cú sốc; điều cần xem là dot plot 2027.",
+   "context": "Quyết định 9/12 và dot plot là phép thử cho pha Quá nóng của Mỹ; USD mạnh lại tạo áp lực lên VND.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+    "https://en.bloomingbit.io/feed/news/125915"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Chính sách tiền tệ",
+   "title": "Bộ Chính trị Trung Quốc định hướng 2027: tài khóa chủ động hơn, tiền tệ nới lỏng phù hợp, ưu tiên cầu nội địa",
+   "summary": "Cuộc họp Bộ Chính trị ngày 7/12 do ông Tập chủ trì đặt ưu tiên mở rộng cầu trong nước, việc làm, chặn đà giảm đầu tư năm 2027, với chính sách tài khóa \"chủ động hơn\" và tiền tệ \"nới lỏng phù hợp\". Hội nghị Công tác Kinh tế Trung ương dự kiến họp ngay sau đó; mục tiêu tăng trưởng 2027 chỉ công bố vào kỳ họp Quốc hội tháng 3.",
+   "surprise": "Đúng kỳ vọng: giọng điệu giống năm trước, chưa có con số kích thích cụ thể.",
+   "context": "Bán lẻ TQ tháng 10 chỉ +0,4% và FAI âm; định hướng này chưa đủ để đổi hướng 'sắp tới: Đình lạm' của Trung Quốc cho tới khi có gói cụ thể.",
+   "sources": [
+    "https://news.cgtn.com/news/2026-12-07/Xi-chairs-CPC-leadership-meeting-on-2027-economic-work-Party-conduct-1SG9tvvxTUc/p.html",
+    "https://www.morningstar.com/news/dow-jones/20261207563/china-vows-to-maintain-policy-support-in-2027"
+   ],
+   "nodes": []
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Số liệu",
+   "title": "Xuất khẩu Trung Quốc tháng 11 tăng 30,2%, sát dự báo; nhập khẩu vọt 41,8%",
+   "summary": "Xuất khẩu đạt 429,73 tỷ USD, +30,2% so cùng kỳ (tháng 10: +35,2%); nhập khẩu +41,8% lên 312,19 tỷ USD, thặng dư tháng 117,54 tỷ USD. Xuất khẩu sang Mỹ +40,2% (47,4 tỷ USD), vi mạch +122,1%; thặng dư 11 tháng kỷ lục 1.160 tỷ USD.",
+   "surprise": "Xuất khẩu sát dự báo Reuters +30,5% (không sốc); nhập khẩu cao hơn kỳ vọng nên thặng dư thấp hơn dự báo.",
+   "context": "Phần cứng AI tiếp tục kéo xuất khẩu TQ; trục tăng trưởng 'hiện tại' của TQ trên dashboard vẫn dựa nhiều vào xuất khẩu. Hàng TQ sang Mỹ tăng mạnh trước khi đình chiến thuế hết hạn 10/1/2027.",
+   "sources": [
+    "https://piqmarkets.com/story/china-november-exports-rise-30-2-on-year-trade-surplus-hits-1-16-trillion",
+    "https://economy.com.pk/china-november-2026-goods-trade-surplus-exports-imports-customs/",
+    "https://mlq.ai/news/chinas-november-exports-rise-302-as-imports-jump-418/"
+   ],
+   "verify": "Nguồn tổng hợp, chưa đối chiếu bản tin Hải quan TQ (GACC) hoặc Reuters gốc",
+   "nodes": []
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Số liệu",
+   "title": "Trung Quốc tháng 11: CPI 0,6% đúng dự báo, PPI hạ về 5,3% nhưng nhỉnh hơn dự báo",
+   "summary": "NBS công bố CPI +0,6% so cùng kỳ (tháng 10: 0,7%), lõi 0,8%; giá thực phẩm −3,7%. PPI +5,3% (tháng 10: 5,7%, đỉnh từ 2022), giảm 0,3% so tháng trước do dầu thô và kim loại màu hạ, than bớt khan.",
+   "surprise": "CPI đúng kỳ vọng; PPI cao hơn dự báo 5,2% khoảng 0,1 điểm.",
+   "context": "Cầu tiêu dùng TQ vẫn yếu trong khi giá đầu vào còn cao — đúng mô tả 'sắp tới: Đình lạm'. PPI bắt đầu hạ từ đỉnh, giá hàng TQ xuất khẩu có thể bớt áp lực tăng.",
+   "sources": [
+    "https://global.chinadaily.com.cn/a/202612/09/WS6b18e198e4b03ebf851a12d5.html",
+    "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy"
+   ],
+   "nodes": [
+    {
+     "node": "cn_export_price",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Chính sách tiền tệ",
+   "title": "Fed tăng 25 bps lên 4,00–4,25%; dot plot báo thêm 2 lần tăng trong 2027",
+   "summary": "FOMC nhất trí 12–0 nâng lãi suất 25 bps lên 4,00–4,25%, lần tăng thứ hai trong năm. Trung vị dot plot cho cuối 2027 lên khoảng 4,6% (tháng 9: 4,1%), tức thêm 2 lần tăng; 9 thành viên dự báo tăng 2 lần, 8 người dự báo 3 lần.",
+   "surprise": "Quyết định đúng kỳ vọng (~95% đã định giá). Dot plot diều hâu hơn tháng 9 rõ rệt, dù tin việc làm tháng 11 âm.",
+   "context": "Mỹ đang Quá nóng; Fed chọn ưu tiên lạm phát hơn việc làm. Lãi suất cao lâu hơn tăng rủi ro nhánh Quá nóng → Đình lạm và giữ USD mạnh.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+    "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+   ],
+   "nodes": [
+    {
+     "node": "us_fedfunds",
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "type": "Hàng hóa",
+   "title": "Brent về quanh 90 USD, thấp nhất hơn 2 tuần, dù Hormuz vẫn bị tấn công",
+   "summary": "Brent đóng cửa khoảng 89,7–90,1 USD/thùng ngày 9/12 (các nguồn lệch nhau) khi tồn kho dầu thô Mỹ tăng 2,4 triệu thùng, gần gấp đôi dự báo. Các vụ mìn và tấn công tàu dầu ở Hormuz vẫn tiếp diễn, lưu lượng qua eo biển còn rất thấp.",
+   "surprise": "Tồn kho Mỹ tăng nhiều hơn dự báo.",
+   "context": "Giá dầu thấp hơn tuần trước (~93 USD) hỗ trợ CPI Việt Nam tháng 12 giữ thấp — điều kiện để nhãn Phục hồi của VN được xác nhận.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+    "https://www.nationthailand.com/news/world/40074465",
+    "https://primexbt.com/news/brent-settles-0-7-lower-at-90-10-as-u-s-crude-build-outweighs-hormuz-tanker-atta/"
+   ],
+   "verify": "Giá đóng cửa lệch giữa các nguồn (89,7 vs 90,1); 2 nguồn là trang tin tổng hợp/môi giới",
+   "nodes": [
+    {
+     "node": "gl_brent",
+     "direction": -1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Chính sách tiền tệ",
+   "title": "Tỷ giá USD/VND hạ nhiệt quanh quyết định Fed; tỷ giá trung tâm quanh 25.690",
+   "summary": "Tỷ giá trung tâm NHNN 25.694 đồng/USD ngày 9/12 và 25.692 ngày 10/12, dưới mức kỷ lục 25.700 ngày 2/12. Giá USD tại ngân hàng (Vietcombank bán ra khoảng 26.180) và thị trường tự do cùng giảm.",
+   "surprise": "",
+   "context": "Đầu tháng 12 VND yếu nhanh là rủi ro chính cho nhãn Phục hồi của Việt Nam; tuần này áp lực tạm dịu, nhưng dot plot Fed diều hâu có thể giữ USD mạnh.",
+   "sources": [
+    "https://thoibaonganhang.vn/sang-1012-ty-gia-usd-tai-cac-ngan-hang-thuong-mai-tiep-tuc-ha-nhiet-191929.html",
+    "https://baotintuc.vn/ty-gia-usd-dong-loat-giam-sau-bien-dong-lai-suat-cua-fed-post1409869.html"
+   ],
+   "nodes": [
+    {
+     "node": "vn_usdvnd",
+     "direction": -1
+    }
+   ]
+  }
+ ]
+}

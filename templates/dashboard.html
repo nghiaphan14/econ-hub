@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Econ Hub</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#ffffff;--surface2:#f0eee8;--text:#1d1d1b;--muted:#6b6a65;--border:#e2e0d8;
+  --up:#1a7f4b;--down:#c0392b;--warn:#b7791f;--accent:#2f5d8a;
+  --recovery:#2e8b57;--overheat:#d9822b;--stagflation:#c0392b;--reflation:#3a6ea5;--neutral:#8a877e;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141413;--surface:#1e1e1c;--surface2:#262624;--text:#ecebe6;--muted:#9c9a92;--border:#33322f;
+  --up:#4cc38a;--down:#ef6b5b;--warn:#e0a84a;--accent:#7fb0e0;
+  --recovery:#4cc38a;--overheat:#f0a050;--stagflation:#ef6b5b;--reflation:#6fa0dc;--neutral:#8a877e;}}
+:root[data-theme="dark"]{
+  --bg:#141413;--surface:#1e1e1c;--surface2:#262624;--text:#ecebe6;--muted:#9c9a92;--border:#33322f;
+  --up:#4cc38a;--down:#ef6b5b;--warn:#e0a84a;--accent:#7fb0e0;
+  --recovery:#4cc38a;--overheat:#f0a050;--stagflation:#ef6b5b;--reflation:#6fa0dc;--neutral:#8a877e;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 60px}
+header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:18px 0 6px}
+h1{font-size:21px;margin:0}
+h2{font-size:17px;margin:28px 0 10px}
+h3{font-size:15px;margin:0 0 4px}
+.muted{color:var(--muted)}.small{font-size:13px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:4px;overflow-x:auto;padding:8px 0;border-bottom:1px solid var(--border);scrollbar-width:none}
+.tabs button{flex:none;background:none;border:0;border-radius:8px;color:var(--muted);padding:7px 12px;cursor:pointer;font:inherit;font-size:14px}
+.tabs button:hover{background:var(--surface2);color:var(--text)}
+.tabs button.on{background:var(--text);color:var(--bg)}
+section{display:none}section.on{display:block}
+.grid{display:grid;gap:12px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.hero{font-size:17px;line-height:1.6;border-left:4px solid var(--accent)}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;color:#fff}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;border:1px solid var(--border);color:var(--muted)}
+.up{color:var(--up)}.down{color:var(--down)}.warn{color:var(--warn)}
+.phase-big{font-size:24px;font-weight:650;line-height:1.25;margin:4px 0}
+.row{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.row>.grow{flex:1 1 300px;min-width:0}
+.clock{width:100%;max-width:260px;aspect-ratio:1;display:block}
+.bar{height:6px;border-radius:3px;background:var(--surface2);overflow:hidden;margin:4px 0 2px;max-width:220px}
+.bar i{display:block;height:100%;background:var(--accent)}
+.why{margin:6px 0 0;padding-left:18px}.why li{margin:2px 0}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;margin:6px 0 2px}
+.strip span{height:22px;border-radius:3px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.ind .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ind .val{font-size:20px;font-weight:600}
+.ind canvas{width:100%!important;height:56px!important;margin:6px 0}
+details summary{cursor:pointer;color:var(--accent);font-size:13px}
+.alert{border-left:4px solid var(--warn)}.alert.bad{border-left-color:var(--down)}.alert.ok{border-left-color:var(--up)}
+.sc{border-top:4px solid var(--neutral)}.sc.base{border-top-color:var(--accent)}.sc.up{border-top-color:var(--up)}.sc.down{border-top-color:var(--down)}
+.chain{font-size:13px;margin:6px 0 0;padding-left:0;list-style:none}.chain li{padding:3px 0;border-top:1px dashed var(--border)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600}
+.empty{padding:20px;text-align:center;color:var(--muted);border:1px dashed var(--border);border-radius:10px}
+a{color:var(--accent)}
+.btn{background:none;border:1px solid var(--border);border-radius:8px;padding:5px 10px;color:var(--accent);cursor:pointer;font:inherit;font-size:13px}
+.foot{margin-top:28px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Econ Hub — sức khỏe kinh tế</h1>
+    <span class="muted small" id="built"></span>
+  </header>
+  <nav class="tabs" id="tabs"></nav>
+
+  <section data-tab="overview" id="t-overview"></section>
+  <section data-tab="US" id="t-US"></section>
+  <section data-tab="CN" id="t-CN"></section>
+  <section data-tab="VN" id="t-VN"></section>
+  <section data-tab="GL" id="t-GL"></section>
+  <section data-tab="events" id="t-events"></section>
+  <section data-tab="guide" id="t-guide"></section>
+
+  <p class="foot">Công cụ theo dõi để hiểu bối cảnh, không phải dự báo hay khuyến nghị đầu tư. Lý thuyết: <code>docs/ly_thuyet_7_tang.md</code> · Kiểm định: <code>analysis/</code>.</p>
+</div>
+
+<script>
+const D = /*__DATA__*/null;
+const $ = s => document.querySelector(s);
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const fmt = (v, u) => v == null ? '–' : (Math.abs(v) >= 1000 ? v.toLocaleString('vi-VN', {maximumFractionDigits: 0}) : v.toLocaleString('vi-VN', {maximumFractionDigits: 2})) + (u === '%' ? '%' : '');
+const sgn = v => v == null ? '' : (v > 0 ? '+' : '') + fmt(v);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const indByKey = Object.fromEntries(D.indicators.map(i => [i.key, i]));
+const nodeName = k => D.causal.nodes[k] || indByKey[k]?.name || k;
+const NAME = {recovery: 'Phục hồi', overheat: 'Quá nóng', stagflation: 'Đình lạm', reflation: 'Suy giảm'};
+const FLAG = {US: '', CN: '', VN: '', GL: ''};  // emoji cờ không hiện trên Windows
+// màu pha; ranh giới / chưa rõ = xám
+const pcol = k => !k || k.includes('|') || k === 'unclear' ? 'var(--neutral)' : `var(--${k})`;
+const chip = (k, name) => `<span class="chip" style="background:${pcol(k)}">${esc(name)}</span>`;
+const B = D.brief;
+
+$('#built').textContent = `Cập nhật ${D.built_at}` + (B ? ` · số liệu đến ${B.data_to}` : '');
+
+// ---------- Tabs ----------
+const TABS = [['overview', 'Tổng quan'], ['VN', 'Việt Nam'], ['US', 'Mỹ'], ['CN', 'Trung Quốc'], ['GL', 'Toàn cầu'], ['events', 'Sự kiện'], ['guide', 'Cách đọc']];
+$('#tabs').innerHTML = TABS.map(([k, n]) => `<button data-k="${k}">${n}</button>`).join('');
+const rendered = {};
+function show(k) {
+  if (!TABS.some(t => t[0] === k)) k = 'overview';
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.k === k));
+  document.querySelectorAll('section').forEach(s => s.classList.toggle('on', s.dataset.tab === k));
+  if (!rendered[k]) { RENDER[k](); rendered[k] = true; }
+  if (location.hash.slice(1) !== k) history.replaceState(null, '', '#' + k);
+  try { localStorage.setItem('econhub.tab', k); } catch (e) {}
+  window.scrollTo({top: 0});
+}
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => show(b.dataset.k));
+document.addEventListener('click', e => { const t = e.target.closest('[data-go]'); if (t) show(t.dataset.go); });
+
+// ---------- Phần dùng chung ----------
+const confTxt = c => c >= .6 ? 'cao' : c >= .3 ? 'trung bình' : 'thấp';
+const strengthTxt = v => Math.abs(v) >= 1.2 ? 'mạnh' : Math.abs(v) >= .6 ? 'vừa' : 'nhẹ';
+// giải thích bằng lời: chỉ số nào đang kéo trục nào, mạnh cỡ nào
+function why(votes) {
+  const ax = {growth: 'tăng trưởng', inflation: 'lạm phát'};
+  return votes.filter(v => v.vote != null).sort((a, b) => Math.abs(b.vote) - Math.abs(a.vote)).map(v => {
+    const n = esc(indByKey[v.key]?.name || v.key);
+    if (Math.abs(v.vote) < .25) return `<li><b>${n}</b>: gần như không đổi so với xu hướng <span class="muted">(${fmt(v.vote)})</span></li>`;
+    return `<li><b>${n}</b>: ${v.vote > 0 ? '<span class="up">đẩy ' + ax[v.axis] + ' lên</span>' : '<span class="down">kéo ' + ax[v.axis] + ' xuống</span>'} — ${strengthTxt(v.vote)} <span class="muted">(${sgn(v.vote)})</span></li>`;
+  }).join('');
+}
+function clockSvg(p) {
+  // trục x = lạm phát (phải = tăng), y = tăng trưởng (trên = tăng); điểm trục −2..+2
+  const S = 260, c = S / 2, sc = (c - 18) / 2, on = k => p.latest.split('|').includes(k);
+  const q = [['recovery', 0, 0], ['overheat', c, 0], ['reflation', 0, c], ['stagflation', c, c]];
+  let g = q.map(([k, x, y]) => `<rect x="${x}" y="${y}" width="${c}" height="${c}" fill="${css('--' + k)}" opacity="${on(k) ? .22 : .07}"/>
+    <text x="${x + c / 2}" y="${y + (y ? c - 10 : 18)}" text-anchor="middle" font-size="12" fill="${css('--' + k)}" font-weight="${on(k) ? 700 : 400}">${NAME[k]}</text>`).join('');
+  const nz = .25 * sc;
+  g += `<rect x="0" y="${c - nz}" width="${S}" height="${2 * nz}" fill="${css('--muted')}" opacity=".08"/><rect x="${c - nz}" y="0" width="${2 * nz}" height="${S}" fill="${css('--muted')}" opacity=".08"/>`;
+  g += `<line x1="0" y1="${c}" x2="${S}" y2="${c}" stroke="${css('--border')}"/><line x1="${c}" y1="0" x2="${c}" y2="${S}" stroke="${css('--border')}"/>`;
+  const h = p.history.slice(-12), pts = h.map(r => [c + r.inflation * sc, c - r.growth * sc]);
+  g += `<polyline points="${pts.map(x => x.join(',')).join(' ')}" fill="none" stroke="${css('--muted')}" stroke-width="1.5" opacity=".7"/>`;
+  g += pts.map((x, i) => `<circle cx="${x[0]}" cy="${x[1]}" r="${i === pts.length - 1 ? 6 : 2.5}" fill="${i === pts.length - 1 ? css('--text') : css('--muted')}"><title>${h[i].date}: ${h[i].raw_name} (tăng trưởng ${h[i].growth}, lạm phát ${h[i].inflation})</title></circle>`).join('');
+  g += `<text x="${S - 4}" y="${c - 4}" text-anchor="end" font-size="10" fill="${css('--muted')}">lạm phát ↑</text><text x="${c + 4}" y="10" font-size="10" fill="${css('--muted')}">tăng trưởng ↑</text>`;
+  return `<svg class="clock" viewBox="0 0 ${S} ${S}" role="img" aria-label="Đồng hồ pha 12 tháng">${g}</svg>`;
+}
+function strip(hist) {
+  const h = hist.slice(-36);
+  return `<div class="strip">${h.map(r => `<span title="${r.date}: ${esc(r.raw_name)}" style="background:${pcol(r.raw)};opacity:${r.raw.includes('|') || r.raw === 'unclear' ? .45 : .9}"></span>`).join('')}</div>
+    <div class="small muted" style="display:flex;justify-content:space-between"><span>${h[0]?.date || ''}</span><span>${h.at(-1)?.date || ''}</span></div>`;
+}
+const legend = `<div class="legend">${Object.entries(NAME).map(([k, n]) => `<span><i style="background:var(--${k})"></i>${n}</span>`).join('')}<span><i style="background:var(--neutral);opacity:.45"></i>Ranh giới / chưa rõ</span></div>`;
+function changeTxt(r) {
+  const pv = D.prev?.[r], p = D.phases[r];
+  if (!pv || !p) return '';
+  return pv.latest === p.latest ? `<span class="pill">không đổi so với ${D.prev.date}</span>`
+    : `<span class="pill warn">đổi: ${esc(pv.latest_name)} → ${esc(p.latest_name)}</span>`;
+}
+
+// ---------- Tổng quan ----------
+const RENDER = {};
+RENDER.overview = () => {
+  const countries = ['VN', 'US', 'CN'].map(r => {
+    const p = D.phases[r], b = B?.countries?.[r];
+    if (!p) return `<div class="card"><b>${D.regions[r]}</b><div class="empty small">Chưa đủ data.</div></div>`;
+    const o = p.outlook;
+    return `<div class="card">
+      <div style="display:flex;justify-content:space-between;gap:8px"><b>${D.regions[r]}</b>${changeTxt(r)}</div>
+      <div class="small muted" style="margin-top:8px">Đang ở</div>
+      <div>${chip(p.latest, p.latest_name)}</div>
+      ${o ? `<div class="small muted" style="margin-top:8px">Chỉ báo sớm cho thấy sắp tới</div><div>${chip(o.latest, o.latest_name)}</div>` : ''}
+      ${p.transition ? '<div class="small warn" style="margin-top:6px">⚠ Có thể sắp chuyển pha</div>' : ''}
+      ${b ? `<p class="small" style="margin:10px 0 4px">${esc(b.summary)}</p><p class="small" style="margin:4px 0"><b>Nghĩa là:</b> ${esc(b.meaning)}</p>` : ''}
+      <button class="btn" data-go="${r}">Xem chi tiết →</button>
+    </div>`;
+  }).join('');
+  const watch = B?.watch?.length ? `<div class="card" style="overflow-x:auto"><table><tr><th>Khi nào</th><th>Số liệu / sự kiện</th><th>Xem điều gì</th></tr>
+    ${B.watch.map(w => `<tr><td style="white-space:nowrap"><b>${esc(w.date)}</b></td><td>${esc(w.what)}</td><td class="small">${esc(w.check)}</td></tr>`).join('')}</table></div>` : '';
+  const sc = B?.scenarios ? `<p class="small muted">${esc(B.scenarios.horizon)}. ${esc(B.scenarios.note)}</p>
+    <div class="grid g3">${B.scenarios.items.map(s => `<div class="card sc ${s.tag}"><h3>${esc(s.name)}</h3>
+      <p class="small">${esc(s.story)}</p><p class="small"><b>Pha:</b> ${esc(s.phases)}</p><p class="small"><b>Dấu hiệu nhận biết:</b> ${esc(s.signs)}</p></div>`).join('')}</div>` : '';
+  const biz = B?.business?.length ? `<div class="grid g3">${B.business.map(x => `<div class="card"><h3>${esc(x.title)}</h3><p class="small" style="margin:0">${esc(x.text)}</p></div>`).join('')}</div>` : '';
+  $('#t-overview').innerHTML = `
+    ${B ? `<h2>Tuần này nói gì</h2><div class="card hero">${esc(B.headline)}</div>` : '<div class="empty" style="margin-top:16px">Chưa có bản tin tuần (data/weekly_brief.json).</div>'}
+    <h2>Ba nền kinh tế</h2><div class="grid g3">${countries}</div>
+    ${watch && `<h2>Lịch cần theo dõi</h2>${watch}`}
+    ${sc && `<h2>Kịch bản 6–12 tháng tới</h2>${sc}`}
+    ${biz && `<h2>Doanh nghiệp xuất khẩu nên lưu ý</h2><p class="small muted">Gợi ý chung theo bối cảnh vĩ mô, không thay cho phân tích riêng của từng doanh nghiệp.</p>${biz}`}
+    <h2>Cảnh báo suy thoái Mỹ</h2><div class="grid g3">${riskCards()}</div>`;
+};
+function riskCards() {
+  const R = D.risk;
+  return [
+    R.sahm && `<div class="card alert ${R.sahm.triggered ? 'bad' : R.sahm.value >= .3 ? '' : 'ok'}"><b>Quy tắc Sahm: ${fmt(R.sahm.value)}</b> <span class="pill">${R.sahm.as_of}</span>
+      <p class="small">${R.sahm.triggered ? 'ĐÃ KÍCH HOẠT (≥ 0,5): lịch sử cho thấy Mỹ thường đã vào suy thoái.' : R.sahm.value >= .3 ? 'Đang tiến gần ngưỡng 0,5, theo dõi sát.' : 'Dưới ngưỡng 0,5: thất nghiệp chưa tăng nhanh, chưa có tín hiệu suy thoái.'}</p></div>`,
+    R.curve && `<div class="card alert ${R.curve.state === 'normal' ? 'ok' : R.curve.state === 'inverted' ? 'bad' : ''}"><b>Chênh lãi suất 10 năm − 2 năm: ${sgn(R.curve.value)}</b> <span class="pill">${R.curve.as_of}</span><p class="small">${R.curve.msg}</p></div>`
+  ].filter(Boolean).join('') || '<div class="empty">Chưa có data.</div>';
+}
+
+// ---------- Trang từng nước ----------
+const charts = {};
+const ROLE = [['leading', 'Chỉ báo sớm — báo trước điều sắp xảy ra'], ['coincident', 'Chỉ báo trùng — đo điều đang xảy ra'], ['lagging', 'Chỉ báo muộn — xác nhận điều đã xảy ra']];
+function indCards(list, tab) {
+  return list.map(i => {
+    const id = `sp-${tab}-${i.key}`;
+    if (!i.has_data) return `<div class="card ind"><b class="small">${esc(i.name)}</b><div class="empty small" style="margin-top:8px">Chưa có data</div><p class="small muted">${esc(i.what)}</p></div>`;
+    const good = i.trend * i.sign > 0 ? 'up' : 'down';
+    const t = i.trend ? `<span class="${good}">${i.trend > 0 ? '↑ đang tăng' : '↓ đang giảm'}</span>` : '<span class="muted">→ đi ngang</span>';
+    const meaning = i.trend > 0 ? i.up : i.trend < 0 ? i.down : '';
+    return `<div class="card ind">
+      <div class="top"><b class="small">${esc(i.name)}</b><span class="pill">${i.last_month}</span></div>
+      <div class="top"><span class="val">${fmt(i.last, i.unit)}</span><span class="small">${t}</span></div>
+      <div class="small muted">so với 1 tháng ${sgn(i.chg_1m)} · 3 tháng ${sgn(i.chg_3m)} · 12 tháng ${sgn(i.chg_12m)}${i.unit === '%' ? ' (điểm %)' : ''}</div>
+      <canvas id="${id}"></canvas>
+      ${meaning ? `<p class="small" style="margin:4px 0"><b>Nghĩa là:</b> ${esc(meaning)}</p>` : ''}
+      <details><summary>Chỉ số này là gì?</summary><p class="small">${esc(i.what)}</p><p class="small"><span class="up">Tăng:</span> ${esc(i.up)}<br><span class="down">Giảm:</span> ${esc(i.down)}</p></details>
+    </div>`;
+  }).join('');
+}
+function drawCharts(list, tab) {
+  list.filter(i => i.has_data).forEach(i => {
+    const id = `sp-${tab}-${i.key}`, el = document.getElementById(id);
+    if (!el || charts[id] || typeof Chart === 'undefined') return;
+    const col = !i.trend ? css('--muted') : i.trend * i.sign > 0 ? css('--up') : css('--down');
+    charts[id] = new Chart(el, {type: 'line',
+      data: {labels: i.spark.map(p => p.d), datasets: [{data: i.spark.map(p => p.v), borderColor: col, borderWidth: 1.5, pointRadius: 0, tension: .2}]},
+      options: {responsive: true, maintainAspectRatio: false, animation: false,
+        plugins: {legend: {display: false}, tooltip: {intersect: false, mode: 'index', callbacks: {label: c => fmt(c.parsed.y, i.unit)}}},
+        scales: {x: {display: false}, y: {display: false}}}});
+  });
+}
+function countryPage(r) {
+  const p = D.phases[r], b = B?.countries?.[r], o = p?.outlook;
+  const list = D.indicators.filter(i => i.region === r);
+  let html = '';
+  if (p) html += `
+    <h2>${D.regions[r]} đang ở pha nào?</h2>
+    <div class="card"><div class="row">
+      <div>${clockSvg(p)}<div class="small muted" style="text-align:center">Đường đi 12 tháng gần nhất</div></div>
+      <div class="grow">
+        <div class="small muted">Hiện tại (đo hoạt động thật) · số liệu đến ${p.as_of}</div>
+        <div class="phase-big" style="color:${pcol(p.latest)}">${esc(p.latest_name)}</div>
+        <div class="small">${p.latest_confirmed ? '<span class="pill">đã giữ 2 tháng liền</span>' : p.phase_name ? `<span class="pill warn">mới xuất hiện</span> pha trước đó: <b>${esc(p.phase_name)}</b>` : ''} ${changeTxt(r)}</div>
+        <div class="small" style="margin-top:6px">Độ rõ của tín hiệu: <b>${confTxt(p.confidence)}</b></div><div class="bar"><i style="width:${Math.round(p.confidence * 100)}%"></i></div>
+        <p class="small">${esc(p.latest_note)}</p>
+        <b class="small">Vì sao?</b><ul class="why small">${why(p.votes)}</ul>
+      </div></div></div>
+    ${o ? `<div class="card" style="margin-top:12px">
+      <div class="small muted">Sắp tới (chỉ báo sớm: đơn hàng, kỳ vọng, giá đầu vào) · số liệu đến ${o.as_of}</div>
+      <div style="font-size:19px;font-weight:650;color:${pcol(o.latest)}">${esc(o.latest_name)}</div>
+      ${p.transition ? '<p class="small warn" style="margin:4px 0">⚠ Chỉ báo sớm đang nghiêng về pha khác với hiện tại. Chưa chắc chắn: cần xem tín hiệu này có giữ trong nhiều tháng không.</p>' : '<p class="small muted" style="margin:4px 0">Chỉ báo sớm không mâu thuẫn với pha hiện tại.</p>'}
+      <b class="small">Vì sao?</b><ul class="why small">${why(o.votes)}</ul></div>` : ''}
+    <h2>3 năm qua</h2><div class="card">${strip(p.history)}${legend}</div>`;
+  if (b) html += `<h2>Tóm tắt tuần này</h2><div class="card"><p style="margin-top:0">${esc(b.summary)}</p><p style="margin-bottom:0"><b>Nghĩa là:</b> ${esc(b.meaning)}</p></div>`;
+  if (r === 'US') html += `<h2>Cảnh báo suy thoái</h2><div class="grid g3">${riskCards()}</div>`;
+  for (const [role, title] of ROLE) {
+    const l = list.filter(i => i.role === role);
+    if (l.length) html += `<h2>${title}</h2><div class="grid g4">${indCards(l, r)}</div>`;
+  }
+  $('#t-' + r).innerHTML = html;
+  drawCharts(list, r);
+}
+['US', 'CN', 'VN'].forEach(r => RENDER[r] = () => countryPage(r));
+RENDER.GL = () => {
+  const list = D.indicators.filter(i => i.region === 'GL');
+  $('#t-GL').innerHTML = `<h2>Toàn cầu</h2><p class="small muted">Giá dầu, USD, vàng, chứng khoán Mỹ và chỉ báo dẫn dắt G20: những lực chung tác động lên cả ba nước (Tầng 3).</p><div class="grid g4">${indCards(list, 'GL')}</div>`;
+  drawCharts(list, 'GL');
+};
+
+// ---------- Sự kiện ----------
+RENDER.events = () => {
+  const arrow = e => e > 0 ? '<span class="up">▲ tăng</span>' : '<span class="down">▼ giảm</span>';
+  const evs = (D.events.events || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  $('#t-events').innerHTML = `<h2>Sự kiện 8 tuần gần nhất</h2><p class="small muted">Chiều tác động tính so với điều thị trường đã chờ đợi (Tầng 5). Mỗi sự kiện có nguồn; nhãn "cần kiểm" là nguồn chưa đủ mạnh.</p>` +
+    (evs.length ? evs.map(ev => {
+      const chains = (ev.chains || []).map(ch => `<div class="small" style="margin-top:6px"><b>${esc(nodeName(ch.node))}</b> ${arrow(ch.direction)}, kéo theo:</div>
+        <ul class="chain">${ch.effects.map(e => `<li>${e.path.map(x => esc(nodeName(x.from))).concat(esc(nodeName(e.node))).join(' → ')}: ${arrow(e.effect)} <span class="muted">(${esc(e.path.at(-1).lag)})</span>
+          <details><summary>tại sao</summary><span class="muted">${e.path.map(x => `${esc(nodeName(x.from))} → ${esc(nodeName(x.to))}: ${esc(x.why)}`).join('<br>')}</span></details></li>`).join('')}</ul>`).join('');
+      return `<div class="card" style="margin-bottom:12px">
+        <div class="small muted">${esc(ev.date)} · ${esc(ev.type)} ${ev.verify ? `· <span class="pill warn" title="${esc(ev.verify)}">cần kiểm</span>` : ''}</div>
+        <h3 style="margin-top:4px">${esc(ev.title)}</h3>
+        <p class="small" style="margin:4px 0">${esc(ev.summary)}</p>
+        ${ev.surprise ? `<p class="small" style="margin:4px 0"><b>So với kỳ vọng:</b> ${esc(ev.surprise)}</p>` : ''}
+        ${ev.context ? `<p class="small" style="margin:4px 0"><b>Bối cảnh:</b> ${esc(ev.context)}</p>` : ''}
+        ${chains ? `<details><summary>Ảnh hưởng lan ra thế nào</summary>${chains}</details>` : ''}
+        <div class="small" style="margin-top:6px">Nguồn: ${(ev.sources || []).map((s, i) => `<a href="${esc(s)}" target="_blank" rel="noopener">[${i + 1}]</a>`).join(' ') || '<span class="warn">thiếu nguồn</span>'}</div>
+      </div>`;
+    }).join('') : '<div class="empty">Chưa có sự kiện.</div>');
+};
+
+// ---------- Cách đọc ----------
+RENDER.guide = () => {
+  const ph = {
+    recovery: 'Tăng trưởng nhanh lên, lạm phát còn thấp hoặc đang giảm. Đơn hàng về lại, máy trống được chạy lại, chưa phải tăng giá. Ngân hàng trung ương vẫn giữ lãi suất thấp.',
+    overheat: 'Tăng trưởng nhanh, lạm phát bắt đầu tăng. Máy chạy hết công suất, khó tuyển người, chi phí tăng. Ngân hàng trung ương bắt đầu tăng lãi suất.',
+    stagflation: 'Tăng trưởng chậm lại nhưng lạm phát vẫn tăng. Đơn hàng giảm mà chi phí còn cao. Ngân hàng trung ương bị kẹt. Ở đây là nói về hướng đi, không nhất thiết là lạm phát rất cao.',
+    reflation: 'Tăng trưởng chậm lại, lạm phát cũng giảm. Ế hàng, giảm giá; ngân hàng trung ương hạ lãi suất. Đây là lúc tạo đáy trước khi Phục hồi.'};
+  $('#t-guide').innerHTML = `
+    <h2>Bốn pha</h2><p class="small muted">Pha = hướng thay đổi của tăng trưởng × hướng thay đổi của lạm phát (Tầng 0). Vòng đi theo thứ tự Phục hồi → Quá nóng → Đình lạm → Suy giảm → Phục hồi.</p>
+    <div class="grid g4">${Object.entries(ph).map(([k, t]) => `<div class="card" style="border-top:4px solid var(--${k})"><h3 style="color:var(--${k})">${NAME[k]}</h3><p class="small" style="margin:0">${t}</p></div>`).join('')}</div>
+    <h2>"Ranh giới" nghĩa là gì?</h2><div class="card small">Khi một trục thay đổi nhỏ hơn mức dao động bình thường của nó (điểm trong khoảng −0,25..+0,25), dashboard coi trục đó là <b>đứng yên</b> và ghi "ranh giới giữa hai pha", thay vì đoán. Đây thường là lúc chuyển pha, cũng là lúc số liệu lẫn lộn nhất.</div>
+    <h2>Hiện tại và sắp tới</h2><div class="card small">
+      <p style="margin-top:0"><b>Hiện tại</b> tính từ chỉ báo <b>trùng</b> (sản xuất, bán lẻ, xuất khẩu, CPI) và chỉ báo <b>muộn</b> (lạm phát lõi): đo điều đang và đã xảy ra.</p>
+      <p><b>Sắp tới</b> tính từ chỉ báo <b>sớm</b> (PMI, chỉ báo dẫn dắt OECD, đơn trợ cấp thất nghiệp, giá dầu, giá sản xuất, tỷ giá): những thứ thay đổi trước nền kinh tế. Chỉ báo sớm hay báo động giả, nên chỉ tin khi nó giữ hướng nhiều tháng.</p>
+      <p style="margin-bottom:0"><b>Điểm của mỗi chỉ số</b> = thay đổi lần này lớn gấp mấy lần mức dao động bình thường của chính nó (tối đa ±2). Điểm của trục là trung bình các chỉ số.</p></div>
+    <h2>Mô hình đáng tin đến đâu?</h2><div class="card small">Chạy lại trên 46 giai đoạn lịch sử 2016–2026, so với nhận định chuyên gia tại thời điểm đó: khớp khoảng 78–84% số tháng, các mốc lớn (COVID 2020, đình lạm Mỹ 2022, phong tỏa Việt Nam 2021…) khớp khoảng 85%. Chi tiết: <code>analysis/2026-11-02_kiem_dinh.md</code>.</div>
+    <h2>Bản đồ nhân quả</h2><details class="card"><summary>Xem ${D.causal.edges.length} mối quan hệ (bản nháp)</summary><div style="overflow-x:auto"><table>
+      <tr><th>Từ</th><th></th><th>Tới</th><th>Độ trễ</th><th>Tại sao</th></tr>
+      ${D.causal.edges.map(e => `<tr><td>${esc(nodeName(e.from))}</td><td>${e.sign > 0 ? '<span class="up">+</span>' : '<span class="down">−</span>'}</td><td>${esc(nodeName(e.to))}</td><td class="muted">${esc(e.lag)}</td><td>${esc(e.why)}</td></tr>`).join('')}</table></div></details>`;
+};
+
+let start = location.hash.slice(1);
+if (!start) { try { start = localStorage.getItem('econhub.tab') || ''; } catch (e) {} }
+show(start || 'overview');
+</script>
+</body>
+</html>

@@ -1,0 +1,5252 @@
+{
+ "US": {
+  "current": [
+   {
+    "date": "2017-01",
+    "growth": 2.0,
+    "inflation": 1.43,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-02",
+    "growth": 1.68,
+    "inflation": 1.5,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-03",
+    "growth": 1.71,
+    "inflation": 0.18,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-04",
+    "growth": 1.69,
+    "inflation": -0.56,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-05",
+    "growth": 1.27,
+    "inflation": -1.27,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-06",
+    "growth": 0.85,
+    "inflation": -1.39,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-07",
+    "growth": 0.6,
+    "inflation": -1.47,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-08",
+    "growth": 0.17,
+    "inflation": -1.41,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-09",
+    "growth": 0.82,
+    "inflation": -1.16,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-10",
+    "growth": 1.58,
+    "inflation": -0.57,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-11",
+    "growth": 2.0,
+    "inflation": -0.24,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-12",
+    "growth": 1.94,
+    "inflation": -0.01,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2018-01",
+    "growth": 0.71,
+    "inflation": 0.37,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2018-02",
+    "growth": 0.62,
+    "inflation": 0.55,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-03",
+    "growth": 0.7,
+    "inflation": 1.39,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-04",
+    "growth": 0.31,
+    "inflation": 1.55,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-05",
+    "growth": 0.77,
+    "inflation": 1.83,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-06",
+    "growth": 0.58,
+    "inflation": 1.75,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-07",
+    "growth": 1.0,
+    "inflation": 1.62,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-08",
+    "growth": 1.65,
+    "inflation": 0.94,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-09",
+    "growth": 0.3,
+    "inflation": 0.57,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-10",
+    "growth": -0.33,
+    "inflation": 0.25,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-11",
+    "growth": -0.74,
+    "inflation": 0.19,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-12",
+    "growth": -1.3,
+    "inflation": 0.14,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2019-01",
+    "growth": -1.63,
+    "inflation": -0.54,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2019-02",
+    "growth": -2.0,
+    "inflation": -0.92,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-03",
+    "growth": -1.43,
+    "inflation": -1.05,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-04",
+    "growth": -1.18,
+    "inflation": -0.84,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-05",
+    "growth": -1.18,
+    "inflation": -1.02,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-06",
+    "growth": -0.91,
+    "inflation": -0.78,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-07",
+    "growth": -0.83,
+    "inflation": -0.44,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-08",
+    "growth": -0.33,
+    "inflation": 0.04,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-09",
+    "growth": -0.32,
+    "inflation": 0.04,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-10",
+    "growth": -0.77,
+    "inflation": 0.05,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-11",
+    "growth": -0.85,
+    "inflation": 0.09,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-12",
+    "growth": 0.09,
+    "inflation": 0.21,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-01",
+    "growth": 0.17,
+    "inflation": 0.45,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-02",
+    "growth": 0.37,
+    "inflation": 0.6,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-03",
+    "growth": -1.92,
+    "inflation": -0.45,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-04",
+    "growth": -2.0,
+    "inflation": -2.0,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-05",
+    "growth": -2.0,
+    "inflation": -2.0,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-06",
+    "growth": -0.97,
+    "inflation": -2.0,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-07",
+    "growth": 0.25,
+    "inflation": -1.67,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-08",
+    "growth": 0.82,
+    "inflation": -0.61,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-09",
+    "growth": 1.17,
+    "inflation": 0.03,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-10",
+    "growth": 1.41,
+    "inflation": 0.07,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-11",
+    "growth": 1.1,
+    "inflation": 0.12,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-12",
+    "growth": 1.09,
+    "inflation": 0.21,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2021-01",
+    "growth": 1.54,
+    "inflation": 0.13,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2021-02",
+    "growth": 0.77,
+    "inflation": 0.19,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2021-03",
+    "growth": 1.81,
+    "inflation": 1.22,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "reflation"
+   },
+   {
+    "date": "2021-04",
+    "growth": 2.0,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-05",
+    "growth": 2.0,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-06",
+    "growth": 1.49,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-07",
+    "growth": 0.52,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-08",
+    "growth": -0.14,
+    "inflation": 2.0,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-09",
+    "growth": -0.54,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-10",
+    "growth": -0.53,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2021-11",
+    "growth": -0.36,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2021-12",
+    "growth": -0.48,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-01",
+    "growth": -0.66,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-02",
+    "growth": -0.17,
+    "inflation": 2.0,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-03",
+    "growth": -0.61,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-04",
+    "growth": -0.68,
+    "inflation": 1.77,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-05",
+    "growth": -0.68,
+    "inflation": 1.32,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-06",
+    "growth": -0.67,
+    "inflation": 1.1,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-07",
+    "growth": -0.58,
+    "inflation": 0.76,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-08",
+    "growth": -0.47,
+    "inflation": 0.68,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-09",
+    "growth": -0.32,
+    "inflation": 0.74,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-10",
+    "growth": -0.34,
+    "inflation": 0.46,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-11",
+    "growth": -0.48,
+    "inflation": 0.02,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-12",
+    "growth": -0.54,
+    "inflation": -0.45,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-01",
+    "growth": -0.33,
+    "inflation": -0.65,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-02",
+    "growth": -0.35,
+    "inflation": -0.78,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-03",
+    "growth": -0.44,
+    "inflation": -0.89,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-04",
+    "growth": -0.45,
+    "inflation": -0.84,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-05",
+    "growth": -0.35,
+    "inflation": -0.9,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-06",
+    "growth": -0.3,
+    "inflation": -1.21,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-07",
+    "growth": -0.15,
+    "inflation": -1.29,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-08",
+    "growth": -0.08,
+    "inflation": -1.29,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-09",
+    "growth": 0.01,
+    "inflation": -1.24,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-10",
+    "growth": -0.03,
+    "inflation": -1.21,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-11",
+    "growth": 0.09,
+    "inflation": -1.11,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-12",
+    "growth": 0.26,
+    "inflation": -1.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-01",
+    "growth": -0.08,
+    "inflation": -0.89,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-02",
+    "growth": -0.03,
+    "inflation": -0.77,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-03",
+    "growth": 0.02,
+    "inflation": -0.59,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-04",
+    "growth": -0.01,
+    "inflation": -0.55,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-05",
+    "growth": 0.05,
+    "inflation": -0.6,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-06",
+    "growth": 0.11,
+    "inflation": -0.62,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-07",
+    "growth": 0.05,
+    "inflation": -0.57,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-08",
+    "growth": 0.02,
+    "inflation": -0.49,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-09",
+    "growth": -0.04,
+    "inflation": -0.45,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-10",
+    "growth": 0.01,
+    "inflation": -0.34,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-11",
+    "growth": 0.02,
+    "inflation": -0.25,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-12",
+    "growth": 0.13,
+    "inflation": -0.18,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-01",
+    "growth": 0.25,
+    "inflation": -0.12,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-02",
+    "growth": 0.21,
+    "inflation": -0.14,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-03",
+    "growth": 0.25,
+    "inflation": -0.33,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-04",
+    "growth": 0.25,
+    "inflation": -0.36,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-05",
+    "growth": 0.07,
+    "inflation": -0.29,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-06",
+    "growth": 0.06,
+    "inflation": -0.15,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-07",
+    "growth": 0.14,
+    "inflation": -0.03,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-08",
+    "growth": 0.12,
+    "inflation": 0.06,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-09",
+    "growth": 0.11,
+    "inflation": 0.07,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-10",
+    "growth": 0.07,
+    "inflation": -0.04,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-11",
+    "growth": 0.03,
+    "inflation": -0.14,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-12",
+    "growth": -0.08,
+    "inflation": -0.12,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-01",
+    "growth": -0.14,
+    "inflation": -0.15,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-02",
+    "growth": -0.07,
+    "inflation": -0.14,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-03",
+    "growth": -0.07,
+    "inflation": 0.07,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-04",
+    "growth": -0.01,
+    "inflation": 0.24,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-05",
+    "growth": 0.24,
+    "inflation": 0.38,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-06",
+    "growth": 0.38,
+    "inflation": 0.2,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-07",
+    "growth": 0.27,
+    "inflation": 0.05,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-08",
+    "growth": 0.41,
+    "inflation": -0.0,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-09",
+    "growth": 0.66,
+    "inflation": 0.1,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-10",
+    "growth": 0.63,
+    "inflation": 0.26,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "reflation"
+   }
+  ],
+  "outlook": [
+   {
+    "date": "2017-01",
+    "growth": 1.87,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-02",
+    "growth": 1.85,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-03",
+    "growth": 1.65,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-04",
+    "growth": 1.48,
+    "inflation": 1.98,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-05",
+    "growth": 1.3,
+    "inflation": 1.23,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-06",
+    "growth": 0.46,
+    "inflation": 0.52,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-07",
+    "growth": -0.13,
+    "inflation": 0.15,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-08",
+    "growth": 0.1,
+    "inflation": 0.44,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-09",
+    "growth": -0.37,
+    "inflation": 0.66,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-10",
+    "growth": 0.66,
+    "inflation": 0.66,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-11",
+    "growth": 0.77,
+    "inflation": 0.95,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-12",
+    "growth": 0.71,
+    "inflation": 1.41,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-01",
+    "growth": 0.85,
+    "inflation": 1.29,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-02",
+    "growth": 1.46,
+    "inflation": 1.19,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-03",
+    "growth": 1.69,
+    "inflation": 0.98,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-04",
+    "growth": 1.44,
+    "inflation": 1.15,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-05",
+    "growth": 1.17,
+    "inflation": 1.53,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-06",
+    "growth": 0.87,
+    "inflation": 1.66,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-07",
+    "growth": 0.84,
+    "inflation": 1.5,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-08",
+    "growth": 0.55,
+    "inflation": 1.08,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-09",
+    "growth": 0.73,
+    "inflation": 0.98,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-10",
+    "growth": 0.37,
+    "inflation": 1.03,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-11",
+    "growth": -0.36,
+    "inflation": -0.31,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-12",
+    "growth": -0.63,
+    "inflation": -1.75,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-01",
+    "growth": -1.4,
+    "inflation": -1.91,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-02",
+    "growth": -1.36,
+    "inflation": -1.56,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-03",
+    "growth": -0.56,
+    "inflation": -0.96,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-04",
+    "growth": -0.3,
+    "inflation": -0.36,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-05",
+    "growth": -0.17,
+    "inflation": -0.4,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-06",
+    "growth": -0.47,
+    "inflation": -0.97,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-07",
+    "growth": -0.15,
+    "inflation": -0.97,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-08",
+    "growth": -0.9,
+    "inflation": -1.19,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-09",
+    "growth": -0.72,
+    "inflation": -1.06,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-10",
+    "growth": -0.4,
+    "inflation": -1.09,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-11",
+    "growth": -0.38,
+    "inflation": -0.67,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-12",
+    "growth": -0.36,
+    "inflation": -0.06,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-01",
+    "growth": 0.28,
+    "inflation": 0.2,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-02",
+    "growth": 0.69,
+    "inflation": -0.35,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-03",
+    "growth": -1.85,
+    "inflation": -1.41,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-04",
+    "growth": -2.0,
+    "inflation": -2.0,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-05",
+    "growth": -2.0,
+    "inflation": -2.0,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-06",
+    "growth": -1.89,
+    "inflation": -1.5,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-07",
+    "growth": -1.01,
+    "inflation": -0.75,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-08",
+    "growth": -0.19,
+    "inflation": -0.19,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-09",
+    "growth": 0.43,
+    "inflation": -0.02,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-10",
+    "growth": 0.83,
+    "inflation": 0.04,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-11",
+    "growth": 0.78,
+    "inflation": 0.21,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-12",
+    "growth": 0.87,
+    "inflation": 0.67,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "reflation"
+   },
+   {
+    "date": "2021-01",
+    "growth": 0.8,
+    "inflation": 1.19,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-02",
+    "growth": 0.69,
+    "inflation": 1.78,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-03",
+    "growth": 0.97,
+    "inflation": 1.92,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-04",
+    "growth": 1.18,
+    "inflation": 1.84,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-05",
+    "growth": 0.96,
+    "inflation": 1.81,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-06",
+    "growth": 0.89,
+    "inflation": 1.88,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-07",
+    "growth": 0.6,
+    "inflation": 1.82,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-08",
+    "growth": -0.01,
+    "inflation": 1.59,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-09",
+    "growth": -0.15,
+    "inflation": 1.5,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-10",
+    "growth": -0.21,
+    "inflation": 1.67,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-11",
+    "growth": -0.35,
+    "inflation": 1.48,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-12",
+    "growth": -0.24,
+    "inflation": 0.9,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-01",
+    "growth": -0.33,
+    "inflation": 1.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-02",
+    "growth": -0.51,
+    "inflation": 1.26,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-03",
+    "growth": -0.66,
+    "inflation": 1.49,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-04",
+    "growth": -0.5,
+    "inflation": 1.52,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-05",
+    "growth": -0.68,
+    "inflation": 1.51,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-06",
+    "growth": -0.88,
+    "inflation": 1.55,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-07",
+    "growth": -0.93,
+    "inflation": 0.86,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-08",
+    "growth": -0.71,
+    "inflation": 0.04,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-09",
+    "growth": -0.52,
+    "inflation": -0.54,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-10",
+    "growth": -0.37,
+    "inflation": -0.69,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2022-11",
+    "growth": -0.4,
+    "inflation": -0.84,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2022-12",
+    "growth": -0.28,
+    "inflation": -1.31,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-01",
+    "growth": -0.03,
+    "inflation": -1.3,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-02",
+    "growth": 0.13,
+    "inflation": -1.35,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-03",
+    "growth": -0.01,
+    "inflation": -1.46,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-04",
+    "growth": -0.0,
+    "inflation": -1.32,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-05",
+    "growth": -0.16,
+    "inflation": -1.42,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-06",
+    "growth": -0.02,
+    "inflation": -1.43,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-07",
+    "growth": 0.3,
+    "inflation": -1.23,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-08",
+    "growth": 0.32,
+    "inflation": -0.55,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-09",
+    "growth": 0.25,
+    "inflation": -0.02,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-10",
+    "growth": 0.08,
+    "inflation": -0.04,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-11",
+    "growth": -0.08,
+    "inflation": -0.24,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-12",
+    "growth": 0.16,
+    "inflation": -0.31,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-01",
+    "growth": 0.55,
+    "inflation": -0.33,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-02",
+    "growth": 0.58,
+    "inflation": -0.15,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-03",
+    "growth": 0.61,
+    "inflation": 0.06,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-04",
+    "growth": 0.48,
+    "inflation": 0.29,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-05",
+    "growth": 0.14,
+    "inflation": 0.2,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-06",
+    "growth": -0.04,
+    "inflation": 0.12,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-07",
+    "growth": -0.15,
+    "inflation": 0.16,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-08",
+    "growth": -0.13,
+    "inflation": -0.12,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-09",
+    "growth": -0.02,
+    "inflation": -0.47,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-10",
+    "growth": 0.05,
+    "inflation": -0.39,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-11",
+    "growth": 0.14,
+    "inflation": -0.31,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-12",
+    "growth": 0.23,
+    "inflation": -0.19,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-01",
+    "growth": 0.17,
+    "inflation": 0.05,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-02",
+    "growth": -0.09,
+    "inflation": -0.01,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-03",
+    "growth": -0.42,
+    "inflation": -0.16,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-04",
+    "growth": -0.66,
+    "inflation": -0.37,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-05",
+    "growth": -0.69,
+    "inflation": -0.4,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-06",
+    "growth": -0.41,
+    "inflation": -0.19,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-07",
+    "growth": -0.19,
+    "inflation": -0.09,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-08",
+    "growth": -0.19,
+    "inflation": -0.09,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-09",
+    "growth": -0.27,
+    "inflation": 0.03,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-10",
+    "growth": -0.29,
+    "inflation": -0.09,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-11",
+    "growth": -0.31,
+    "inflation": -0.09,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2025-12",
+    "growth": -0.17,
+    "inflation": -0.19,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-01",
+    "growth": 0.08,
+    "inflation": -0.15,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-02",
+    "growth": 0.22,
+    "inflation": 0.07,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-03",
+    "growth": 0.2,
+    "inflation": 1.25,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-04",
+    "growth": 0.1,
+    "inflation": 1.5,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-05",
+    "growth": -0.08,
+    "inflation": 1.74,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-06",
+    "growth": 0.05,
+    "inflation": 1.19,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-07",
+    "growth": 0.37,
+    "inflation": 0.69,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "reflation"
+   },
+   {
+    "date": "2026-08",
+    "growth": 0.36,
+    "inflation": 0.62,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-09",
+    "growth": 0.23,
+    "inflation": 1.08,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-10",
+    "growth": 0.18,
+    "inflation": 1.36,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-11",
+    "growth": 0.14,
+    "inflation": 1.0,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   }
+  ]
+ },
+ "CN": {
+  "current": [
+   {
+    "date": "2017-01",
+    "growth": 2.0,
+    "inflation": 1.88,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-02",
+    "growth": 1.68,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-03",
+    "growth": 2.0,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-04",
+    "growth": 2.0,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-05",
+    "growth": 1.73,
+    "inflation": -1.01,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-06",
+    "growth": 1.71,
+    "inflation": -0.53,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-07",
+    "growth": 1.1,
+    "inflation": -0.47,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-08",
+    "growth": 0.64,
+    "inflation": 0.32,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-09",
+    "growth": 0.93,
+    "inflation": 0.24,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2017-10",
+    "growth": 0.43,
+    "inflation": 0.73,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-11",
+    "growth": 1.18,
+    "inflation": 0.48,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2017-12",
+    "growth": 1.47,
+    "inflation": 0.51,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-01",
+    "growth": 0.75,
+    "inflation": -0.09,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-02",
+    "growth": 2.0,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-03",
+    "growth": -0.09,
+    "inflation": 1.45,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-04",
+    "growth": -0.15,
+    "inflation": 0.42,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-05",
+    "growth": -0.02,
+    "inflation": -0.02,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-06",
+    "growth": -0.09,
+    "inflation": -0.01,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-07",
+    "growth": -0.2,
+    "inflation": 0.37,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-08",
+    "growth": -0.4,
+    "inflation": 0.87,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-09",
+    "growth": 0.33,
+    "inflation": 1.35,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-10",
+    "growth": 0.35,
+    "inflation": 1.39,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-11",
+    "growth": -0.77,
+    "inflation": 0.67,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-12",
+    "growth": -2.0,
+    "inflation": -0.26,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2019-01",
+    "growth": -0.92,
+    "inflation": -0.99,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-02",
+    "growth": -2.0,
+    "inflation": -1.54,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-03",
+    "growth": -0.33,
+    "inflation": -0.04,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-04",
+    "growth": -0.89,
+    "inflation": 0.92,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-05",
+    "growth": -0.56,
+    "inflation": 1.58,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-06",
+    "growth": -0.52,
+    "inflation": 1.65,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-07",
+    "growth": -0.24,
+    "inflation": 1.68,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-08",
+    "growth": -0.2,
+    "inflation": 1.49,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-09",
+    "growth": -0.65,
+    "inflation": 1.63,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-10",
+    "growth": -0.52,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-11",
+    "growth": -0.34,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-12",
+    "growth": 0.59,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-01",
+    "growth": -1.39,
+    "inflation": 0.34,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-02",
+    "growth": -2.0,
+    "inflation": 0.0,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-03",
+    "growth": -1.72,
+    "inflation": -0.11,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-04",
+    "growth": -0.32,
+    "inflation": -1.12,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-05",
+    "growth": 0.36,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-06",
+    "growth": 0.6,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-07",
+    "growth": 0.88,
+    "inflation": -1.91,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-08",
+    "growth": 1.07,
+    "inflation": -1.87,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-09",
+    "growth": 1.11,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-10",
+    "growth": 1.16,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-11",
+    "growth": 1.29,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-12",
+    "growth": 1.11,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-01",
+    "growth": 2.0,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-02",
+    "growth": 2.0,
+    "inflation": -1.99,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-03",
+    "growth": 1.78,
+    "inflation": -1.35,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-04",
+    "growth": 0.66,
+    "inflation": -0.02,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-05",
+    "growth": -0.11,
+    "inflation": 0.91,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-06",
+    "growth": -0.37,
+    "inflation": 1.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-07",
+    "growth": -0.7,
+    "inflation": 1.03,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2021-08",
+    "growth": -0.83,
+    "inflation": 0.97,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2021-09",
+    "growth": -0.76,
+    "inflation": 0.77,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2021-10",
+    "growth": -0.64,
+    "inflation": 0.96,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2021-11",
+    "growth": -0.64,
+    "inflation": 1.09,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2021-12",
+    "growth": -0.57,
+    "inflation": 0.75,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-01",
+    "growth": -0.29,
+    "inflation": 0.35,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-02",
+    "growth": -0.39,
+    "inflation": 0.06,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-03",
+    "growth": -0.56,
+    "inflation": 0.14,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-04",
+    "growth": -1.07,
+    "inflation": 0.18,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-05",
+    "growth": -0.81,
+    "inflation": 0.17,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-06",
+    "growth": -0.3,
+    "inflation": 0.37,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-07",
+    "growth": -0.06,
+    "inflation": 0.28,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-08",
+    "growth": -0.05,
+    "inflation": 0.15,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-09",
+    "growth": -0.05,
+    "inflation": 0.11,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-10",
+    "growth": -0.2,
+    "inflation": -0.17,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-11",
+    "growth": -0.52,
+    "inflation": -0.62,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-12",
+    "growth": -0.55,
+    "inflation": -0.49,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-01",
+    "growth": -0.39,
+    "inflation": -0.29,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-02",
+    "growth": -0.14,
+    "inflation": -0.6,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-03",
+    "growth": 0.34,
+    "inflation": -0.7,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-04",
+    "growth": 0.68,
+    "inflation": -0.9,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-05",
+    "growth": 0.32,
+    "inflation": -0.88,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-06",
+    "growth": -0.09,
+    "inflation": -0.73,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-07",
+    "growth": -0.27,
+    "inflation": -0.58,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-08",
+    "growth": -0.18,
+    "inflation": -0.34,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-09",
+    "growth": -0.07,
+    "inflation": -0.24,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-10",
+    "growth": 0.01,
+    "inflation": -0.44,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-11",
+    "growth": 0.27,
+    "inflation": -0.56,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-12",
+    "growth": 0.3,
+    "inflation": -0.48,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-01",
+    "growth": 0.29,
+    "inflation": -0.56,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-02",
+    "growth": 0.18,
+    "inflation": -0.11,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-03",
+    "growth": -0.15,
+    "inflation": -0.12,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-04",
+    "growth": -0.12,
+    "inflation": -0.07,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-05",
+    "growth": 0.03,
+    "inflation": 0.24,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-06",
+    "growth": 0.08,
+    "inflation": 0.16,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-07",
+    "growth": 0.03,
+    "inflation": 0.29,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-08",
+    "growth": 0.03,
+    "inflation": 0.37,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-09",
+    "growth": -0.01,
+    "inflation": 0.24,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-10",
+    "growth": 0.14,
+    "inflation": 0.1,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-11",
+    "growth": 0.1,
+    "inflation": -0.02,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-12",
+    "growth": 0.13,
+    "inflation": -0.13,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-01",
+    "growth": 0.07,
+    "inflation": 0.09,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-02",
+    "growth": 0.0,
+    "inflation": -0.63,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-03",
+    "growth": 0.22,
+    "inflation": -0.46,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-04",
+    "growth": 0.15,
+    "inflation": -0.33,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-05",
+    "growth": 0.1,
+    "inflation": -0.25,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-06",
+    "growth": 0.05,
+    "inflation": -0.04,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-07",
+    "growth": -0.01,
+    "inflation": -0.03,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-08",
+    "growth": -0.07,
+    "inflation": -0.31,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-09",
+    "growth": -0.02,
+    "inflation": -0.32,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-10",
+    "growth": -0.19,
+    "inflation": 0.08,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-11",
+    "growth": -0.19,
+    "inflation": 0.63,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-12",
+    "growth": -0.19,
+    "inflation": 0.92,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-01",
+    "growth": 0.02,
+    "inflation": 0.43,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-02",
+    "growth": 0.46,
+    "inflation": 1.24,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-03",
+    "growth": 0.04,
+    "inflation": 1.17,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-04",
+    "growth": -0.17,
+    "inflation": 1.2,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-05",
+    "growth": -0.06,
+    "inflation": 1.07,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-06",
+    "growth": 0.26,
+    "inflation": 0.69,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-07",
+    "growth": 0.23,
+    "inflation": -0.03,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-08",
+    "growth": 0.26,
+    "inflation": -0.0,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-09",
+    "growth": 0.59,
+    "inflation": 0.11,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-10",
+    "growth": 0.54,
+    "inflation": -0.06,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   }
+  ],
+  "outlook": [
+   {
+    "date": "2017-12",
+    "growth": 0.46,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-01",
+    "growth": 0.21,
+    "inflation": 2.0,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-02",
+    "growth": -0.05,
+    "inflation": 1.91,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-03",
+    "growth": -0.3,
+    "inflation": 1.57,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-04",
+    "growth": -0.55,
+    "inflation": 1.9,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-05",
+    "growth": -0.81,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-06",
+    "growth": -1.09,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-07",
+    "growth": -1.39,
+    "inflation": 1.61,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-08",
+    "growth": -1.63,
+    "inflation": 1.17,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-09",
+    "growth": -1.8,
+    "inflation": 1.48,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-10",
+    "growth": -1.93,
+    "inflation": 1.62,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-11",
+    "growth": -2.0,
+    "inflation": -0.18,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-12",
+    "growth": -2.0,
+    "inflation": -1.88,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-01",
+    "growth": -1.99,
+    "inflation": -1.81,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-02",
+    "growth": -1.76,
+    "inflation": -1.13,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-03",
+    "growth": -1.45,
+    "inflation": -0.52,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-04",
+    "growth": -1.13,
+    "inflation": 0.2,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-05",
+    "growth": -0.82,
+    "inflation": 0.33,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-06",
+    "growth": -0.55,
+    "inflation": -0.35,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-07",
+    "growth": -0.33,
+    "inflation": -0.46,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-08",
+    "growth": -0.15,
+    "inflation": -0.92,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-09",
+    "growth": -0.01,
+    "inflation": -0.7,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-10",
+    "growth": 0.11,
+    "inflation": -0.82,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-11",
+    "growth": 0.24,
+    "inflation": -0.48,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-12",
+    "growth": 0.38,
+    "inflation": -0.05,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-01",
+    "growth": -0.76,
+    "inflation": 0.31,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-02",
+    "growth": -2.0,
+    "inflation": -0.18,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-03",
+    "growth": -1.47,
+    "inflation": -1.42,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-04",
+    "growth": -1.13,
+    "inflation": -2.0,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-05",
+    "growth": -0.62,
+    "inflation": -2.0,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-06",
+    "growth": 0.41,
+    "inflation": -1.84,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-07",
+    "growth": 1.24,
+    "inflation": -1.15,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-08",
+    "growth": 1.54,
+    "inflation": -0.49,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-09",
+    "growth": 1.61,
+    "inflation": -0.33,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-10",
+    "growth": 1.57,
+    "inflation": -0.24,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-11",
+    "growth": 1.6,
+    "inflation": 0.15,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-12",
+    "growth": 1.4,
+    "inflation": 0.96,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-01",
+    "growth": 1.11,
+    "inflation": 1.48,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-02",
+    "growth": 0.92,
+    "inflation": 1.78,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-03",
+    "growth": 0.77,
+    "inflation": 1.92,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-04",
+    "growth": 0.57,
+    "inflation": 1.84,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-05",
+    "growth": 0.36,
+    "inflation": 1.81,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-06",
+    "growth": 0.2,
+    "inflation": 1.88,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-07",
+    "growth": 0.07,
+    "inflation": 1.82,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-08",
+    "growth": -0.04,
+    "inflation": 1.59,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-09",
+    "growth": -0.12,
+    "inflation": 1.56,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-10",
+    "growth": -0.17,
+    "inflation": 1.79,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-11",
+    "growth": -0.21,
+    "inflation": 1.68,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-12",
+    "growth": -0.24,
+    "inflation": 0.93,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-01",
+    "growth": -0.28,
+    "inflation": 0.76,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-02",
+    "growth": -0.31,
+    "inflation": 0.84,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-03",
+    "growth": -0.35,
+    "inflation": 0.88,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-04",
+    "growth": -0.38,
+    "inflation": 0.8,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-05",
+    "growth": -0.4,
+    "inflation": 0.62,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-06",
+    "growth": -0.41,
+    "inflation": 0.56,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-07",
+    "growth": -0.4,
+    "inflation": 0.05,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-08",
+    "growth": -0.37,
+    "inflation": -0.58,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-09",
+    "growth": -0.31,
+    "inflation": -1.09,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2022-10",
+    "growth": -0.25,
+    "inflation": -1.21,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2022-11",
+    "growth": -0.17,
+    "inflation": -1.23,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2022-12",
+    "growth": -0.08,
+    "inflation": -1.27,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-01",
+    "growth": 0.01,
+    "inflation": -1.08,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-02",
+    "growth": 0.23,
+    "inflation": -0.95,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-03",
+    "growth": 0.33,
+    "inflation": -1.01,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-04",
+    "growth": 0.41,
+    "inflation": -0.9,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-05",
+    "growth": 0.47,
+    "inflation": -1.05,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-06",
+    "growth": 0.5,
+    "inflation": -1.07,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-07",
+    "growth": 0.5,
+    "inflation": -0.74,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-08",
+    "growth": 0.48,
+    "inflation": -0.28,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-09",
+    "growth": 0.43,
+    "inflation": 0.16,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-10",
+    "growth": 0.36,
+    "inflation": 0.2,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-11",
+    "growth": 0.28,
+    "inflation": -0.0,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2023-12",
+    "growth": 0.19,
+    "inflation": -0.18,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-01",
+    "growth": 0.11,
+    "inflation": -0.16,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-02",
+    "growth": 0.03,
+    "inflation": -0.09,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-03",
+    "growth": -0.03,
+    "inflation": 0.01,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-04",
+    "growth": -0.07,
+    "inflation": 0.19,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-05",
+    "growth": -0.1,
+    "inflation": 0.19,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-06",
+    "growth": -0.12,
+    "inflation": 0.22,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-07",
+    "growth": -0.11,
+    "inflation": 0.23,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-08",
+    "growth": -0.09,
+    "inflation": -0.01,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-09",
+    "growth": -0.04,
+    "inflation": -0.35,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-10",
+    "growth": 0.02,
+    "inflation": -0.39,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-11",
+    "growth": 0.08,
+    "inflation": -0.37,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-12",
+    "growth": 0.12,
+    "inflation": -0.31,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-01",
+    "growth": 0.15,
+    "inflation": -0.12,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-02",
+    "growth": 0.15,
+    "inflation": -0.11,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-03",
+    "growth": 0.13,
+    "inflation": -0.21,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-04",
+    "growth": 0.11,
+    "inflation": -0.38,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-05",
+    "growth": 0.07,
+    "inflation": -0.54,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-06",
+    "growth": 0.03,
+    "inflation": -0.43,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-07",
+    "growth": -0.01,
+    "inflation": -0.33,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-08",
+    "growth": -0.04,
+    "inflation": -0.25,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-09",
+    "growth": -0.08,
+    "inflation": -0.13,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-10",
+    "growth": -0.12,
+    "inflation": -0.16,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-11",
+    "growth": -0.16,
+    "inflation": -0.16,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-12",
+    "growth": -0.21,
+    "inflation": -0.18,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-01",
+    "growth": -0.25,
+    "inflation": -0.03,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-02",
+    "growth": -0.31,
+    "inflation": 0.21,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-03",
+    "growth": -0.39,
+    "inflation": 1.29,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-04",
+    "growth": -0.51,
+    "inflation": 1.55,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2026-05",
+    "growth": -0.65,
+    "inflation": 1.7,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2026-06",
+    "growth": -0.81,
+    "inflation": 1.31,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2026-07",
+    "growth": -0.96,
+    "inflation": 0.87,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2026-08",
+    "growth": -1.11,
+    "inflation": 0.73,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2026-09",
+    "growth": -1.23,
+    "inflation": 1.11,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2026-10",
+    "growth": -1.32,
+    "inflation": 1.38,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2026-11",
+    "growth": -1.41,
+    "inflation": 0.93,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   }
+  ]
+ },
+ "VN": {
+  "current": [
+   {
+    "date": "2020-01",
+    "growth": -2.0,
+    "inflation": 2.0,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-02",
+    "growth": 0.0,
+    "inflation": 2.0,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-03",
+    "growth": -0.75,
+    "inflation": 1.71,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-04",
+    "growth": -2.0,
+    "inflation": 0.49,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-05",
+    "growth": -2.0,
+    "inflation": -0.37,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2020-06",
+    "growth": -1.01,
+    "inflation": -0.51,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-07",
+    "growth": -0.38,
+    "inflation": -0.6,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-08",
+    "growth": -0.31,
+    "inflation": -0.78,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-09",
+    "growth": 0.17,
+    "inflation": -0.98,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-10",
+    "growth": 0.57,
+    "inflation": -1.16,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-11",
+    "growth": 1.04,
+    "inflation": -1.6,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-12",
+    "growth": 1.25,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-01",
+    "growth": 1.64,
+    "inflation": -2.0,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-02",
+    "growth": 0.11,
+    "inflation": -1.8,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-03",
+    "growth": 0.22,
+    "inflation": -1.33,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-04",
+    "growth": 2.0,
+    "inflation": -0.47,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-05",
+    "growth": 0.98,
+    "inflation": 0.05,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-06",
+    "growth": -0.24,
+    "inflation": 0.14,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-07",
+    "growth": -1.06,
+    "inflation": 0.13,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-08",
+    "growth": -1.92,
+    "inflation": 0.15,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-09",
+    "growth": -1.88,
+    "inflation": -0.19,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-10",
+    "growth": -1.47,
+    "inflation": -0.52,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-11",
+    "growth": -0.38,
+    "inflation": -0.47,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2021-12",
+    "growth": 0.43,
+    "inflation": -0.42,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2022-01",
+    "growth": 0.22,
+    "inflation": -0.32,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2022-02",
+    "growth": 0.57,
+    "inflation": -0.38,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2022-03",
+    "growth": 0.77,
+    "inflation": 0.17,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2022-04",
+    "growth": 1.02,
+    "inflation": 0.67,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2022-05",
+    "growth": 1.07,
+    "inflation": 0.94,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-06",
+    "growth": 1.12,
+    "inflation": 1.31,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-07",
+    "growth": 0.86,
+    "inflation": 1.39,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-08",
+    "growth": 1.15,
+    "inflation": 1.25,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-09",
+    "growth": 0.8,
+    "inflation": 1.47,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-10",
+    "growth": -0.15,
+    "inflation": 1.6,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-11",
+    "growth": -0.78,
+    "inflation": 1.6,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-12",
+    "growth": -1.2,
+    "inflation": 1.59,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-01",
+    "growth": -1.44,
+    "inflation": 1.61,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-02",
+    "growth": -0.69,
+    "inflation": 1.32,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-03",
+    "growth": -0.89,
+    "inflation": 0.69,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-04",
+    "growth": -0.85,
+    "inflation": 0.1,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-05",
+    "growth": -0.56,
+    "inflation": -0.25,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-06",
+    "growth": -0.46,
+    "inflation": -0.55,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-07",
+    "growth": -0.18,
+    "inflation": -0.67,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-08",
+    "growth": -0.18,
+    "inflation": -0.42,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-09",
+    "growth": 0.15,
+    "inflation": -0.16,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-10",
+    "growth": 0.24,
+    "inflation": -0.19,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-11",
+    "growth": 0.38,
+    "inflation": -0.32,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-12",
+    "growth": 0.49,
+    "inflation": -0.36,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-01",
+    "growth": 1.23,
+    "inflation": -0.48,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-02",
+    "growth": -0.13,
+    "inflation": -0.21,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-03",
+    "growth": 0.03,
+    "inflation": -0.15,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-04",
+    "growth": 0.1,
+    "inflation": 0.02,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-05",
+    "growth": 0.31,
+    "inflation": 0.06,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-06",
+    "growth": 0.33,
+    "inflation": 0.02,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-07",
+    "growth": 0.47,
+    "inflation": 0.0,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-08",
+    "growth": 0.32,
+    "inflation": -0.29,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-09",
+    "growth": 0.21,
+    "inflation": -0.6,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-10",
+    "growth": -0.01,
+    "inflation": -0.53,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-11",
+    "growth": -0.04,
+    "inflation": -0.45,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2024-12",
+    "growth": 0.04,
+    "inflation": -0.29,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-01",
+    "growth": -0.48,
+    "inflation": 0.07,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-02",
+    "growth": 0.46,
+    "inflation": -0.08,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-03",
+    "growth": 0.28,
+    "inflation": 0.01,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-04",
+    "growth": 0.3,
+    "inflation": 0.06,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-05",
+    "growth": 0.22,
+    "inflation": 0.18,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-06",
+    "growth": 0.17,
+    "inflation": 0.36,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-07",
+    "growth": 0.06,
+    "inflation": 0.21,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-08",
+    "growth": 0.02,
+    "inflation": 0.12,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-09",
+    "growth": 0.39,
+    "inflation": 0.1,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-10",
+    "growth": 0.18,
+    "inflation": 0.08,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-11",
+    "growth": 0.02,
+    "inflation": 0.17,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2025-12",
+    "growth": 0.14,
+    "inflation": 0.15,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-01",
+    "growth": 0.77,
+    "inflation": -0.25,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-02",
+    "growth": -0.43,
+    "inflation": 0.11,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-03",
+    "growth": -0.28,
+    "inflation": 0.93,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-04",
+    "growth": -0.05,
+    "inflation": 1.6,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-05",
+    "growth": -0.08,
+    "inflation": 1.65,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-06",
+    "growth": 0.39,
+    "inflation": 1.31,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2026-07",
+    "growth": 0.54,
+    "inflation": 0.88,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-08",
+    "growth": 0.56,
+    "inflation": 0.77,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-09",
+    "growth": 0.91,
+    "inflation": 0.69,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-10",
+    "growth": 1.03,
+    "inflation": 0.44,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-11",
+    "growth": 1.24,
+    "inflation": -0.69,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "overheat"
+   }
+  ],
+  "outlook": [
+   {
+    "date": "2017-12",
+    "growth": 1.29,
+    "inflation": 0.88,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-01",
+    "growth": 1.25,
+    "inflation": 1.96,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-02",
+    "growth": 1.17,
+    "inflation": 1.95,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-03",
+    "growth": 1.01,
+    "inflation": 1.79,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-04",
+    "growth": 0.78,
+    "inflation": 1.95,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-05",
+    "growth": 0.49,
+    "inflation": 2.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-06",
+    "growth": 0.17,
+    "inflation": 2.0,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-07",
+    "growth": -0.19,
+    "inflation": 1.81,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-08",
+    "growth": -0.54,
+    "inflation": 1.59,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2018-09",
+    "growth": -0.9,
+    "inflation": 1.74,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-10",
+    "growth": -1.24,
+    "inflation": 1.81,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-11",
+    "growth": -1.54,
+    "inflation": 0.91,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2018-12",
+    "growth": -1.75,
+    "inflation": -0.1,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-01",
+    "growth": -1.88,
+    "inflation": -0.36,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-02",
+    "growth": -1.87,
+    "inflation": -0.19,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-03",
+    "growth": -1.77,
+    "inflation": -0.01,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-04",
+    "growth": -1.63,
+    "inflation": 0.25,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-05",
+    "growth": -1.49,
+    "inflation": 0.49,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-06",
+    "growth": -1.35,
+    "inflation": 0.16,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-07",
+    "growth": -1.21,
+    "inflation": -0.12,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-08",
+    "growth": -1.06,
+    "inflation": -0.42,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2019-09",
+    "growth": -0.87,
+    "inflation": -0.36,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-10",
+    "growth": -0.63,
+    "inflation": -0.5,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-11",
+    "growth": -0.36,
+    "inflation": -0.24,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2019-12",
+    "growth": -0.12,
+    "inflation": -0.05,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-01",
+    "growth": -0.91,
+    "inflation": -0.06,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-02",
+    "growth": -1.35,
+    "inflation": -0.31,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-03",
+    "growth": -2.0,
+    "inflation": -0.8,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-04",
+    "growth": -2.0,
+    "inflation": -0.29,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-05",
+    "growth": -2.0,
+    "inflation": -0.44,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-06",
+    "growth": -1.04,
+    "inflation": -0.61,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-07",
+    "growth": 0.18,
+    "inflation": -0.56,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-08",
+    "growth": 0.9,
+    "inflation": -0.44,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "reflation"
+   },
+   {
+    "date": "2020-09",
+    "growth": 1.53,
+    "inflation": -0.42,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-10",
+    "growth": 1.69,
+    "inflation": -0.37,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-11",
+    "growth": 1.59,
+    "inflation": -0.26,
+    "raw": "recovery",
+    "raw_name": "Phục hồi",
+    "phase": "recovery"
+   },
+   {
+    "date": "2020-12",
+    "growth": 1.59,
+    "inflation": -0.04,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-01",
+    "growth": 1.45,
+    "inflation": 0.06,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-02",
+    "growth": 1.34,
+    "inflation": 0.23,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-03",
+    "growth": 1.33,
+    "inflation": 0.41,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "recovery"
+   },
+   {
+    "date": "2021-04",
+    "growth": 1.29,
+    "inflation": 0.45,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-05",
+    "growth": 1.06,
+    "inflation": 0.51,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-06",
+    "growth": 0.33,
+    "inflation": 0.57,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-07",
+    "growth": 0.05,
+    "inflation": 0.46,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-08",
+    "growth": -0.3,
+    "inflation": 0.03,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-09",
+    "growth": -0.42,
+    "inflation": -0.11,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-10",
+    "growth": 0.15,
+    "inflation": 0.06,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-11",
+    "growth": 0.35,
+    "inflation": -0.05,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2021-12",
+    "growth": 0.38,
+    "inflation": 0.14,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-01",
+    "growth": 0.37,
+    "inflation": 0.17,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-02",
+    "growth": 0.3,
+    "inflation": 0.48,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-03",
+    "growth": 0.04,
+    "inflation": 0.92,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-04",
+    "growth": -0.14,
+    "inflation": 1.14,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-05",
+    "growth": -0.13,
+    "inflation": 1.51,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-06",
+    "growth": -0.23,
+    "inflation": 1.84,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-07",
+    "growth": -0.45,
+    "inflation": 1.66,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2022-08",
+    "growth": -0.47,
+    "inflation": 1.22,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-09",
+    "growth": -0.47,
+    "inflation": 0.83,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-10",
+    "growth": -0.54,
+    "inflation": 0.79,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-11",
+    "growth": -0.7,
+    "inflation": 0.73,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2022-12",
+    "growth": -0.74,
+    "inflation": 0.48,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-01",
+    "growth": -0.61,
+    "inflation": -0.24,
+    "raw": "reflation|stagflation",
+    "raw_name": "Ranh giới Suy giảm / Đình lạm (lạm phát đứng yên)",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-02",
+    "growth": -0.28,
+    "inflation": -0.4,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "stagflation"
+   },
+   {
+    "date": "2023-03",
+    "growth": -0.31,
+    "inflation": -0.55,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-04",
+    "growth": -0.32,
+    "inflation": -0.59,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-05",
+    "growth": -0.35,
+    "inflation": -0.74,
+    "raw": "reflation",
+    "raw_name": "Suy giảm",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-06",
+    "growth": -0.25,
+    "inflation": -0.67,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-07",
+    "growth": -0.02,
+    "inflation": -0.27,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-08",
+    "growth": 0.19,
+    "inflation": 0.26,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-09",
+    "growth": 0.22,
+    "inflation": 1.02,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-10",
+    "growth": 0.2,
+    "inflation": 1.22,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-11",
+    "growth": 0.04,
+    "inflation": 1.02,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2023-12",
+    "growth": 0.08,
+    "inflation": 0.6,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-01",
+    "growth": 0.19,
+    "inflation": 0.6,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-02",
+    "growth": 0.23,
+    "inflation": 0.61,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-03",
+    "growth": 0.21,
+    "inflation": 0.87,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-04",
+    "growth": 0.2,
+    "inflation": 1.17,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-05",
+    "growth": 0.17,
+    "inflation": 1.06,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-06",
+    "growth": 0.4,
+    "inflation": 1.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "reflation"
+   },
+   {
+    "date": "2024-07",
+    "growth": 0.44,
+    "inflation": 1.0,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2024-08",
+    "growth": 0.28,
+    "inflation": 0.44,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2024-09",
+    "growth": -0.07,
+    "inflation": -0.34,
+    "raw": "recovery|reflation",
+    "raw_name": "Ranh giới Phục hồi / Suy giảm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2024-10",
+    "growth": 0.05,
+    "inflation": -0.2,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2024-11",
+    "growth": 0.09,
+    "inflation": 0.11,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2024-12",
+    "growth": 0.06,
+    "inflation": 0.26,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-01",
+    "growth": -0.01,
+    "inflation": 0.3,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-02",
+    "growth": -0.03,
+    "inflation": 0.31,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-03",
+    "growth": 0.02,
+    "inflation": 0.31,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-04",
+    "growth": -0.27,
+    "inflation": 0.41,
+    "raw": "stagflation",
+    "raw_name": "Đình lạm",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-05",
+    "growth": -0.12,
+    "inflation": 0.4,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-06",
+    "growth": -0.1,
+    "inflation": 0.6,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-07",
+    "growth": 0.17,
+    "inflation": 0.67,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-08",
+    "growth": 0.14,
+    "inflation": 0.67,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-09",
+    "growth": 0.13,
+    "inflation": 0.69,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-10",
+    "growth": 0.44,
+    "inflation": 0.48,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-11",
+    "growth": 0.51,
+    "inflation": 0.33,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2025-12",
+    "growth": 0.48,
+    "inflation": 0.16,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-01",
+    "growth": 0.45,
+    "inflation": 0.1,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-02",
+    "growth": 0.57,
+    "inflation": -0.03,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-03",
+    "growth": 0.38,
+    "inflation": 1.05,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-04",
+    "growth": 0.24,
+    "inflation": 1.19,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-05",
+    "growth": 0.34,
+    "inflation": 1.21,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-06",
+    "growth": 0.28,
+    "inflation": 0.75,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-07",
+    "growth": 0.31,
+    "inflation": 0.41,
+    "raw": "overheat",
+    "raw_name": "Quá nóng",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-08",
+    "growth": 0.3,
+    "inflation": 0.21,
+    "raw": "recovery|overheat",
+    "raw_name": "Ranh giới Phục hồi / Quá nóng (lạm phát đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-09",
+    "growth": 0.13,
+    "inflation": 0.34,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-10",
+    "growth": 0.03,
+    "inflation": 0.43,
+    "raw": "overheat|stagflation",
+    "raw_name": "Ranh giới Quá nóng / Đình lạm (tăng trưởng đứng yên)",
+    "phase": "overheat"
+   },
+   {
+    "date": "2026-11",
+    "growth": -0.08,
+    "inflation": -0.12,
+    "raw": "unclear",
+    "raw_name": "Chưa rõ hướng (cả hai trục đứng yên)",
+    "phase": "overheat"
+   }
+  ]
+ }
+}
